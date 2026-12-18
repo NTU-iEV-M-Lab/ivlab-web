@@ -1,0 +1,33 @@
+# Spec Delta
+
+## MODIFIED Requirements
+
+### Requirement: Research directions with project cards
+研究方向頁 SHALL 依五個研究方向分組。每個方向 SHALL 顯示編號、名稱、一到兩句的研究範疇與一行研究主題關鍵字，並列出代表性論文與相關計畫；寬螢幕以兩欄呈現（左欄範疇、右欄論文與計畫），窄螢幕單欄；不使用卡片，也不顯示圖片或影片。
+
+#### Scenario: 開啟研究方向頁
+- **WHEN** 訪客開啟研究方向頁
+- **THEN** 先看到簡介與五個方向的導覽，接著依序是各方向的範疇、研究主題、代表性論文與相關計畫
+
+#### Scenario: 從導覽跳到方向
+- **WHEN** 訪客點擊導覽中的某個方向
+- **THEN** 頁面捲到該方向的區塊
+
+## ADDED Requirements
+
+### Requirement: Representative papers and related projects
+每個方向 SHALL 列出代表性論文，論文題目 SHALL 使用原始英文題目、不翻譯，並顯示年份與發表處；審查中的論文 SHALL 標示狀態而不顯示期刊。方向 MAY 列出相關計畫，有對應計畫頁的項目 SHALL 連到該語言研究計畫頁的對應計畫。
+
+#### Scenario: 中文頁的論文題目
+- **WHEN** 訪客在中文研究方向頁瀏覽代表性論文
+- **THEN** 看到論文的原始英文題目、年份與發表處
+
+#### Scenario: 英文頁的計畫連結
+- **WHEN** 訪客在英文研究方向頁點擊相關計畫
+- **THEN** 前往英文研究計畫頁的對應計畫
+
+## REMOVED Requirements
+
+### Requirement: Card content, media and links
+**Reason**: 研究方向頁改為清單，不再使用卡片與媒材。
+**Migration**: 改由 Representative papers and related projects 規範；媒材資料保留在內容檔但不顯示。
