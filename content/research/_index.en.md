@@ -43,9 +43,8 @@ themes:
       url: "/projects/#container-terminal-digital-twin"
     media:
       - video: "/videos/port-perception.mp4"
-        caption: "Straddle carrier surround view, BEV and localization"
-      - image: "/images/research/port-straddle-carrier.jpg"
-        caption: "Container yard and straddle carrier (concept rendering)"
+        caption: "Straddle carrier surround view (left), BEV fusion (center) and map-based localization (right)"
+        wide: true
   - id: "navigation"
     title: "Localization and Inertial Navigation"
     summary: "GNSS can fail through blockage, interference or spoofing. Our in-house three-axis fiber optic gyroscope (FOG), fused with vision, keeps localization accurate without GPS."
@@ -101,6 +100,8 @@ themes:
       label: "See the ChaboGPT project"
       url: "/projects/#pinn-cyclic-hardening"
     media:
+      - image: "/images/research/chabogpt-physical-ai.jpg"
+        caption: "ChaboGPT predicts seven cyclic hardening parameters from a monotonic tensile curve"
       - video: "/videos/chabogpt-seismic.mp4"
         caption: "Earthquake response of a steel building with the predicted parameters"
 ---

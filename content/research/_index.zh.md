@@ -43,9 +43,8 @@ themes:
       url: "/projects/#container-terminal-digital-twin"
     media:
       - video: "/videos/port-perception.mp4"
-        caption: "跨運車環景感知、鳥瞰圖與定位"
-      - image: "/images/research/port-straddle-carrier.jpg"
-        caption: "臺中港貨櫃場站與跨運車（概念圖）"
+        caption: "跨運車環景感知（左）、鳥瞰圖融合（中）與圖資定位（右）"
+        wide: true
   - id: "navigation"
     title: "定位與慣性導航"
     summary: "GNSS 可能因遮蔽、干擾或欺騙而失效。我們自製三軸光纖陀螺儀（FOG），結合視覺在無 GPS 的環境下仍能精準定位。"
@@ -101,6 +100,8 @@ themes:
       label: "看 ChaboGPT 計畫"
       url: "/projects/#pinn-cyclic-hardening"
     media:
+      - image: "/images/research/chabogpt-physical-ai.jpg"
+        caption: "ChaboGPT 由單調拉伸曲線預測七個循環硬化參數"
       - video: "/videos/chabogpt-seismic.mp4"
         caption: "以預測參數模擬鋼構建築的地震反應"
 ---
