@@ -1,0 +1,40 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Language: zh-TW
+  All artifacts must be written in zh-TW.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  ## 專案說明
+  本專案是國立臺灣大學「智慧載具與機電整合實驗室」（NTU Intelligent Vehicle and
+  Mechatronics Laboratory，IVLab）的官方網站，正式網址為
+  https://ntu-iev-m-lab.github.io/ivlab-web/ 。
+
+  - 技術：Hugo Extended（GitHub Actions 固定 0.128.0）與 Ananke 佈景主題（vendored 於
+    themes/ananke/，不直接修改，改以 layouts/ 覆蓋）。不使用 Node 建置工具或 CSS 框架。
+  - 語言：繁體中文為預設語言（網站根路徑），英文位於 /en/。每個頁面都有
+    _index.zh.md 與 _index.en.md 兩份內容，兩者必須同步更新。
+  - 頁面：首頁、指導教授、實驗室成員、發表文章、研究方向、研究計畫與專案；
+    導覽選單設定在 hugo.toml。
+  - 樣式與腳本：全站樣式在 static/css/custom.css，腳本在 static/js/；
+    動畫使用本機固定版本的 Motion mini。內容 Markdown 內不放 <style> 或 <script>。
+  - 素材：圖片放 static/images/（單張 300 KB 以內），影片放 static/videos/，
+    內容中以 /images/…、/videos/… 引用。
+  - 驗證：scripts/check_seo.py 檢查 canonical、description、robots、sitemap 與 hreflang；
+    正式建置與開發建置都必須通過。
+  - 部署：推送到 main 後由 .github/workflows/hugo.yml 建置並發布到 GitHub Pages。
+
+  ## 工作流程（必須遵守）
+  1. 先以 OpenSpec change 撰寫 proposal、spec delta 與 tasks，再實作；完成後 archive。
+  2. 不直接修改 main：每次更新都在新分支進行並開 PR。
+  3. 將改過的頁面建置後，發布成只有維護者看得到的私人預覽給維護者確認。
+  4. 維護者明確確認預覽沒問題後才合併 PR。
+  5. 只放公開資訊；不收錄私人聯絡資料、內部文件位置或未經確認的內容。
+
+rules:
+  proposal:
+    - 列出受影響的頁面與中英文內容檔。
+    - 說明不在本次範圍內的事項。
+  tasks:
+    - 包含「中英文內容同步」、「Hugo 建置與 check_seo.py 驗證」、「私人預覽給維護者確認」三項檢查。
