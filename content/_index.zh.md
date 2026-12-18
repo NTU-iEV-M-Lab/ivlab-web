@@ -43,10 +43,14 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
 <li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 臺灣團隊榮獲新創組亞軍報導</a></li>
 <li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 杜拜挑戰賽台大校內報導</a></li>
+<li><a href="https://www.youtube.com/watch?v=GQv2ITTWaR0" target="_blank" rel="noopener noreferrer">在 YouTube 觀看杜拜挑戰賽影片</a></li>
 </ul>
 </div>
 </div>
 <div class="highlight-media">
+<div class="highlight-video">
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-world-challenge.jpg" aria-label="2019 杜拜挑戰賽自駕卡車，明志科大校園道路測試"><source src="/videos/dubai-world-challenge.mp4" type="video/mp4"></video>
+</div>
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
 
@@ -57,9 +61,6 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <button class="card-btn c-prev" id="dPrev">&#10094;</button>
 <button class="card-btn c-next" id="dNext">&#10095;</button>
 <div class="card-dots" id="dDots"></div>
-</div>
-<div class="highlight-video">
-<iframe title="杜拜自動駕駛挑戰賽影片" src="https://www.youtube.com/embed/GQv2ITTWaR0?autoplay=1&mute=1&loop=1&playlist=GQv2ITTWaR0&controls=0&modestbranding=1&rel=0&playsinline=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 </div>
 </div>
 </article>

@@ -43,10 +43,14 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 Dubai Autonomous Driving Challenge – Race Report</a></li>
 <li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 Taiwan Team Wins Runner-up in Start-up Category</a></li>
 <li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 Dubai Challenge – NTU Campus Report</a></li>
+<li><a href="https://www.youtube.com/watch?v=GQv2ITTWaR0" target="_blank" rel="noopener noreferrer">Watch the Dubai World Challenge video on YouTube</a></li>
 </ul>
 </div>
 </div>
 <div class="highlight-media">
+<div class="highlight-video">
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-world-challenge.jpg" aria-label="Autonomous truck for the 2019 Dubai World Challenge, road test at Ming Chi University of Technology"><source src="/videos/dubai-world-challenge.mp4" type="video/mp4"></video>
+</div>
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
 <img src="/ivlab-web/images/dubi_world_challenge2.jpg" alt="Dubai Challenge 2023">
@@ -56,9 +60,6 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <button class="card-btn c-prev" id="dPrev">&#10094;</button>
 <button class="card-btn c-next" id="dNext">&#10095;</button>
 <div class="card-dots" id="dDots"></div>
-</div>
-<div class="highlight-video">
-<iframe title="Dubai autonomous driving challenge video" src="https://www.youtube.com/embed/GQv2ITTWaR0?autoplay=1&mute=1&loop=1&playlist=GQv2ITTWaR0&controls=0&modestbranding=1&rel=0&playsinline=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 </div>
 </div>
 </article>
