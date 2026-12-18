@@ -5,7 +5,20 @@ category: international
 subtitle: 'ChaboGPT: Physical AI for the seismic behavior of structural steel'
 partner: Nagoya University, Japan
 weight: 60
+video: VNh7HbVTYbE
+videoTitle: Introducing ChaboGPT
 direction: physical-ai
+image: videos/chabogpt-prediction.jpg
+thumbFit: contain
+gallery:
+- src: videos/chabogpt-prediction.jpg
+  video: videos/chabogpt-prediction.mp4
+  caption: ChaboGPT predicts how steel behaves under cyclic loading from one monotonic tensile test
+  contain: true
+- src: videos/chabogpt-seismic.jpg
+  video: videos/chabogpt-seismic.mp4
+  caption: The predicted material parameters used in the earthquake response analysis of a steel building
+  contain: true
 work:
 - Inverse identification of cyclic hardening parameters from monotonic tensile test data
 - Governing equations from solid mechanics embedded in the network for physical consistency
@@ -15,7 +28,7 @@ outcomes:
 - Used to evaluate the seismic performance of steel beams
 - 'Paper: ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data (under review)'
 build:
-  render: never
+  render: always
   list: always
 ---
 With Nagoya University, Japan, this project uses physics-informed neural networks (PINNs) to predict the cyclic hardening of structural steel from monotonic tensile test data, and to quantify how material uncertainty affects seismic performance of structures.

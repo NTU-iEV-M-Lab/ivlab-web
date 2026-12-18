@@ -52,6 +52,32 @@
   translation: "Project overview"
 - id: partner
   translation: "Partner"
+- id: projectHasVideo
+  translation: "Video"
+- id: projectPlay
+  translation: "Play video"
+- id: projectMore
+  translation: "Project details"
+- id: projectBack
+  translation: "Back to Research Projects"
+- id: projectDetail
+  translation: "About the project"
+- id: projectHighlights
+  translation: "Key results"
+- id: projectVideo
+  translation: "Video"
+- id: projectPapers
+  translation: "Related papers"
+- id: projectLinks
+  translation: "In the news"
+- id: projectNumber
+  translation: "Project no."
+- id: projectPeriod
+  translation: "Period"
+- id: projectInvestigators
+  translation: "Investigators"
+- id: projectCategory
+  translation: "Category"
 - id: cat_nstc
   translation: "NSTC project"
 - id: cat_other
