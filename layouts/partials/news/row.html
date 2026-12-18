@@ -18,6 +18,6 @@
     {{- end }}
   </div>
   {{- with $e.image }}
-  <div class="event-row-media{{ if $e.portrait }} is-portrait{{ end }}"><img src="{{ . }}" alt="" width="168" height="126" loading="lazy" decoding="async"></div>
+  <div class="event-row-media{{ if $e.portrait }} is-portrait{{ end }}"><img src="{{ . }}" alt="" width="168" height="126" loading="lazy" decoding="async" onerror="var m=this.parentNode;m.parentNode.classList.add('event-row--text');m.remove()"></div>
   {{- end }}
 </article>
