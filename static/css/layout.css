@@ -46,8 +46,12 @@
 .highlight-overview { display: contents; }
 .page-home .highlight .highlight-overview > p { grid-area: text; margin: 0; color: var(--muted); }
 .page-home .page-content .highlight-links { grid-area: links; align-self: start; margin: 0; padding: 14px 0 0 24px; border-left: 2px solid var(--line); }
-.page-home .page-content .highlight-links li { margin: 0; }
-.page-home .page-content .highlight-links a { display: block; padding: 7px 0; font-size: var(--type-small); line-height: var(--leading-ui); }
+.page-home .page-content .highlight-links li { margin: 0; padding: 0; border: 0; }
+.page-home .page-content .highlight-links a { display: block; padding: 5px 0; font-size: var(--type-small); line-height: 1.45; }
+.page-home .page-content .highlight-links a::after { content: none; }
+.page-home .page-content .highlight-links .highlight-links-label { padding: 0 0 6px; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.04em; color: var(--muted); }
+.page-home .page-content .highlight-link-src { margin-left: 8px; font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
+.page-home .page-content .highlight-link-src::before { content: "· "; }
 .highlight-eyebrow { margin: 0 0 16px !important; color: var(--teal); font: var(--type-caption)/var(--leading-ui) var(--font-mono); letter-spacing: .08em; }
 .page-home .highlight h3 { margin: 0; font-size: var(--type-section); line-height: var(--leading-heading); }
 .highlight-media { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; margin-top: 32px; align-items: start; }

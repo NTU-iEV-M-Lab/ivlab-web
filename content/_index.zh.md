@@ -18,8 +18,9 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </div>
 <div class="highlight-overview">
 <p>國科會前瞻技術產學合作計畫，與辰熙精密合作推動貨櫃場站跨運車的自動化與自主化。以數位雙生為核心，整合線控改裝、遠端操控、RTK-GNSS／INS 與 LiDAR 定位、多相機感知與營運管制中心，並在臺中港進行場域驗證。</p>
-<ul class="highlight-links">
-<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">臺大工學院報導：智慧港埠與數位雙生研發</a></li>
+<ul class="highlight-links" aria-label="媒體報導">
+<li class="highlight-links-label" aria-hidden="true">媒體報導</li>
+<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">智慧港埠與數位雙生研發<span class="highlight-link-src">臺大工學院</span></a></li>
 </ul>
 </div>
 </div>
@@ -47,11 +48,18 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </div>
 <div class="highlight-overview">
 <p>國立臺灣大學「智慧車輛與機電整合實驗室」致力於自動駕駛系統開發與實車整合應用。技術架構包含基於深度學習的感知、定位、導航、控制、車聯網（V2X）整合。本實驗室曾於 2019、2021 與 2023 年代表參與杜拜世界自動駕駛運輸挑戰賽（Dubai World Challenge）並獲得成果，其中 2019 年取得新創組亞軍，累積豐富實車場域測試經驗與技術優化數據。</p>
-<ul class="highlight-links">
-<li><a href="https://www.me.ntu.edu.tw/epaper/20231231/News_Photo_Content_n_44379_s_221318.html" target="_blank" rel="noopener noreferrer">2023 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
-<li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
-<li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 臺灣團隊榮獲新創組亞軍報導</a></li>
-<li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 杜拜挑戰賽台大校內報導</a></li>
+<ul class="highlight-links" aria-label="媒體報導">
+<li class="highlight-links-label" aria-hidden="true">媒體報導</li>
+<li><a href="https://www.me.ntu.edu.tw/epaper/20231231/News_Photo_Content_n_44379_s_221318.html" target="_blank" rel="noopener noreferrer">2023 李綱老師團隊獲得季軍<span class="highlight-link-src">臺大機械系</span></a></li>
+<li><a href="https://www.ftnn.com.tw/news/91550" target="_blank" rel="noopener noreferrer">2023 iAuto 團隊榮獲無人駕駛巴士季軍<span class="highlight-link-src">FTNN</span></a></li>
+<li><a href="https://news.pchome.com.tw/living/newstaiwandigi/20230929/index-69600167899478279009.html" target="_blank" rel="noopener noreferrer">2023 iAuto 團隊軟體設計超吸睛<span class="highlight-link-src">PChome 新聞</span></a></li>
+<li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 賽程與成果報導<span class="highlight-link-src">iAuto</span></a></li>
+<li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 榮獲新創組亞軍<span class="highlight-link-src">ETtoday</span></a></li>
+<li><a href="https://www.chinatimes.com/realtimenews/20190826001599-260405" target="_blank" rel="noopener noreferrer">2019 東亞唯一，進入前三強<span class="highlight-link-src">中時新聞網</span></a></li>
+<li><a href="https://www.setn.com/News.aspx?NewsID=592241" target="_blank" rel="noopener noreferrer">2019 台大、明志科大車隊挺進全球賽<span class="highlight-link-src">三立新聞</span></a></li>
+<li><a href="https://news.u-car.com.tw/news/article/47966" target="_blank" rel="noopener noreferrer">2019 進軍決賽並展示實車<span class="highlight-link-src">U-CAR</span></a></li>
+<li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 杜拜參賽心得報告（一）<span class="highlight-link-src">臺大機械系</span></a></li>
+<li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44372_sms_48502_s_62136.html" target="_blank" rel="noopener noreferrer">2019 杜拜參賽心得報告（二）<span class="highlight-link-src">臺大機械系</span></a></li>
 </ul>
 </div>
 </div>
@@ -79,8 +87,13 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </div>
 <div class="highlight-overview">
 <p>智慧車輛與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法，實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。</p>
-<ul class="highlight-links">
-<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" rel="noopener noreferrer">NTUEAT 台大校園無人送餐實測新聞報導</a></li>
+<ul class="highlight-links" aria-label="媒體報導">
+<li class="highlight-links-label" aria-hidden="true">媒體報導</li>
+<li><a href="https://www.cna.com.tw/news/ahel/202105070113.aspx" target="_blank" rel="noopener noreferrer">無人送餐服務啟動，台大校園率先試辦<span class="highlight-link-src">中央社</span></a></li>
+<li><a href="http://sub.eng.ntu.edu.tw/eng/newsletter/2021/251/News_Photo_Content_n_63049_s_82966.html" target="_blank" rel="noopener noreferrer">臺大、台灣大與 iAuto 聯手打造無人送餐車<span class="highlight-link-src">臺大工學院</span></a></li>
+<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" rel="noopener noreferrer">校園無人送餐實測<span class="highlight-link-src">臺大工學院</span></a></li>
+<li><a href="https://coss.ntu.edu.tw/News_Content_n_10719_s_78509.html" target="_blank" rel="noopener noreferrer">智慧校園自駕送餐合作備忘錄簽約<span class="highlight-link-src">臺大社科院</span></a></li>
+<li><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=f4766273-f282-4ae7-91c9-1e5d3ab7427c" target="_blank" rel="noopener noreferrer">台灣大攜手臺大與 iAuto，無人送餐車上陣<span class="highlight-link-src">MoneyDJ</span></a></li>
 </ul>
 </div>
 </div>
