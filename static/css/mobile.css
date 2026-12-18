@@ -26,8 +26,8 @@
   .site-menu a { padding: 11px 0 12px; font-size: .9375rem; }
   .site-menu a::after { bottom: 0; }
   .site-header { transition: transform .25s ease; }
-  html.header-hidden .site-header { transform: translateY(-100%); }
-  html.header-hidden { --sticky-top: 0px; }
+  html.header-hidden .site-header { transform: translateY(calc(-1 * var(--nav-offset, 0px))); }
+  html.header-hidden { --sticky-top: calc(var(--header-height) - var(--nav-offset, 0px)); }
 }
 /* 英文版選單較寬，1180px 以下就改為兩列 */
 @media (max-width: 1180px) {
@@ -40,8 +40,8 @@
   html[lang="en"] .site-menu a { padding: 11px 0 12px; font-size: .9375rem; }
   html[lang="en"] .site-menu a::after { bottom: 0; }
   html[lang="en"] .site-header { transition: transform .25s ease; }
-  html[lang="en"].header-hidden .site-header { transform: translateY(-100%); }
-  html[lang="en"].header-hidden { --sticky-top: 0px; }
+  html[lang="en"].header-hidden .site-header { transform: translateY(calc(-1 * var(--nav-offset, 0px))); }
+  html[lang="en"].header-hidden { --sticky-top: calc(var(--header-height) - var(--nav-offset, 0px)); }
 }
 @media (max-width: 780px) { :root { --nav-gutter: 20px; } }
 @media (max-width: 520px) { :root { --nav-gutter: 16px; } }

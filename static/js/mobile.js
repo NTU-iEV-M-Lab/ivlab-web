@@ -15,13 +15,22 @@
     const nav = current.closest('.site-menu');
     nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
   }
-  let lastY = window.scrollY;
+  // 往下捲時只收起品牌那一列，導覽列一直留在畫面上；往上捲超過 24px 就整個出現
+  const header = document.querySelector('.site-header');
+  const navRow = document.querySelector('.primary-navigation');
+  const measure = () => {
+    if (header && navRow) document.documentElement.style.setProperty('--nav-offset', (twoRow.matches ? navRow.offsetTop : 0) + 'px');
+  };
+  measure();
+  window.addEventListener('resize', measure);
+  let lastY = window.scrollY, peak = lastY, trough = lastY;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     const root = document.documentElement;
-    const hide = twoRow.matches && y > lastY && y > 160;
-    if (y < lastY - 4 || y <= 160 || !twoRow.matches) root.classList.remove('header-hidden');
-    else if (hide) root.classList.add('header-hidden');
+    if (y > lastY) { peak = y; } else { trough = y; }
+    if (!twoRow.matches || y <= 120 || y < peak - 24) { root.classList.remove('header-hidden'); trough = y; }
+    else if (y > trough + 24) root.classList.add('header-hidden');
+    if (y < lastY) peak = Math.max(peak, lastY);
     lastY = y;
   }, { passive: true });
 
