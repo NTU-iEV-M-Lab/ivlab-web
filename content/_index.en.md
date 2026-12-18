@@ -19,8 +19,9 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <div class="highlight-overview">
 <p>An NSTC industry–academia collaboration with Chenxi Precision to automate container-terminal straddle carriers. Built on a digital twin, the work integrates drive-by-wire retrofitting, remote operation, RTK-GNSS/INS and LiDAR localization, multi-camera perception and an operations control center, with field validation at the Port of Taichung.</p>
 <ul class="highlight-links">
-<li><a href="{{< relref "/projects" >}}#container-terminal-digital-twin">About the container terminal digital twin project</a></li>
 <li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">NTU College of Engineering news (Chinese)</a></li>
+<li><a href="https://www.youtube.com/watch?v=LfY6EPtRupI" target="_blank" rel="noopener noreferrer">Watch the Port of Taichung video (1) on YouTube</a></li>
+<li><a href="https://www.youtube.com/watch?v=vw9U3gArGp8" target="_blank" rel="noopener noreferrer">Watch the Port of Taichung video (2) on YouTube</a></li>
 </ul>
 </div>
 </div>
