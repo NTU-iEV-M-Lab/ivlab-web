@@ -118,4 +118,4 @@
 }
 
 /* 卡片式連結不使用內文底線 */
-.page-content a.event-card-link, .page-content .news-copy-heading h3 a, .page-content .research-index a, .page-content .news-back a, .page-content .home-news-all { text-decoration: none; }
+.page-content a.event-card-link, .page-content .news-copy-heading h3 a, .page-content .research-index a, .page-content .news-back a, .page-content .home-news-all, .page-content .news-action { text-decoration: none; }
