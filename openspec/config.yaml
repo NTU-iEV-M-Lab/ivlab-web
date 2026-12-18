@@ -15,15 +15,18 @@ context: |
     themes/ananke/，不直接修改，改以 layouts/ 覆蓋）。不使用 Node 建置工具或 CSS 框架。
   - 語言：繁體中文為預設語言（網站根路徑），英文位於 /en/。每個頁面都有
     _index.zh.md 與 _index.en.md 兩份內容，兩者必須同步更新。
-  - 頁面：首頁、指導教授、實驗室成員、發表文章、研究方向、研究計畫與專案；
-    導覽選單設定在 hugo.toml。
-  - 樣式與腳本：全站樣式在 static/css/custom.css，腳本在 static/js/；
+  - 頁面：首頁、指導教授、實驗室成員、發表文章、研究方向、研究計畫與專案、消息與活動；
+    導覽選單設定在 hugo.toml。研究方向在 content/research/_index.*.md 的 front matter，
+    研究計畫一個計畫一組檔案（content/projects/<計畫>.zh.md／.en.md），
+    活動一場一個資料夾（content/news/<活動>/，可用 archetypes/news.md 建立）。
+  - 樣式與腳本：全站樣式在 static/css/custom.css 與 layout.css，腳本在 static/js/；
     動畫使用本機固定版本的 Motion mini。內容 Markdown 內不放 <style> 或 <script>。
   - 素材：圖片放 static/images/（單張 300 KB 以內），影片放 static/videos/，
     內容中以 /images/…、/videos/… 引用。
   - 驗證：scripts/check_seo.py 檢查 canonical、description、robots、sitemap 與 hreflang；
     正式建置與開發建置都必須通過。
-  - 部署：推送到 main 後由 .github/workflows/hugo.yml 建置並發布到 GitHub Pages。
+  - 部署：推送到 main 後由 .github/workflows/hugo.yml 建置並發布到 GitHub Pages，
+    另每天臺灣時間 00:10 自動重建，讓結束的活動移到過去活動。
 
   ## 工作流程（必須遵守）
   1. 先以 OpenSpec change 撰寫 proposal、spec delta 與 tasks，再實作；完成後 archive。

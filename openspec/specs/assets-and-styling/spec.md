@@ -14,18 +14,18 @@
 - **THEN** 照片先壓縮到 300 KB 以內，放在 `static/images/`，並在中英文內容中以 `/images/<檔名>` 引用
 
 ### Requirement: 影片素材
-網站影片 SHALL 使用 `.mp4` 格式放在 `static/videos/`，內容中以 `/videos/<檔名>` 引用。
+網站影片 SHALL 使用 `.mp4` 格式放在 `static/videos/`，內容中以 `/videos/<檔名>` 引用；自動播放的影片 MUST 靜音，並以同名 `.jpg` 作為封面圖。
 
 #### Scenario: 引用影片
-- **WHEN** 研究方向頁加入一支新影片
-- **THEN** 影片檔放在 `static/videos/`，正式網站上可正常播放
+- **WHEN** 首頁亮點加入一支新影片
+- **THEN** 影片與同名封面圖放在 `static/videos/`，正式網站上可正常播放
 
 ### Requirement: 全站樣式集中管理
-全站樣式 SHALL 集中在 `static/css/custom.css`，並使用共用的字級設定；內容 Markdown 檔 MUST 不包含 `<style>` 或 `<script>` 標籤。
+全站樣式 SHALL 集中在 `static/css/custom.css`（共用字級與元件）與 `static/css/layout.css`（頁面版面），並由 `hugo.toml` 的 `custom_css` 載入；內容 Markdown 檔 MUST 不包含 `<style>` 或 `<script>` 標籤。
 
 #### Scenario: 調整樣式
 - **WHEN** 維護者需要修改某個區塊的外觀
-- **THEN** 修改寫在 `static/css/custom.css`，而不是寫在內容檔中
+- **THEN** 修改寫在上述兩個樣式檔之一，而不是寫在內容檔中
 
 ### Requirement: 不修改佈景主題原始檔
 `themes/ananke/` 內的檔案 SHALL 保持原樣；需要調整的版型 MUST 以 `layouts/` 下的同名檔案覆蓋。
@@ -35,8 +35,12 @@
 - **THEN** 修改 `layouts/partials/site-navigation.html`，`themes/ananke/` 沒有變動
 
 ### Requirement: 不使用外部執行期依賴
-網站 SHALL 不在瀏覽器端從 CDN 載入程式或字型；需要的第三方程式 MUST 以固定版本放在 `static/js/vendor/`，並保留授權與來源紀錄。
+網站 SHALL 不在瀏覽器端從 CDN 載入程式或字型；需要的第三方程式 MUST 以固定版本放在 `static/js/vendor/`，並保留授權與來源紀錄。唯一例外是首頁亮點以 iframe 嵌入的 YouTube 影片，MUST 使用延遲載入並提供標題。
 
 #### Scenario: 離線載入第三方程式
 - **WHEN** 訪客開啟任一頁面
-- **THEN** 所有 JavaScript 都從網站本身載入
+- **THEN** 網站自己的 JavaScript 都從網站本身載入
+
+#### Scenario: 嵌入影片
+- **WHEN** 首頁亮點嵌入 YouTube 影片
+- **THEN** iframe 設有 `title` 與 `loading="lazy"`
