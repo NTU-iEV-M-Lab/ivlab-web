@@ -87,10 +87,10 @@
   /* ---------- 頂部列 ---------- */
   .header-inner { padding-block: 8px 0; column-gap: 10px; }
   .site-brand { gap: 10px; }
-  .brand-title { max-width: none; font-size: .8125rem; line-height: 1.35; }
-  .brand-institution { margin-bottom: 1px; font-size: .6875rem; }
+  .brand-title { max-width: none; font-size: .875rem; line-height: 1.3; }
+  .brand-institution { margin-bottom: 1px; font-size: .8125rem; }
   .brand-name { white-space: nowrap; }
-  html[lang="en"] .brand-title { font-size: .75rem; line-height: 1.3; }
+  html[lang="en"] .brand-title { font-size: .8125rem; line-height: 1.3; }
   html[lang="en"] .brand-name { white-space: normal; }
   .header-actions { gap: 8px; }
   .language-switch { padding-inline: 0; }
@@ -98,10 +98,26 @@
   .lang-long { display: none; }
   .lang-short { display: inline; font-size: .875rem; font-weight: var(--weight-heading); letter-spacing: .04em; }
   .js .header-inner { min-height: 56px; }
-  /* 手機上所有導覽項目直接排出（必要時兩行），不需要左右滑動 */
-  .js .site-menu[data-open], .site-menu,
-  html[lang="en"].js .site-menu[data-open], html[lang="en"] .site-menu { flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; padding: 2px var(--nav-gutter, 16px) 4px; overflow: visible; }
-  .site-menu a, html[lang="en"] .site-menu a { padding: 7px 0 8px; font-size: var(--type-nav); }
+  /* 手機頂部列只有一列：品牌、語言切換、選單按鈕；選單打開為精簡單欄（沒有 JavaScript 時直接排出所有項目） */
+  .js .header-inner { flex-wrap: nowrap; padding-block: 6px; }
+  .js .menu-toggle { display: flex; flex: none; width: 44px; height: 44px; padding: 0; border-color: #ffffff40; border-radius: 4px; }
+  .js .primary-navigation, html[lang="en"].js .primary-navigation {
+    position: absolute; left: 0; right: 0; top: 100%; order: 0; width: auto; margin: 0; border-top: 1px solid #ffffff1a;
+    background: var(--night); box-shadow: 0 14px 28px rgba(10,32,40,.28);
+  }
+  .js .site-menu[data-open="false"], html[lang="en"].js .site-menu[data-open="false"] { display: none; }
+  .js .site-menu[data-open="true"], html[lang="en"].js .site-menu[data-open="true"] {
+    display: flex; flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 0; padding: 4px var(--gutter) 12px; text-align: left;
+    max-height: calc(100svh - var(--header-height)); overflow-y: auto; overscroll-behavior: contain;
+  }
+  .js .site-menu[data-open] li { width: 100%; }
+  .js .site-menu[data-open] li + li { border-top: 1px solid #ffffff14; }
+  .js .site-menu[data-open] a, html[lang="en"].js .site-menu[data-open] a { display: flex; align-items: center; min-height: 48px; padding: 0; font-size: var(--type-body); }
+  .js .site-menu[data-open] a::after { display: none; }
+  .js .site-menu[data-open] a[aria-current="page"] { font-weight: var(--weight-heading); }
+  .js .site-menu[data-open] a[aria-current="page"]::before { content: ""; width: 3px; height: 18px; margin-right: 10px; background: var(--accent); }
+  html:not(.js) .site-menu { flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; padding: 2px var(--nav-gutter, 16px) 4px; overflow: visible; }
+  html:not(.js) .site-menu a { padding: 7px 0 8px; font-size: var(--type-nav); }
 
   /* ---------- 頁首標題 ---------- */
   .page-heading { padding-block: 18px 20px; }
