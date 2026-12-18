@@ -84,3 +84,13 @@
 
 
 
+- id: researchTopics
+  translation: "研究主題"
+- id: representativeWork
+  translation: "代表性研究"
+- id: srcVenue
+  translation: "發表"
+- id: srcFunding
+  translation: "計畫"
+- id: srcPartner
+  translation: "合作"
