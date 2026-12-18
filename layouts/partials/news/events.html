@@ -1,0 +1,10 @@
+{{- /* 消息與活動的完整清單：news 區塊的所有活動頁（實驗室撰寫的頁面，以及 content/news/_content.gotmpl 由中心清單產生的頁面）。
+     參數：任一頁面（用來取得目前語言站台）。建議以 partialCached "news/events.html" . .Lang 呼叫。
+     回傳 dict：upcoming（開始日由近到遠）、past（開始日由新到舊），每則為 news/event.html 的欄位。 */ -}}
+{{- $items := slice -}}
+{{- range where site.RegularPages "Section" "news" -}}
+  {{- $items = $items | append (partial "news/event.html" .) -}}
+{{- end -}}
+{{- $up := where $items "upcoming" true -}}
+{{- $past := where $items "upcoming" false -}}
+{{- return dict "upcoming" (sort $up "start" "asc") "past" (sort $past "start" "desc") -}}

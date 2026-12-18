@@ -1,4 +1,0 @@
-{{- /* 活動的有效結束日：endDate，未填則為開始日。 */ -}}
-{{- $end := .Date -}}
-{{- with .Params.endDate -}}{{- $end = time.AsTime . -}}{{- end -}}
-{{- return $end.Format "2006-01-02" -}}

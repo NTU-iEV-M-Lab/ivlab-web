@@ -28,26 +28,14 @@
 
 - id: eventPoster
   translation: "官方活動海報"
-- id: eventEnded
-  translation: "活動已結束"
-- id: eventDates
-  translation: "活動日期"
-- id: eventVenue
-  translation: "活動地點"
 - id: eventDeadline
   translation: "報名截止"
 - id: keynoteTitle
   translation: "專題演講"
 - id: eventTopics
-  translation: "活動主題"
+  translation: "主題"
 - id: upcomingEvents
   translation: "近期活動"
-- id: pastEvents
-  translation: "過去活動"
-- id: noUpcomingEvents
-  translation: "目前沒有即將舉行的活動。"
-- id: noPastEvents
-  translation: "目前沒有過去活動紀錄。"
 - id: allEvents
   translation: "所有消息與活動"
 - id: newsHeading
@@ -99,3 +87,21 @@
   translation: "研究內容"
 - id: projectOutcomes
   translation: "成果"
+- id: uvrdcURL
+  translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/"
+- id: eventUpcoming
+  translation: "即將舉行"
+- id: eventFullRecord
+  translation: "完整活動紀錄"
+- id: eventOrganizers
+  translation: "主辦／參與"
+- id: eventProgram
+  translation: "議程"
+- id: noEvents
+  translation: "目前沒有活動紀錄。"
+- id: eventPagerLabel
+  translation: "其他活動"
+- id: olderEvent
+  translation: "較早的活動"
+- id: newerEvent
+  translation: "較新的活動"
