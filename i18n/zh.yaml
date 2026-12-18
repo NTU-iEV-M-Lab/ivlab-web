@@ -64,6 +64,32 @@
   translation: "計畫概述"
 - id: partner
   translation: "合作單位"
+- id: projectHasVideo
+  translation: "含影片"
+- id: projectPlay
+  translation: "播放影片"
+- id: projectMore
+  translation: "計畫詳情"
+- id: projectBack
+  translation: "回到研究計畫"
+- id: projectDetail
+  translation: "計畫說明"
+- id: projectHighlights
+  translation: "關鍵成果"
+- id: projectVideo
+  translation: "介紹影片"
+- id: projectPapers
+  translation: "相關論文"
+- id: projectLinks
+  translation: "相關報導"
+- id: projectNumber
+  translation: "計畫編號"
+- id: projectPeriod
+  translation: "執行期間"
+- id: projectInvestigators
+  translation: "計畫主持人"
+- id: projectCategory
+  translation: "計畫類別"
 - id: cat_nstc
   translation: "國科會計畫"
 - id: cat_other
