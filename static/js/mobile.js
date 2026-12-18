@@ -10,11 +10,6 @@
 
   // 兩列頂部列（1100px 以下）：往下捲時收起、往上捲時出現；目前頁面的導覽連結捲進可見範圍
   const twoRow = window.matchMedia(document.documentElement.lang.startsWith('en') ? '(max-width: 1180px)' : '(max-width: 1100px)');
-  const current = document.querySelector('.site-menu a[aria-current="page"]');
-  if (current && twoRow.matches) {
-    const nav = current.closest('.site-menu');
-    nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
-  }
   // 往下捲時只收起品牌那一列，導覽列一直留在畫面上；往上捲超過 24px 就整個出現
   const header = document.querySelector('.site-header');
   const navRow = document.querySelector('.primary-navigation');

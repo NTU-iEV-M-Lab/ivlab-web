@@ -66,6 +66,10 @@
   .lang-long { display: none; }
   .lang-short { display: inline; font-size: .875rem; font-weight: var(--weight-heading); letter-spacing: .04em; }
   .js .header-inner { min-height: 56px; }
+  /* 手機上所有導覽項目直接排出（必要時兩行），不需要左右滑動 */
+  .js .site-menu[data-open], .site-menu,
+  html[lang="en"].js .site-menu[data-open], html[lang="en"] .site-menu { flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; padding: 2px var(--nav-gutter, 16px) 4px; overflow: visible; }
+  .site-menu a, html[lang="en"] .site-menu a { padding: 7px 0 8px; font-size: .875rem; }
 
   /* ---------- 頁首標題 ---------- */
   .page-heading { padding-block: 18px 20px; }
