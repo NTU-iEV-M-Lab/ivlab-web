@@ -1,6 +1,7 @@
 ---
 title: Research
 description: 'Five research areas: perception and localization safety, vehicle dynamics and by-wire control, multi-vehicle and UAV swarms, UAV flight control and systems, and Physical AI.'
+showMedia: false
 intro: Our research is organized into five areas, each listing its current projects and lines of publications. Our results, including the autonomous straddle carriers at the Port of Taichung, the Dubai World Challenge and the campus delivery robot, are on the homepage.
 directions:
 - id: perception-localization

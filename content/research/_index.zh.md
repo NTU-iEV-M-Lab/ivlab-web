@@ -1,6 +1,7 @@
 ---
 title: 研究方向
 description: 實驗室的五個研究方向：自駕感知與定位安全、車輛動態與線控、多載具與無人機群、無人機飛控與系統，以及 Physical AI。
+showMedia: false
 intro: 實驗室的研究分成五個方向，每個方向下列出目前的計畫與論文主線。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
 directions:
 - id: perception-localization

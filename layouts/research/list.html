@@ -18,8 +18,9 @@
       <div class="research-cards">
       {{- range $d.projects }}
         {{- $p := . }}
-        <article class="research-card{{ if not .media }} research-card--text{{ end }}">
-          {{- with .media }}{{ with index . 0 }}
+        {{- $media := cond (eq $.Params.showMedia false) slice (.media | default slice) }}
+        <article class="research-card{{ if not $media }} research-card--text{{ end }}">
+          {{- with $media }}{{ with index . 0 }}
           <figure class="research-card-media{{ if .youtube }} research-card-media--youtube{{ end }}">
             {{- if .youtube }}
             <iframe src="https://www.youtube.com/embed/{{ .youtube }}?rel=0" title="{{ .caption }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -37,9 +38,9 @@
             <h3>{{ .title }}</h3>
             {{ with .venue }}<p class="research-card-venue">{{ . }}</p>{{ end }}
             <p class="research-card-summary">{{ .summary }}</p>
-            {{- if or (gt (len (.media | default slice)) 1) .link }}
+            {{- if or (gt (len $media) 1) .link }}
             <div class="research-card-foot">
-              {{- range after 1 (.media | default slice) }}
+              {{- range after 1 $media }}
               {{- $src := .image }}{{ $thumb := .image }}
               {{- if .video }}{{ $src = .video }}{{ $thumb = replaceRE `\.mp4$` ".jpg" .video }}{{ end }}
               <a class="research-card-more" href="{{ partial "news/url.html" $src }}" target="_blank" rel="noopener">
