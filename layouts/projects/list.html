@@ -26,6 +26,7 @@
             {{- with .Params.category }}<span class="project-tag">{{ i18n (printf "cat_%s" .) }}</span>{{ end -}}
             {{- with .Params.partner }}<span class="project-tag">{{ i18n "partner" }}：{{ . }}</span>{{ end -}}
           </p>
+          {{- with .Params.investigators }}<p class="project-investigators">{{ . }}</p>{{ end }}
           {{- if .Params.video }}
           <div class="project-body">
             <div class="project-overview">{{ .Content }}</div>

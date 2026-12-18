@@ -82,3 +82,6 @@
   translation: "Active"
 - id: statusCompleted
   translation: "Completed"
+
+- id: labTimeline
+  translation: "Development of the lab"

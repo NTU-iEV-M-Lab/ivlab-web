@@ -82,3 +82,6 @@
   translation: "執行中"
 - id: statusCompleted
   translation: "已完成"
+
+- id: labTimeline
+  translation: "實驗室發展歷程"

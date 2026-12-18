@@ -60,6 +60,15 @@
 .contact-grid a { color: var(--ink); }
 
 /* ---------- 研究方向 ---------- */
+.research-intro { max-width: 62ch; margin: 0 0 28px !important; font-size: var(--type-lead); }
+.research-page .research-timeline { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 0; margin: 0 0 36px; padding: 0; list-style: none; }
+.research-timeline li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px 0 0; border-top: 2px solid var(--teal); line-height: var(--leading-ui); }
+.research-timeline li:last-child, .research-timeline li:nth-last-child(2) { border-top-color: var(--warm); }
+.research-timeline-year { color: var(--teal); font: var(--weight-heading) var(--type-caption)/var(--leading-ui) var(--font-mono); }
+.research-timeline-label { color: var(--muted); font-size: var(--type-caption); }
+.research-theme-link { margin: 18px 0 0 !important; }
+.research-theme-link a::after { content: " →"; }
+.research-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .research-page .research-index { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 28px; margin: 0 0 12px; }
 .research-page .research-index a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 12px 0; color: var(--teal); font-weight: var(--weight-heading); text-decoration: none; border-top: 1px solid var(--line); }
 .research-page .research-index a::after { content: "↓"; color: var(--warm); }
@@ -96,6 +105,7 @@
 .project-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
 .project-tag { padding: 2px 10px; color: var(--muted); font-size: var(--type-small); line-height: var(--leading-ui); border: 1px solid var(--line); }
 .project-tag--ongoing { color: var(--teal); border-color: #8aa69a; }
+.page-projects .page-content .project-investigators { margin: -4px 0 0; color: var(--ink); font-size: var(--type-small); font-weight: var(--weight-medium); }
 .project-overview p { margin: 0; font-size: var(--type-body); color: var(--muted); }
 
 /* ---------- 響應式 ---------- */
@@ -108,6 +118,7 @@
 @media (max-width: 700px) {
   .highlight-media { grid-template-columns: minmax(0,1fr); gap: 20px; }
   .research-page .research-index { grid-template-columns: minmax(0,1fr); }
+  .research-page .research-timeline { grid-template-columns: repeat(2,minmax(0,1fr)); row-gap: 16px; }
   .research-theme--text .research-theme-items { columns: 1; }
   .page-home .home-news, .page-home .highlights { margin-bottom: 60px; }
   .event-card-link { grid-template-columns: 84px minmax(0,1fr); gap: 14px; }

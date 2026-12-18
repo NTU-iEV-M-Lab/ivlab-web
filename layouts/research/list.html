@@ -2,6 +2,12 @@
 {{ partial "page-heading.html" . }}
 <article class="site-container page-shell">
   <div class="page-content research-page">
+    {{- with .Params.intro }}<p class="research-intro">{{ . }}</p>{{ end }}
+    {{- with .Params.timeline }}
+    <ol class="research-timeline" aria-label="{{ i18n "labTimeline" }}">
+      {{- range . }}<li><span class="research-timeline-year">{{ .year }}</span><span class="research-timeline-label">{{ .label }}</span></li>{{ end }}
+    </ol>
+    {{- end }}
     <nav class="research-index" aria-label="{{ i18n "pageNavigation" }}">
       {{- range .Params.themes -}}<a href="#{{ .id }}">{{ .title }}</a>{{- end -}}
     </nav>
@@ -12,12 +18,18 @@
         <h2 id="{{ $t.id }}-title">{{ $t.title }}</h2>
         <p class="research-theme-summary">{{ $t.summary }}</p>
         <ul class="research-theme-items">{{ range $t.items }}<li>{{ . }}</li>{{ end }}</ul>
+        {{- with $t.link }}<p class="research-theme-link"><a href="{{ relLangURL (strings.TrimPrefix "/" .url) }}">{{ .label }}</a></p>{{ end }}
       </div>
       {{- with $t.media }}
       <div class="research-theme-media{{ if gt (len .) 1 }} research-theme-media--pair{{ end }}">
         {{- range . }}
         <figure>
-          <div class="research-video"><video autoplay loop muted playsinline preload="metadata" aria-label="{{ .caption }}"><source src="{{ partial "news/url.html" .video }}" type="video/mp4"></video></div>
+          {{- if .video }}
+          {{- $poster := replaceRE `\.mp4$` ".jpg" .video }}
+          <div class="research-video"><video autoplay loop muted playsinline preload="metadata"{{ if fileExists (printf "static%s" $poster) }} poster="{{ partial "news/url.html" $poster }}"{{ end }} aria-label="{{ .caption }}"><source src="{{ partial "news/url.html" .video }}" type="video/mp4"></video></div>
+          {{- else if .image }}
+          <div class="research-video research-image"><img src="{{ partial "news/url.html" .image }}" alt="{{ .caption }}" loading="lazy" decoding="async"></div>
+          {{- end }}
           <figcaption>{{ .caption }}</figcaption>
         </figure>
         {{- end }}
