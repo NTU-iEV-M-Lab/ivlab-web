@@ -3,6 +3,7 @@ title: "International Physical AI & Robotics Symposium 2026"
 description: "The International Physical AI & Robotics Symposium 2026 at Asia University, Taichung, featuring an invited keynote by Prof. Kang Li on secured physical and edge-AI systems on chip."
 date: 2026-12-03
 endDate: 2026-12-04
+uvrdc: "international-physical-ai-robotics-symposium-2026"
 eventType: "International Academic Symposium"
 location: "Asia University Museum of Modern Art, Taichung, Taiwan"
 registrationDeadline: 2026-11-19

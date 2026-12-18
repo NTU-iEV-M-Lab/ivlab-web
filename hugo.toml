@@ -6,6 +6,11 @@ theme = 'ananke'
 # 活動的開始日可能在未來，仍需輸出（近期活動）
 buildFuture = true
 
+# 中心（UVRDC）活動清單；每次建置重新抓取，不使用快取
+[caches]
+  [caches.getresource]
+    maxAge = 0
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
@@ -16,6 +21,8 @@ buildFuture = true
   background_color_class = "bg-black"
   custom_css = ["css/custom.css", "css/layout.css"]
   favicon = "/ivlab-web/images/logo-lab.ico"
+  # 無人載具研發設計中心網站輸出的活動清單；抓不到時改用 data/uvrdc_events.json 備份
+  uvrdcEventsURL = "https://ntu-iev-m-lab.github.io/UVRDC_web/events.json"
 
 [languages]
   [languages.zh]
