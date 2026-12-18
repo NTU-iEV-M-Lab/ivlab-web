@@ -1,4 +1,4 @@
-// 手機版（700px 以下）：長清單收合、頁內目錄標示目前位置。
+// 手機版（700px 以下）：長清單收合、亮點影片收合、短片離開畫面暫停、頁內目錄標示目前位置。
 (() => {
   'use strict';
   const mobile = window.matchMedia('(max-width: 700px)');
@@ -69,6 +69,81 @@
   document.querySelectorAll('.page-publication .page-content > ol').forEach(list => collapsible(list, 5, Array.from(list.children)));
   mobile.addEventListener('change', () => groups.forEach(g => g.render()));
 
+  // 首頁亮點：手機只先放第一支影片，其餘用「再看一支」按鈕展開
+  document.querySelectorAll('.highlight-media').forEach(media => {
+    const figures = Array.from(media.querySelectorAll(':scope > .highlight-figure'));
+    if (figures.length < 2) return;
+    const rest = figures.slice(1);
+    const caption = rest[0].querySelector('figcaption');
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'media-more';
+    button.setAttribute('aria-expanded', 'false');
+    const label = document.createElement('span');
+    label.textContent = (en ? 'Watch another: ' : '再看一支：') + (caption ? caption.textContent.trim() : '');
+    button.appendChild(label);
+    rest.forEach(f => f.classList.add('is-collapsed'));
+    figures[0].after(button);
+    button.addEventListener('click', () => {
+      rest.forEach(f => f.classList.remove('is-collapsed'));
+      button.remove();
+      rest[0].setAttribute('tabindex', '-1');
+      rest[0].focus({ preventScroll: true });
+    });
+  });
+
+  // 自動播放的短片只在畫面內播放；訪客自己按暫停後不再自動播放
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if ('IntersectionObserver' in window && !reduceMotion.matches) {
+    const videos = Array.from(document.querySelectorAll('video[autoplay]'));
+    const byScript = new WeakSet();
+    const userPaused = new WeakSet();
+    const io = new IntersectionObserver(entries => entries.forEach(entry => {
+      const video = entry.target;
+      if (entry.isIntersecting) {
+        if (!userPaused.has(video) && video.paused) video.play().catch(() => {});
+      } else if (!video.paused) {
+        byScript.add(video);
+        video.pause();
+      }
+    }), { threshold: 0.25 });
+    videos.forEach(video => {
+      video.addEventListener('pause', () => {
+        if (byScript.has(video)) byScript.delete(video);
+        else if (!document.hidden) userPaused.add(video);
+      });
+      video.addEventListener('play', () => userPaused.delete(video));
+      io.observe(video);
+    });
+  }
+
+  // 成員頁照片輪播：手機把左右按鈕移到照片下方，和「01 / 05」放在一起
+  const lab = document.querySelector('.member-visual .lab-carousel');
+  const meta = document.querySelector('.member-visual .gallery-meta');
+  if (lab && meta) {
+    const prev = lab.querySelector('.prev-btn');
+    const next = lab.querySelector('.next-btn');
+    const index = meta.querySelector('.gallery-index');
+    const dots = lab.querySelector('.carousel-dots');
+    if (prev && next && index) {
+      const controls = document.createElement('div');
+      controls.className = 'gallery-controls';
+      const place = () => {
+        if (mobile.matches) {
+          controls.append(prev, index, next);
+          meta.append(controls);
+        } else if (controls.isConnected) {
+          lab.insertBefore(prev, dots);
+          lab.insertBefore(next, dots);
+          meta.append(index);
+          controls.remove();
+        }
+      };
+      place();
+      mobile.addEventListener('change', place);
+    }
+  }
+
   // 頁內目錄：標示目前所在段落，並讓該標籤捲進可見範圍
   const tabs = document.querySelector('.page-shell.has-toc .page-toc, .research-directions-nav');
   if (tabs) {
@@ -103,5 +178,10 @@
       requestAnimationFrame(() => { update(); ticking = false; });
     }, { passive: true });
     update();
+    // 右側淡出提示還有更多標籤；捲到最右邊時取消
+    const edge = () => tabs.classList.toggle('is-scrolled-end', tabs.scrollLeft + tabs.clientWidth >= tabs.scrollWidth - 4);
+    tabs.addEventListener('scroll', edge, { passive: true });
+    window.addEventListener('resize', edge);
+    edge();
   }
 })();

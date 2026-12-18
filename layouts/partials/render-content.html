@@ -36,11 +36,18 @@
   {{- end -}}
 {{- end -}}
 {{- range $index, $tag := findRE `<iframe\s[^>]+>` $content -}}
-  {{- $replacement := replaceRE `<iframe\s` (printf `<iframe title="%s %d" loading="lazy" ` (i18n "researchVideo") (add $index 1)) $tag -}}
-  {{- $content = replace $content $tag $replacement -}}
+  {{- /* 只補上缺少的 title 與 loading，不重複加屬性。 */ -}}
+  {{- $add := "" -}}
+  {{- if not (findRE `\stitle="` $tag 1) -}}{{- $add = printf `title="%s %d" ` (i18n "researchVideo") (add $index 1) -}}{{- end -}}
+  {{- if not (findRE `\sloading="` $tag 1) -}}{{- $add = printf `%sloading="lazy" ` $add -}}{{- end -}}
+  {{- if $add -}}
+    {{- $content = replace $content $tag (replaceRE `^<iframe\s` (printf `<iframe %s` $add) $tag) -}}
+  {{- end -}}
 {{- end -}}
 {{- /* YouTube 內嵌影片：靜音自動循環播放（loop 需要 playlist 帶同一個影片 ID）。 */ -}}
 {{- $content = replaceRE `(youtube(?:-nocookie)?\.com/embed/)([A-Za-z0-9_-]+)\?` `${1}${2}?autoplay=1&mute=1&loop=1&playlist=${2}&playsinline=1&` $content -}}
+{{- /* 原始網址已帶 playsinline=1 時去掉重複的參數。 */ -}}
+{{- $content = replaceRE `(playsinline=1&[^"]*?)&(?:amp;)?playsinline=1` `${1}` $content -}}
 {{- $content = replaceRE `(<iframe\s[^>]*youtube[^>]*allow=")` `${1}autoplay; ` $content -}}
 {{- $content = replaceRE `<video\s` `<video controls preload="metadata" ` $content -}}
 {{- range $id, $message := dict "dPrev" "previousSlide" "dNext" "nextSlide" "prevBtn" "previousSlide" "nextBtn" "nextSlide" -}}

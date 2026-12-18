@@ -4,6 +4,8 @@
   translation: "{{ .Name }}"
 - id: menuToggle
   translation: "Open or close menu"
+- id: footerNavigation
+  translation: "Footer navigation"
 - id: mainNavigation
   translation: "Main navigation"
 - id: languageNavigation

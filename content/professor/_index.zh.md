@@ -12,7 +12,7 @@ description: "認識國立臺灣大學機械工程學系李綱博士的學經歷
 <p class="f4 gray mb4">國立臺灣大學機械工程學系 副教授</p>
 
 <div class="f5 lh-copy bt b--near-white pt3">
-<h4 class="mb2 mt0">聯絡資訊</h4>
+<h3 class="professor-contact-title mb2 mt0">聯絡資訊</h3>
 <ul class="list pl0">
 <li class="mb1"><strong>電子信箱：</strong> <a href="mailto:kangli@ntu.edu.tw" class="link blue">kangli@ntu.edu.tw</a></li>
 <li class="mb1"><strong>辦公室：</strong> 國立臺灣大學機械館 506 室</li>

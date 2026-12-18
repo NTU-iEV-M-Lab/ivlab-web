@@ -12,7 +12,7 @@ description: "Learn about Dr. Kang Li, Associate Professor at NTU, including his
 <p class="f4 gray mb4">Associate Professor, Department of Mechanical Engineering, National Taiwan University</p>
 
 <div class="f5 lh-copy bt b--near-white pt3">
-<h4 class="mb2 mt0">Contact</h4>
+<h3 class="professor-contact-title mb2 mt0">Contact</h3>
 <ul class="list pl0">
 <li class="mb1"><strong>Email:</strong> <a href="mailto:kangli@ntu.edu.tw" class="link blue">kangli@ntu.edu.tw</a></li>
 <li class="mb1"><strong>Office:</strong> Room 506, Department of Mechanical Engineering, NTU</li>

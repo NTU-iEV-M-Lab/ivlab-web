@@ -31,7 +31,8 @@
 <article class="site-container page-shell{{ if $sections }} has-toc{{ end }}">
   {{- if $sections -}}
   <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
-    {{- range $sections -}}<a href="#{{ .id }}">{{ .label }}</a>{{- end -}}
+    {{- $short := $.Params.tocShort -}}
+    {{- range $i, $s := $sections -}}<a href="#{{ $s.id }}">{{ if and $short (lt $i (len $short)) }}<span class="tab-long">{{ $s.label }}</span><span class="tab-short">{{ index $short $i }}</span>{{ else }}{{ $s.label }}{{ end }}</a>{{- end -}}
   </nav>
   {{- end -}}
   <div class="page-content">{{ $content | safeHTML }}</div>

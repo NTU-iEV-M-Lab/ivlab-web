@@ -1,7 +1,12 @@
 /* 窄螢幕調整：1180px 以下維持上方橫列導覽（1100px 以下放不下時改為可左右滑動的第二列），700px 以下為手機版。
+
    1181px 以上的桌機版不受影響；只使用 custom.css 既有的設計變數。 */
 
 .lang-short { display: none; }
+/* 手機專用元件預設隱藏；教授頁聯絡資訊標題維持原本字級 */
+.tab-short, .media-more { display: none; }
+.research-directions-nav span:is(.tab-long, .tab-short) { color: inherit; font-family: inherit; font-size: inherit; }
+.page-professor .page-content h3.professor-contact-title { margin: 0 0 20px; padding: 0; border: 0; font-size: 1.25rem; line-height: 1.35; }
 
 /* ---------- 上方橫列導覽：取代 custom.css 在 1180px 以下的收合選單 ---------- */
 @media (max-width: 1180px) {
@@ -65,7 +70,7 @@
     --type-body: clamp(.9375rem, 4.1vw, 1.0625rem);   /* ≈ 16px */
     --type-nav: clamp(.875rem, 3.85vw, 1rem);         /* ≈ 15px */
     --type-caption: clamp(.84375rem, 3.7vw, .9375rem);/* ≈ 14.4px */
-    --type-small: clamp(.78125rem, 3.35vw, .875rem);  /* ≈ 13px */
+    --type-small: clamp(.8125rem, 3.35vw, .875rem);  /* ≈ 13px */
     --type-footer-brand: var(--type-subsection);
     --type-footer-nav: var(--type-caption);
     --leading-body: 1.75;
@@ -75,7 +80,7 @@
   html[lang="en"] .home-hero h1 { font-size: var(--type-hero-en); }
   .home-hero-statement { font-size: var(--type-body); }
   .page-heading h1 { font-weight: var(--weight-heading); }
-  .project-facts dt, .page-research .page-content .research-label, .page-home .page-content .highlight-links .highlight-links-label, .page-home .page-content .highlight-link-src { font-size: .78125rem; }
+  .project-facts dt, .page-research .page-content .research-label, .page-home .page-content .highlight-links .highlight-links-label, .page-home .page-content .highlight-link-src { font-size: .8125rem; }
   html { scroll-padding-top: calc(var(--header-height) + 20px); }
   html.has-mobile-tabs { scroll-padding-top: calc(var(--header-height) + var(--mobile-tabs-height) + 20px); }
 
@@ -197,4 +202,107 @@
 }
 @media (max-width: 340px) {
   .brand-logo { display: none; }
+}
+
+
+/* ======================================================================
+   手機版設計審查修正（A2–A4、B1–B8、C1–C6）
+   ====================================================================== */
+@media (min-width: 701px) and (max-width: 1000px) {
+  /* C1 平板：照片在上、文字在下，漸層不再蓋住人物 */
+  .home-hero { align-content: start; min-height: 0; }
+  .home-hero-inner > *, html[lang="en"] .home-hero-inner > *, .home-hero-statement { max-width: 600px; }
+  .home-hero-image { left: 0; bottom: auto; width: 100%; height: 430px; object-position: 50% 58%; }
+  .home-hero-shade { background: linear-gradient(180deg, rgba(20,46,50,0) 0, rgba(20,46,50,0) 340px, var(--night) 432px); }
+  .home-hero-inner { padding-block: 410px 56px; }
+  .home-hero-caption { top: 12px; bottom: auto; right: 16px; padding: 3px 8px; color: #fff; background: rgba(10,32,40,.78); border-radius: 3px; }
+  .page-research .page-content .research-label { font-size: .8125rem; }
+}
+
+@media (max-width: 700px) {
+  /* B1 中文標題：避免平衡換行造成很短的行 */
+  html:not([lang="en"]) .lab-site :is(h1,h2,h3,h4) { text-wrap: pretty; }
+
+  /* B2 首頁主視覺：照片約 210px，照片說明加深色底 */
+  .home-hero-image { height: 210px; }
+  .home-hero-shade { background: linear-gradient(180deg, rgba(20,46,50,0) 0, rgba(20,46,50,0) 130px, var(--night) 212px); }
+  .home-hero-inner { padding-block: 186px 40px; }
+  .home-hero-caption { top: 10px; right: 10px; padding: 3px 8px; color: #fff; background: rgba(10,32,40,.78); border-radius: 3px; text-shadow: none; }
+
+  /* B3 麵包屑：最後一項與標題重複，手機隱藏；活動資訊一項一行 */
+  .breadcrumb > span:last-child, .breadcrumb > span[aria-hidden]:nth-last-child(2) { display: none; }
+  .breadcrumb { align-items: center; }
+  .breadcrumb a { display: inline-flex; align-items: center; min-height: 32px; }
+  .breadcrumb:not(:has(a ~ a)) { display: none; }
+  .page-content .event-meta { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+  .page-content .event-meta > span::after { content: none !important; }
+
+  /* B4 字級與間距 */
+  .page-home .highlights > h2, .page-home .contact > h2 { font-size: var(--type-page); }
+  .highlight-intro { gap: 12px; }
+  .page-home .page-content .highlight .highlight-heading > :last-child { margin-bottom: 0; }
+  .page-home .page-content .highlight-partners { margin-top: 8px; }
+  .page-home .highlight:not(.ntu-eat) .highlight-overview > p { color: var(--ink); }
+  .page-professor .page-content > div:first-child { padding-bottom: 0; margin-bottom: 8px; border-bottom: 0; }
+  .page-professor .page-content > div:first-child .bt { padding-top: 20px; }
+  .page-professor .page-content > div:first-child ul { margin-bottom: 0; }
+  .page-professor .page-content h3.professor-contact-title { margin-bottom: 4px; font-size: var(--type-subsection); text-align: left; }
+
+  /* B5 點擊範圍至少 44px */
+  .page-shell.has-toc .page-toc a, .page-content .research-directions-nav a { position: relative; }
+  .page-shell.has-toc .page-toc a::before, .page-content .research-directions-nav a::before { content: ""; position: absolute; inset: -5px -3px; }
+  .project-detail .project-back, .news-back a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; }
+  .contact-grid dd a, .page-professor .page-content > div:first-child li a { display: inline-block; padding-block: 11px; margin-block: -11px; }
+  .page-home .page-content .highlight-links a { padding: 11px 0; }
+  .footer-brand, .footer-related-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .footer-navigation a { min-height: 44px; }
+
+  /* B6 頁內目錄：手機用短標籤，右側淡出提示還能滑動 */
+  :is(.page-toc, .research-directions-nav) .tab-long { display: none; }
+  :is(.page-toc, .research-directions-nav) .tab-short { display: inline; }
+  .page-shell.has-toc .page-toc::after, .research-directions-nav::after {
+    content: ""; position: sticky; right: calc(var(--gutter) * -1); flex: none; align-self: stretch; width: 28px; margin-left: -28px;
+    background: linear-gradient(90deg, rgba(243,241,234,0), var(--canvas) 80%); pointer-events: none; transition: opacity .2s;
+  }
+  .page-toc.is-scrolled-end::after, .research-directions-nav.is-scrolled-end::after { opacity: 0; }
+
+  /* B7 成員照片輪播：4:3 滿版裁切，按鈕移到照片下方，縮圖隱藏 */
+  .page-member .member-visual .lab-carousel { aspect-ratio: 4 / 3; }
+  .page-member .member-visual .carousel-track img { object-fit: cover; }
+  .page-member .member-visual .carousel-dots, .page-member .member-visual .gallery-thumbnails { display: none; }
+  .gallery-controls { display: flex; align-items: center; gap: 2px; }
+  .gallery-controls .carousel-btn { position: static; transform: none; width: 44px; height: 44px; color: var(--teal); background: transparent; border: 1px solid var(--line); border-radius: 50%; }
+  .gallery-controls .gallery-index { min-width: 5.2em; text-align: center; }
+  .page-member .gallery-meta { gap: 10px; }
+
+  /* B8 最小字級 13px */
+  .project-detail .project-facts dt { font-size: .8125rem; }
+  .page-projects .page-content .project-row-cat, .project-card-cat { font-size: .8125rem; }
+  .page-home .page-content .highlight-link-src, .page-home .page-content .highlight-links .highlight-links-label { font-size: .8125rem; }
+
+  /* A2 首頁亮點：每則先放一支影片，「再看一支」展開其餘 */
+  .js .media-more {
+    display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; margin: 0; padding: 10px 14px;
+    color: var(--teal); font: inherit; font-size: var(--type-caption); font-weight: var(--weight-heading); text-align: left;
+    background: var(--paper); border: 1px solid var(--line); border-radius: 6px; cursor: pointer;
+  }
+  .js .media-more::before { content: ""; flex: none; width: 0; height: 0; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent var(--warm); }
+  .js .media-more span { min-width: 0; line-height: 1.45; }
+  .js .media-more:focus-visible { outline: 2px solid var(--warm); outline-offset: 2px; }
+  .page-home .highlights > article.ntu-eat .media-more { color: #e6eee9; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.2); }
+
+  /* A4／C6 計畫圖片區與活動照片：依原始比例顯示，不留白邊、不裁切 */
+  .project-detail .project-gallery figure:not(.is-wide) :is(img, video), .project-detail .project-gallery figure :is(img, video) { aspect-ratio: auto; height: auto; object-fit: contain; }
+  .page-content .event-gallery-grid img, .page-content .event-gallery-grid .is-portrait img { aspect-ratio: auto; height: auto; object-fit: contain; }
+
+  /* C2 消息列表的海報縮圖完整顯示 */
+  :is(.page-content, .home-news) .event-row-media.is-portrait img { object-fit: contain; }
+
+  /* C3 亮點小標改用一般字型 */
+  .highlight-eyebrow { font-family: var(--font) !important; letter-spacing: 0 !important; }
+
+  /* C5 計畫頁：基本資料在前，返回連結移到內容最後 */
+  .project-detail .project-detail-side { display: contents; }
+  .project-detail .project-facts { order: -1; }
+  .project-detail .project-back { order: 1; justify-self: start; margin-top: 0; }
 }

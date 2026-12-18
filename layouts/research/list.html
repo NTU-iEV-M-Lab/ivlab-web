@@ -4,7 +4,7 @@
   <div class="page-content research-page">
     {{- with .Params.intro }}<p class="research-intro">{{ . }}</p>{{ end }}
     <nav class="research-directions-nav" aria-label="{{ i18n "pageNavigation" }}">
-      {{- range $i, $d := .Params.directions }}<a href="#{{ $d.id }}"><span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>{{ $d.title }}</a>{{ end }}
+      {{- range $i, $d := .Params.directions }}<a href="#{{ $d.id }}"><span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>{{ with $d.short }}<span class="tab-long">{{ $d.title }}</span><span class="tab-short">{{ . }}</span>{{ else }}{{ $d.title }}{{ end }}</a>{{ end }}
     </nav>
     {{- range $i, $d := .Params.directions }}
     <section class="research-direction" id="{{ $d.id }}" aria-labelledby="{{ $d.id }}-title">
