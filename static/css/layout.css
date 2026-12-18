@@ -144,28 +144,36 @@
 /* 卡片式連結不使用內文底線 */
 .page-content a.event-card-link, .page-content .news-copy-heading h3 a, .page-content .news-back a, .page-content .home-news-all, .page-content .news-action { text-decoration: none; }
 
-/* ---------- 首頁主視覺照片 ---------- */
-.hero-visual { margin: 0; min-width: 0; }
-.hero-visual img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; background: #e2e9e3; }
-.hero-visual figcaption { padding-top: 10px; color: var(--muted); font-size: var(--type-caption); line-height: var(--leading-ui); }
-@media (min-width: 901px) {
-  .hero-grid:has(.hero-visual) { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: clamp(32px,4vw,64px); align-items: center; max-width: none; }
-  .hero-grid:has(.hero-visual) .hero-links { grid-template-columns: minmax(0,1fr); gap: 0; }
+/* ---------- 首頁主視覺 ---------- */
+.home-hero { position: relative; isolation: isolate; display: grid; align-content: center; min-height: clamp(460px,72vh,680px); overflow: hidden; color: #fff; background: var(--night); }
+.home-hero-image { position: absolute; top: 0; right: 0; bottom: 0; z-index: -2; width: 58%; height: 100%; object-fit: cover; object-position: 50% 60%; }
+.home-hero-shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, var(--night) 0%, var(--night) 42%, rgba(20,46,50,.55) 50%, rgba(20,46,50,0) 62%); }
+.home-hero-inner { padding-block: clamp(56px,8vw,96px); }
+.home-hero-inner > * { max-width: min(520px, 40vw); }
+html[lang="en"] .home-hero-inner > * { max-width: min(560px, 40vw); }
+.home-hero-kicker { margin: 0 0 18px; color: var(--accent); font: var(--type-small)/1.5 var(--font-mono); letter-spacing: .08em; }
+.home-hero h1 { margin: 0; color: #fff; font: var(--weight-display) clamp(2.3rem,5vw,3.9rem)/1.15 var(--font); letter-spacing: var(--tracking-heading); }
+html[lang="en"] .home-hero h1 { font-size: clamp(2rem,3.4vw,2.8rem); }
+.home-hero-statement { max-width: min(30em, 40vw); margin: 22px 0 0; color: #ffffffd9; font-size: clamp(1.02rem,1.4vw,1.2rem); line-height: 1.75; }
+.home-hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 26px 0 0; padding: 0; list-style: none; }
+.home-hero-tags li { padding: 5px 12px; color: #fff; font-size: var(--type-small); line-height: 1.4; border: 1px solid #ffffff55; background: #ffffff12; }
+.home-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.home-hero-btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; color: #fff; font-weight: var(--weight-heading); text-decoration: none; border: 1px solid #ffffff88; transition: background .2s ease, color .2s ease; }
+.home-hero-btn:hover { background: #ffffff1f; }
+.home-hero-btn--primary { color: var(--night); background: var(--accent); border-color: var(--accent); }
+.home-hero-btn--primary:hover { background: #e4ffbf; }
+.home-hero-btn span { transition: transform .2s ease; }
+.home-hero-btn:hover span { transform: translateX(3px); }
+.home-hero a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.home-hero-caption { position: absolute; right: clamp(16px,3vw,40px); bottom: 14px; margin: 0; color: #ffffffb3; font-size: var(--type-small); }
+.page-home .page-shell { padding-top: clamp(48px,6vw,80px); }
+@media (max-width: 700px) {
+  .home-hero { align-content: start; min-height: 0; }
+  .home-hero-inner > *, html[lang="en"] .home-hero-inner > *, .home-hero-statement { max-width: none; }
+  .home-hero-image { left: 0; bottom: auto; width: 100%; height: 260px; object-position: 60% 60%; }
+  .home-hero-shade { background: linear-gradient(180deg, rgba(20,46,50,0) 0, rgba(20,46,50,0) 170px, var(--night) 262px); }
+  .home-hero-inner { padding-block: 236px 44px; }
+  .home-hero-caption { top: 12px; bottom: auto; right: 16px; text-shadow: 0 1px 3px #0009; }
+  .home-hero-btn { flex: 1 1 auto; justify-content: center; }
 }
-@media (max-width: 900px) {
-  .hero-visual { margin-top: 28px; }
-  .hero-visual img { aspect-ratio: 16/9; }
-}
-
-/* 研究計畫：附影片的寬卡片 */
-.project-card--wide { grid-column: 1 / -1; }
-.project-subtitle { margin: 0 !important; color: var(--warm); font-size: var(--type-caption); font-weight: var(--weight-heading); }
-.project-body { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 28px; align-items: start; }
-.project-overview p + p { margin-top: var(--space-paragraph); }
-.project-video { margin: 0; min-width: 0; }
-.project-video-frame { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16/9; background: var(--night); }
-.project-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.project-video figcaption { padding-top: 8px; font-size: var(--type-caption); }
-.project-links { margin: 0; padding: 0; list-style: none; font-size: var(--type-caption); }
-.project-links li { padding-top: 10px; border-top: 1px solid var(--line); }
-@media (max-width: 1000px) { .project-body { grid-template-columns: minmax(0,1fr); } }
+@media (prefers-reduced-motion: reduce) { .home-hero-btn, .home-hero-btn span { transition: none; } }
