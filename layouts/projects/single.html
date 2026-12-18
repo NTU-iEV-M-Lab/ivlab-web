@@ -1,0 +1,125 @@
+{{ define "head" }}{{ partial "head-additions.html" . }}{{ partial "projects-css.html" . }}{{ end }}
+{{ define "main" }}
+{{ partial "page-heading.html" . }}
+{{- $p := . -}}
+{{- $dir := "" -}}
+{{- with site.GetPage "/research" }}{{ range .Params.directions }}{{ if eq .id $p.Params.direction }}{{ $dir = .title }}{{ end }}{{ end }}{{ end }}
+<article class="site-container page-shell project-detail">
+  <header class="project-detail-head">
+    <p class="project-card-top">
+      {{- if eq .Params.status "ongoing" }}<span class="project-status"><span aria-hidden="true"></span>{{ i18n "statusOngoing" }}</span>
+      {{- else }}<span class="project-status is-done">{{ i18n "statusCompleted" }}</span>{{ end }}
+      {{- with .Params.category }}<span class="project-card-cat">{{ i18n (printf "cat_%s" .) }}</span>{{ end }}
+    </p>
+    {{ with .Params.subtitle }}<p class="project-detail-short">{{ . }}</p>{{ end }}
+  </header>
+
+  <div class="project-detail-grid">
+    <div class="project-detail-main">
+      {{- if .Params.video }}
+      <a class="project-video" href="https://youtu.be/{{ .Params.video }}" target="_blank" rel="noopener noreferrer" data-yt="{{ .Params.video }}" data-title="{{ .Params.videoTitle | default .Title }}">
+        {{ with .Params.image }}<img src="{{ . | relURL }}" alt="">{{ end }}
+        <span class="project-video-play" aria-hidden="true"></span>
+        <span class="project-video-label">{{ i18n "projectPlay" }}：{{ .Params.videoTitle | default .Title }}</span>
+      </a>
+      {{- else if .Params.image }}
+      <figure class="project-hero"><img src="{{ .Params.image | relURL }}" alt="{{ .Params.imageAlt | default .Title }}">{{ with .Params.imageAlt }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+      {{- end }}
+
+      <div class="project-detail-lead">{{ .Summary }}</div>
+
+      {{- with .Params.highlights }}
+      <ul class="project-highlights" aria-label="{{ i18n "projectHighlights" }}">
+        {{- range . }}<li><strong>{{ .value }}</strong><span>{{ .label }}</span></li>{{ end }}
+      </ul>
+      {{- end }}
+
+      {{- with .Params.gallery }}
+      <div class="project-gallery">
+        {{- range . }}
+        <figure class="{{ if .wide }}is-wide{{ end }}{{ if .contain }} is-contain{{ end }}">
+          {{- if .video }}
+          <video autoplay muted loop playsinline preload="metadata" poster="{{ .src | relURL }}" aria-label="{{ .caption }}"><source src="{{ .video | relURL }}" type="video/mp4"></video>
+          {{- else }}
+          <a href="{{ .src | relURL }}" target="_blank" rel="noopener"><img src="{{ .src | relURL }}" alt="{{ .caption }}" loading="lazy" decoding="async"></a>
+          {{- end }}
+          <figcaption>{{ .caption }}</figcaption>
+        </figure>
+        {{- end }}
+      </div>
+      {{- end }}
+
+      {{- if .Truncated }}
+      <section class="project-detail-section">
+        <h3>{{ i18n "projectDetail" }}</h3>
+        <div class="project-detail-body">{{ replace .Content .Summary "" | safeHTML }}</div>
+      </section>
+      {{- end }}
+
+      {{- with .Params.work }}
+      <section class="project-detail-section">
+        <h3>{{ i18n "projectWork" }}</h3>
+        <ul class="project-card-points">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      </section>
+      {{- end }}
+
+      {{- with .Params.outcomes }}
+      <section class="project-detail-section">
+        <h3>{{ i18n "projectOutcomes" }}</h3>
+        <ul class="project-card-points">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      </section>
+      {{- end }}
+
+      {{- with .Params.papers }}
+      <section class="project-detail-section">
+        <h3>{{ i18n "projectPapers" }}</h3>
+        <ol class="project-papers">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ol>
+      </section>
+      {{- end }}
+
+      {{- with .Params.links }}
+      <section class="project-detail-section">
+        <h3>{{ i18n "projectLinks" }}</h3>
+        <ul class="project-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a></li>{{ end }}</ul>
+      </section>
+      {{- end }}
+    </div>
+
+    <aside class="project-detail-side">
+      <dl class="project-facts">
+        {{- with .Params.number }}<div><dt>{{ i18n "projectNumber" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{- with .Params.period }}<div><dt>{{ i18n "projectPeriod" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{- with .Params.investigators }}<div><dt>{{ i18n "projectInvestigators" }}</dt><dd>{{ delimit . "<br>" | safeHTML }}</dd></div>{{ end }}
+        {{- with .Params.partner }}<div><dt>{{ i18n "partner" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{- with .Params.category }}<div><dt>{{ i18n "projectCategory" }}</dt><dd>{{ i18n (printf "cat_%s" .) }}</dd></div>{{ end }}
+        {{- with $dir }}<div><dt>{{ i18n "projectDirection" }}</dt><dd><a href="{{ relLangURL (printf "research/#%s" $p.Params.direction) }}">{{ . }} <span aria-hidden="true">→</span></a></dd></div>{{ end }}
+      </dl>
+      <a class="project-back" href="{{ relLangURL (printf "projects/#%s" .File.ContentBaseName) }}"><span aria-hidden="true">←</span> {{ i18n "projectBack" }}</a>
+    </aside>
+  </div>
+</article>
+<script>
+(function () {
+  // 影片自動、靜音、循環播放。YouTube 進入畫面時才載入；嵌在其他頁面（預覽）時保留封面，點擊後才載入。
+  var embed = function (a) {
+    var id = a.dataset.yt, f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&mute=1&loop=1&playlist=' + id + '&playsinline=1&rel=0';
+    f.title = a.dataset.title;
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    var w = document.createElement('div'); w.className = 'project-video is-playing'; w.appendChild(f);
+    a.replaceWith(w);
+  };
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.project-video[data-yt]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); embed(a); });
+    if (framed || reduce || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io.disconnect(); embed(a); } }, { threshold: .4 });
+    io.observe(a);
+  });
+  if (reduce) document.querySelectorAll('.project-gallery video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+})();
+</script>
+{{ end }}

@@ -1,87 +1,44 @@
+{{ define "head" }}{{ partial "head-additions.html" . }}{{ partial "projects-css.html" . }}{{ end }}
 {{ define "main" }}
 {{ partial "page-heading.html" . }}
 {{- $all := where .Pages "Kind" "page" -}}
-{{- $ongoing := (where $all "Params.status" "ongoing").ByWeight -}}
-{{- $completed := (where $all "Params.status" "completed").ByWeight -}}
-{{- $dirs := dict }}
-{{- with site.GetPage "/research" }}{{ range .Params.directions }}{{ $dirs = merge $dirs (dict .id .title) }}{{ end }}{{ end }}
-<article class="site-container page-shell">
+{{- $groups := slice (dict "id" "ongoing" "title" (i18n "ongoingProjects") "pages" (where $all "Params.status" "ongoing").ByWeight) (dict "id" "completed" "title" (i18n "completedProjects") "pages" (where $all "Params.status" "completed").ByWeight) -}}
+<article class="site-container page-shell has-toc">
+  <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
+    {{- range $groups }}{{ if .pages }}<a href="#{{ .id }}">{{ .title }}</a>{{ end }}{{ end -}}
+  </nav>
   <div class="page-content projects-page">
     {{ partial "render-content.html" . }}
-
-    <section class="projects-section" id="ongoing" aria-labelledby="ongoing-title">
-      <header class="projects-section-head">
-        <h2 id="ongoing-title">{{ i18n "ongoingProjects" }}</h2>
-        <span class="projects-count">{{ len $ongoing }}</span>
-      </header>
-      <div class="project-cards">
-      {{- range $ongoing }}
-        {{- $p := . }}
-        <article class="project-card" id="{{ .File.ContentBaseName }}">
-          <p class="project-card-top">
-            <span class="project-status"><span aria-hidden="true"></span>{{ i18n "statusOngoing" }}</span>
-            {{- with .Params.category }}<span class="project-card-cat">{{ i18n (printf "cat_%s" .) }}</span>{{ end }}
+    {{- range $groups }}
+    {{- if .pages }}
+    <section class="project-group project-group--{{ .id }}" id="{{ .id }}" aria-labelledby="{{ .id }}-title">
+      <h2 class="project-group-title" id="{{ .id }}-title">{{ .title }}<span class="projects-count">{{ len .pages }}</span></h2>
+      <div class="project-rows">
+        {{- range .pages }}{{ $pg := . }}
+        <div class="project-row{{ if not (or .Params.thumb .Params.image) }} project-row--text{{ end }}" id="{{ .File.ContentBaseName }}">
+          <p class="project-row-date">
+            {{- with .Params.period }}<span>{{ . }}</span>{{ else }}<span>{{ if eq .Params.status "ongoing" }}{{ i18n "statusOngoing" }}{{ else }}{{ i18n "statusCompleted" }}{{ end }}</span>{{ end }}
+            {{- with .Params.category }}<span class="project-row-cat">{{ i18n (printf "cat_%s" .) }}</span>{{ end }}
           </p>
-          {{ with .Params.subtitle }}<p class="project-card-short">{{ . }}</p>{{ end }}
-          <h3>{{ .Title }}</h3>
-          <div class="project-card-goal">{{ .Content }}</div>
-          {{- with .Params.work }}
-          <ul class="project-card-points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-          {{- end }}
-          <footer class="project-card-foot">
-            {{- with .Params.partner }}<span>{{ i18n "partner" }}：{{ . }}</span>{{ end }}
-            {{- with .Params.direction }}{{ with index $dirs . }}<a href="{{ relLangURL (printf "research/#%s" $p.Params.direction) }}">{{ . }} <span aria-hidden="true">→</span></a>{{ end }}{{ end }}
-          </footer>
-        </article>
-      {{- else }}
-        <p class="project-empty">{{ i18n "noProjects" }}</p>
-      {{- end }}
-      </div>
-    </section>
-
-    <section class="projects-section" id="completed" aria-labelledby="completed-title">
-      <header class="projects-section-head">
-        <h2 id="completed-title">{{ i18n "completedProjects" }}</h2>
-        <span class="projects-count">{{ len $completed }}</span>
-      </header>
-      <div class="project-archive">
-      {{- range $completed }}
-        {{- $p := . }}
-        <details class="project-past" id="{{ .File.ContentBaseName }}">
-          <summary>
-            <span class="project-past-title">
-              {{ with .Params.subtitle }}<span class="project-past-short">{{ . }}</span>{{ end }}
-              <span class="project-past-name">{{ .Title }}</span>
-            </span>
-            <span class="project-past-meta">{{ with .Params.category }}{{ i18n (printf "cat_%s" .) }}{{ end }}{{ with .Params.partner }} · {{ . }}{{ end }}</span>
-            <span class="project-past-icon" aria-hidden="true"></span>
-          </summary>
-          <div class="project-past-body">
-            <div class="project-past-goal">
-              <h4 class="project-label">{{ i18n "projectGoal" }}</h4>
-              {{ .Content }}
-              {{- with .Params.direction }}{{ with index $dirs . }}<p class="project-past-dir"><a href="{{ relLangURL (printf "research/#%s" $p.Params.direction) }}">{{ i18n "projectDirection" }}：{{ . }} <span aria-hidden="true">→</span></a></p>{{ end }}{{ end }}
-            </div>
-            <div class="project-past-detail">
-              {{- with .Params.work }}
-              <h4 class="project-label">{{ i18n "projectWork" }}</h4>
-              <ul class="project-card-points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-              {{- end }}
-              {{- with .Params.outcomes }}
-              <h4 class="project-label">{{ i18n "projectOutcomes" }}</h4>
-              <ul class="project-card-points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-              {{- end }}
-              {{- with .Params.links }}
-              <ul class="project-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a></li>{{ end }}</ul>
-              {{- end }}
-            </div>
+          <div class="project-row-text">
+            {{ with .Params.subtitle }}<p class="project-row-short">{{ . }}</p>{{ end }}
+            <h3 class="project-row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+            <div class="project-row-summary">{{ .Summary }}</div>
+            <p class="project-row-meta">
+              {{- with .Params.partner }}<span>{{ i18n "partner" }}：{{ . }}</span>{{ end }}
+              {{- if or .Params.video .Params.clips }}<span class="project-row-flag">▶ {{ i18n "projectHasVideo" }}</span>{{ end }}
+              <span class="project-row-more">{{ i18n "projectMore" }} →</span>
+            </p>
           </div>
-        </details>
-      {{- else }}
-        <p class="project-empty">{{ i18n "noProjects" }}</p>
-      {{- end }}
+          {{- with (or .Params.thumb .Params.image) }}
+          <div class="project-row-media{{ if eq $pg.Params.thumbFit "contain" }} is-contain{{ end }}"><img src="{{ . | relURL }}" alt="" width="200" height="150" loading="lazy" decoding="async"></div>
+          {{- end }}
+        </div>
+        {{- end }}
       </div>
     </section>
+    {{- end }}
+    {{- end }}
   </div>
 </article>
 {{ end }}
