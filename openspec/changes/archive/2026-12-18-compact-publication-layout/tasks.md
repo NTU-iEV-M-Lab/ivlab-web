@@ -8,4 +8,4 @@
 
 - [x] 2.1 中英文內容同步：確認 `/publication/` 與 `/en/publication/` 版面一致（內容檔不需修改）
 - [x] 2.2 Hugo 建置與 check_seo.py 驗證（production 與 development 模式）
-- [ ] 2.3 私人預覽給維護者確認
+- [x] 2.3 私人預覽給維護者確認
