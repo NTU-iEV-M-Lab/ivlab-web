@@ -23,10 +23,17 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 </ul>
 </div>
 </div>
-<div class="highlight-media highlight-media--single">
+<div class="highlight-media">
+<figure class="highlight-figure">
 <div class="highlight-video">
 <iframe title="Autonomous straddle carrier at the Port of Taichung" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+<figcaption>Autonomous straddle carrier test at the Port of Taichung</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="Concept rendering of a straddle carrier in a container yard at the Port of Taichung"></div>
+<figcaption>Container yard and straddle carrier (concept rendering)</figcaption>
+</figure>
 </div>
 </article>
 
@@ -48,9 +55,13 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 </div>
 </div>
 <div class="highlight-media">
+<figure class="highlight-figure">
 <div class="highlight-video">
 <video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="Autonomous bus competition run, Dubai World Challenge 2023"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
+<figcaption>Autonomous bus competition run, 2023</figcaption>
+</figure>
+<figure class="highlight-figure">
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
 <img src="/ivlab-web/images/dubi_world_challenge2.jpg" alt="Dubai Challenge 2023">
@@ -61,61 +72,40 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <button class="card-btn c-next" id="dNext">&#10095;</button>
 <div class="card-dots" id="dDots"></div>
 </div>
+<figcaption>Team photos from 2019, 2021 and 2023</figcaption>
+</figure>
 </div>
 </article>
 
-<!-- NTU EAT: equal-width outdoor and indoor scene studies -->
-<article class="ntu-eat" aria-labelledby="ntu-eat-title">
-<div class="ntu-eat-intro">
-<div class="ntu-eat-heading">
-<p class="ntu-eat-eyebrow">NTU EAT / AMR</p>
+<article class="highlight" aria-labelledby="ntu-eat-title">
+<div class="highlight-intro">
+<div class="highlight-heading">
+<p class="highlight-eyebrow">NTU EAT / AMR</p>
 <h3 id="ntu-eat-title">NTU EAT — Campus Food Delivery Robot</h3>
 </div>
-<div class="ntu-eat-overview">
-<p>
-NTU EAT is an Autonomous Mobile Robot (AMR) developed by the lab, integrating multi-sensor fusion localization and dynamic obstacle avoidance algorithms. It achieves seamless indoor/outdoor navigation and interfaces with IoT-connected elevator systems to complete automatic boarding, floor traversal, and vertical delivery tasks. The system has been deployed and tested at NTU's College of Social Sciences, Taipei Expo Park, and other venues, validating a fully automated workflow from order placement to food pickup.
-</p>
-<ul class="ntu-eat-news">
-<li class="mb2"><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" class="link blue hover-dark-blue">NTU EAT Campus Delivery Robot – News Coverage</a></li>
+<div class="highlight-overview">
+<p>NTU EAT is an Autonomous Mobile Robot (AMR) developed by the lab, integrating multi-sensor fusion localization and dynamic obstacle avoidance algorithms. It achieves seamless indoor/outdoor navigation and interfaces with IoT-connected elevator systems to complete automatic boarding, floor traversal, and vertical delivery tasks. The system has been deployed and tested at NTU's College of Social Sciences, Taipei Expo Park, and other venues, validating a fully automated workflow from order placement to food pickup.</p>
+<ul class="highlight-links">
+<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" rel="noopener noreferrer">NTU EAT Campus Delivery Robot – News Coverage</a></li>
+<li><a href="https://www.youtube.com/watch?v=j1kVTjPE8es" target="_blank" rel="noopener noreferrer">Watch the outdoor video on YouTube</a></li>
+<li><a href="https://www.youtube.com/watch?v=lImeZVryTdc" target="_blank" rel="noopener noreferrer">Watch the indoor video on YouTube</a></li>
 </ul>
 </div>
 </div>
-
-<div class="ntu-eat-scenes">
-<section class="ntu-eat-scene" aria-labelledby="ntu-eat-outdoor">
-<div class="ntu-eat-scene-heading">
-<span class="ntu-eat-number" aria-hidden="true">01</span>
-<h4 id="ntu-eat-outdoor">Outdoors<span>Autonomous mobility on the road</span></h4>
+<div class="highlight-media">
+<figure class="highlight-figure">
+<div class="highlight-video">
+<iframe title="NTU EAT outdoor road scene video" src="https://www.youtube.com/embed/j1kVTjPE8es?rel=0&playsinline=1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<div class="ntu-eat-media">
-<iframe aria-label="NTU EAT outdoor road scene video" src="https://www.youtube.com/embed/j1kVTjPE8es?autoplay=0&mute=1&loop=1&playlist=j1kVTjPE8es&controls=1&rel=0&playsinline=1" width="560" height="315" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figcaption>Outdoor: autonomous navigation, sensor-fusion localization and obstacle avoidance</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video">
+<iframe title="NTU EAT indoor elevator scene video" src="https://www.youtube.com/embed/lImeZVryTdc?rel=0&playsinline=1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<p class="ntu-eat-feature-label">Project features</p>
-<ul class="ntu-eat-features">
-<li>Outdoor autonomous navigation</li>
-<li>Multi-sensor fusion localization</li>
-<li>Dynamic obstacle avoidance</li>
-</ul>
-<a class="ntu-eat-watch" href="https://www.youtube.com/watch?v=j1kVTjPE8es" target="_blank" rel="noopener noreferrer">Watch the outdoor video on YouTube <span aria-hidden="true">↗</span></a>
-</section>
-<section class="ntu-eat-scene" aria-labelledby="ntu-eat-indoor">
-<div class="ntu-eat-scene-heading">
-<span class="ntu-eat-number" aria-hidden="true">02</span>
-<h4 id="ntu-eat-indoor">Indoors<span>Elevator integration &amp; cross-floor delivery</span></h4>
+<figcaption>Indoor: elevator integration and multi-floor delivery</figcaption>
+</figure>
 </div>
-<div class="ntu-eat-media">
-<iframe aria-label="NTU EAT indoor elevator scene video" src="https://www.youtube.com/embed/lImeZVryTdc?autoplay=0&mute=1&loop=1&playlist=lImeZVryTdc&controls=1&rel=0&playsinline=1" width="560" height="315" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-<p class="ntu-eat-feature-label">Project features</p>
-<ul class="ntu-eat-features">
-<li>Indoor autonomous navigation</li>
-<li>Smart elevator integration</li>
-<li>Cross-floor delivery</li>
-</ul>
-<a class="ntu-eat-watch" href="https://www.youtube.com/watch?v=lImeZVryTdc" target="_blank" rel="noopener noreferrer">Watch the indoor video on YouTube <span aria-hidden="true">↗</span></a>
-</section>
-</div>
-<p class="ntu-eat-source">Features are drawn from the project overview; videos provide scene references.</p>
 </article>
 </section>
 

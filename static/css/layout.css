@@ -54,6 +54,9 @@
 .page-home .highlight .card-carousel { aspect-ratio: 16/9; }
 .page-home .highlight .card-track { height: 100%; }
 .page-home .highlight .card-track img { object-fit: contain; background: #e2e9e3; }
+.highlight-figure { margin: 0; min-width: 0; }
+.highlight-figure figcaption { padding: 10px 0 0; color: var(--muted); font-size: var(--type-small); line-height: var(--leading-ui); }
+.highlight-video img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .highlight-video { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 16/9; background: var(--night); }
 .highlight-video iframe, .highlight-video video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .page-home .highlights > article.ntu-eat { display: block; margin: 0; padding: clamp(24px,4vw,48px); background: var(--night); color: #e6eee9; }
@@ -167,4 +170,3 @@
 .project-links { margin: 0; padding: 0; list-style: none; font-size: var(--type-caption); }
 .project-links li { padding-top: 10px; border-top: 1px solid var(--line); }
 @media (max-width: 1000px) { .project-body { grid-template-columns: minmax(0,1fr); } }
-.highlight-media--single { grid-template-columns: minmax(0,1fr); max-width: 960px; margin-inline: auto; }

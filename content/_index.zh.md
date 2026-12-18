@@ -23,10 +23,17 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </ul>
 </div>
 </div>
-<div class="highlight-media highlight-media--single">
+<div class="highlight-media">
+<figure class="highlight-figure">
 <div class="highlight-video">
 <iframe title="臺中港自動駕駛跨運車影片" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
+<figcaption>臺中港自動駕駛跨運車實測</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="臺中港貨櫃場站與跨運車概念圖"></div>
+<figcaption>臺中港貨櫃場站與跨運車（概念圖）</figcaption>
+</figure>
 </div>
 </article>
 
@@ -48,9 +55,13 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </div>
 </div>
 <div class="highlight-media">
+<figure class="highlight-figure">
 <div class="highlight-video">
 <video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="2023 杜拜挑戰賽自駕巴士競賽實跑"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
+<figcaption>2023 自駕巴士競賽實跑</figcaption>
+</figure>
+<figure class="highlight-figure">
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
 
@@ -62,61 +73,40 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <button class="card-btn c-next" id="dNext">&#10095;</button>
 <div class="card-dots" id="dDots"></div>
 </div>
+<figcaption>2019、2021、2023 參賽照片</figcaption>
+</figure>
 </div>
 </article>
 
-<!-- NTU EAT：等寬的室外／室內場景展示 -->
-<article class="ntu-eat" aria-labelledby="ntu-eat-title">
-<div class="ntu-eat-intro">
-<div class="ntu-eat-heading">
-<p class="ntu-eat-eyebrow">NTU EAT / AMR</p>
+<article class="highlight" aria-labelledby="ntu-eat-title">
+<div class="highlight-intro">
+<div class="highlight-heading">
+<p class="highlight-eyebrow">NTU EAT / AMR</p>
 <h3 id="ntu-eat-title">NTU EAT 校園送餐機器人</h3>
 </div>
-<div class="ntu-eat-overview">
-<p>
-智慧車輛與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法。實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。
-</p>
-<ul class="ntu-eat-news">
-<li class="mb2"><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" class="link blue hover-dark-blue">NTUEAT 台大校園無人送餐實測新聞報導</a></li>
+<div class="highlight-overview">
+<p>智慧車輛與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法，實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。</p>
+<ul class="highlight-links">
+<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" rel="noopener noreferrer">NTUEAT 台大校園無人送餐實測新聞報導</a></li>
+<li><a href="https://www.youtube.com/watch?v=j1kVTjPE8es" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室外場景影片</a></li>
+<li><a href="https://www.youtube.com/watch?v=lImeZVryTdc" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室內場景影片</a></li>
 </ul>
 </div>
 </div>
-
-<div class="ntu-eat-scenes">
-<section class="ntu-eat-scene" aria-labelledby="ntu-eat-outdoor">
-<div class="ntu-eat-scene-heading">
-<span class="ntu-eat-number" aria-hidden="true">01</span>
-<h4 id="ntu-eat-outdoor">室外場景<span>道路自主移動</span></h4>
+<div class="highlight-media">
+<figure class="highlight-figure">
+<div class="highlight-video">
+<iframe title="NTU EAT 室外道路場景影片" src="https://www.youtube.com/embed/j1kVTjPE8es?rel=0&playsinline=1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<div class="ntu-eat-media">
-<iframe aria-label="NTU EAT 室外道路場景影片" src="https://www.youtube.com/embed/j1kVTjPE8es?autoplay=0&mute=1&loop=1&playlist=j1kVTjPE8es&controls=1&rel=0&playsinline=1" width="560" height="315" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<figcaption>室外：道路自主導航、多感測器融合定位與動態避障</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video">
+<iframe title="NTU EAT 室內電梯場景影片" src="https://www.youtube.com/embed/lImeZVryTdc?rel=0&playsinline=1" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<p class="ntu-eat-feature-label">專案功能</p>
-<ul class="ntu-eat-features">
-<li>室外自主導航</li>
-<li>多感測器融合定位</li>
-<li>動態避障</li>
-</ul>
-<a class="ntu-eat-watch" href="https://www.youtube.com/watch?v=j1kVTjPE8es" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室外場景影片 <span aria-hidden="true">↗</span></a>
-</section>
-<section class="ntu-eat-scene" aria-labelledby="ntu-eat-indoor">
-<div class="ntu-eat-scene-heading">
-<span class="ntu-eat-number" aria-hidden="true">02</span>
-<h4 id="ntu-eat-indoor">室內場景<span>電梯整合與跨樓層配送</span></h4>
+<figcaption>室內：智慧電梯整合與跨樓層配送</figcaption>
+</figure>
 </div>
-<div class="ntu-eat-media">
-<iframe aria-label="NTU EAT 室內電梯場景影片" src="https://www.youtube.com/embed/lImeZVryTdc?autoplay=0&mute=1&loop=1&playlist=lImeZVryTdc&controls=1&rel=0&playsinline=1" width="560" height="315" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-<p class="ntu-eat-feature-label">專案功能</p>
-<ul class="ntu-eat-features">
-<li>室內自主導航</li>
-<li>智慧電梯系統整合</li>
-<li>跨樓層配送</li>
-</ul>
-<a class="ntu-eat-watch" href="https://www.youtube.com/watch?v=lImeZVryTdc" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室內場景影片 <span aria-hidden="true">↗</span></a>
-</section>
-</div>
-<p class="ntu-eat-source">功能摘自專案介紹；影片提供場景參考。</p>
 </article>
 </section>
 
