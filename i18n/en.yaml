@@ -28,26 +28,14 @@
 
 - id: eventPoster
   translation: "Official event poster"
-- id: eventEnded
-  translation: "This event has ended."
-- id: eventDates
-  translation: "Dates"
-- id: eventVenue
-  translation: "Venue"
 - id: eventDeadline
   translation: "Registration deadline"
 - id: keynoteTitle
   translation: "Keynote title"
 - id: eventTopics
-  translation: "Event topics"
+  translation: "Topics"
 - id: upcomingEvents
   translation: "Upcoming events"
-- id: pastEvents
-  translation: "Past events"
-- id: noUpcomingEvents
-  translation: "There are no upcoming events at the moment."
-- id: noPastEvents
-  translation: "No past events are listed yet."
 - id: allEvents
   translation: "All news & events"
 - id: newsHeading
@@ -99,3 +87,21 @@
   translation: "Research scope"
 - id: projectOutcomes
   translation: "Outcomes"
+- id: uvrdcURL
+  translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"
+- id: eventUpcoming
+  translation: "Upcoming"
+- id: eventFullRecord
+  translation: "Full event record"
+- id: eventOrganizers
+  translation: "Organizers"
+- id: eventProgram
+  translation: "Program"
+- id: noEvents
+  translation: "No events are listed yet."
+- id: eventPagerLabel
+  translation: "More events"
+- id: olderEvent
+  translation: "Older event"
+- id: newerEvent
+  translation: "Newer event"

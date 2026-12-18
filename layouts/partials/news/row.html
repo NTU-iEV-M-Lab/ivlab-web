@@ -1,0 +1,21 @@
+{{- /* 活動列表的一列（消息與活動頁、首頁共用）。
+     參數：dict "e"（news/event.html 整理的一則活動）"year"（true 時在日期下方顯示年份，用於沒有年份標題的區塊）。標題為 h3，放在 h2 區塊下。 */ -}}
+{{- $e := .e -}}
+<article class="event-row{{ if not $e.image }} event-row--text{{ end }}">
+  <p class="event-row-date"><time datetime="{{ $e.start }}">{{ $e.dates.short }}</time>{{ if .year }}<span class="event-row-year">{{ substr $e.start 0 4 }}</span>{{ end }}</p>
+  <div class="event-row-text">
+    {{- if $e.upcoming }}
+    <p class="event-row-meta"><span class="event-row-flag">{{ i18n "eventUpcoming" }}</span></p>
+    {{- end }}
+    <h3 class="event-row-title"><a href="{{ $e.url }}">{{ $e.title }}</a></h3>
+    {{- with $e.summary }}
+    <p class="event-row-summary">{{ . }}</p>
+    {{- end }}
+    {{- with $e.venue }}
+    <p class="event-row-venue">{{ . }}</p>
+    {{- end }}
+  </div>
+  {{- with $e.image }}
+  <div class="event-row-media{{ if $e.portrait }} is-portrait{{ end }}"><img src="{{ . }}" alt="" width="168" height="126" loading="lazy" decoding="async" onerror="var m=this.parentNode;m.parentNode.classList.add('event-row--text');m.remove()"></div>
+  {{- end }}
+</article>

@@ -1,0 +1,31 @@
+{{- /* 活動日期文字。參數：dict "start" "end"（YYYY-MM-DD，或只有月份 YYYY-MM）"lang"。
+     回傳 dict：full（含年份，如「2026 年 12 月 11–14 日」）、short（不含年份，如「12 月 11–14 日」，供依年份分組的列表）。 */ -}}
+{{- $en := eq .lang "en" -}}
+{{- $sv := .start -}}{{- $ev := .end | default .start -}}
+{{- $sm := eq (len $sv) 7 -}}{{- $em := eq (len $ev) 7 -}}
+{{- $s := time.AsTime (cond $sm (printf "%s-01" $sv) $sv) -}}
+{{- $e := time.AsTime (cond $em (printf "%s-01" $ev) $ev) -}}
+{{- $sameYear := eq $s.Year $e.Year -}}
+{{- $sameMonth := and $sameYear (eq (int $s.Month) (int $e.Month)) -}}
+{{- $sameDay := and $sameMonth (eq $s.Day $e.Day) (eq $sm $em) -}}
+{{- $full := "" -}}{{- $short := "" -}}
+{{- if $en -}}
+  {{- if or $sm $em -}}
+    {{- if $sameMonth }}{{ $full = $s.Format "January 2006" }}{{ $short = $s.Format "Jan" }}
+    {{- else if $sameYear }}{{ $full = printf "%s – %s" ($s.Format "January") ($e.Format "January 2006") }}{{ $short = printf "%s–%s" ($s.Format "Jan") ($e.Format "Jan") }}
+    {{- else }}{{ $full = printf "%s – %s" ($s.Format "January 2006") ($e.Format "January 2006") }}{{ $short = printf "%s–%s" ($s.Format "Jan") ($e.Format "Jan") }}{{ end -}}
+  {{- else if $sameDay }}{{ $full = $s.Format "January 2, 2006" }}{{ $short = $s.Format "Jan 2" }}
+  {{- else if $sameMonth }}{{ $full = printf "%s %d–%d, %d" ($s.Format "January") $s.Day $e.Day $s.Year }}{{ $short = printf "%s %d–%d" ($s.Format "Jan") $s.Day $e.Day }}
+  {{- else if $sameYear }}{{ $full = printf "%s – %s" ($s.Format "January 2") ($e.Format "January 2, 2006") }}{{ $short = printf "%s – %s" ($s.Format "Jan 2") ($e.Format "Jan 2") }}
+  {{- else }}{{ $full = printf "%s – %s" ($s.Format "January 2, 2006") ($e.Format "January 2, 2006") }}{{ $short = printf "%s – %s" ($s.Format "Jan 2") ($e.Format "Jan 2, 2006") }}{{ end -}}
+{{- else -}}
+  {{- if or $sm $em -}}
+    {{- if $sameMonth }}{{ $full = printf "%d 年 %d 月" $s.Year (int $s.Month) }}{{ $short = printf "%d 月" (int $s.Month) }}
+    {{- else if $sameYear }}{{ $full = printf "%d 年 %d–%d 月" $s.Year (int $s.Month) (int $e.Month) }}{{ $short = printf "%d–%d 月" (int $s.Month) (int $e.Month) }}
+    {{- else }}{{ $full = printf "%d 年 %d 月–%d 年 %d 月" $s.Year (int $s.Month) $e.Year (int $e.Month) }}{{ $short = printf "%d 月–%d 年 %d 月" (int $s.Month) $e.Year (int $e.Month) }}{{ end -}}
+  {{- else if $sameDay }}{{ $full = printf "%d 年 %d 月 %d 日" $s.Year (int $s.Month) $s.Day }}{{ $short = printf "%d 月 %d 日" (int $s.Month) $s.Day }}
+  {{- else if $sameMonth }}{{ $full = printf "%d 年 %d 月 %d–%d 日" $s.Year (int $s.Month) $s.Day $e.Day }}{{ $short = printf "%d 月 %d–%d 日" (int $s.Month) $s.Day $e.Day }}
+  {{- else if $sameYear }}{{ $full = printf "%d 年 %d 月 %d 日–%d 月 %d 日" $s.Year (int $s.Month) $s.Day (int $e.Month) $e.Day }}{{ $short = printf "%d 月 %d 日–%d 月 %d 日" (int $s.Month) $s.Day (int $e.Month) $e.Day }}
+  {{- else }}{{ $full = printf "%d 年 %d 月 %d 日–%d 年 %d 月 %d 日" $s.Year (int $s.Month) $s.Day $e.Year (int $e.Month) $e.Day }}{{ $short = printf "%d 月 %d 日–%d 年 %d 月 %d 日" (int $s.Month) $s.Day $e.Year (int $e.Month) $e.Day }}{{ end -}}
+{{- end -}}
+{{- return dict "full" $full "short" $short -}}

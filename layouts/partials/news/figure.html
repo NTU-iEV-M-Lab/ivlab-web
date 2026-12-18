@@ -1,0 +1,10 @@
+{{- /* 活動頁的一張圖片（照片或海報），點擊在新分頁開啟原圖。
+     參數：dict "m"（src alt caption width height portrait）"lead"（true 為主圖）。 */ -}}
+{{- $m := .m -}}
+{{- $src := partial "news/url.html" $m.src -}}
+<figure class="event-figure{{ if .lead }} event-figure--lead{{ end }}{{ if $m.portrait }} is-portrait{{ end }}">
+  <a href="{{ $src }}" target="_blank" rel="noopener"><img src="{{ $src }}" alt="{{ $m.alt }}"{{ if $m.width }} width="{{ $m.width }}" height="{{ $m.height }}"{{ end }}{{ if not .lead }} loading="lazy"{{ end }} decoding="async"></a>
+  {{- with $m.caption }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

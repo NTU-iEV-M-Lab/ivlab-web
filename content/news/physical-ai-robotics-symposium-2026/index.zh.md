@@ -4,6 +4,7 @@ originalTitle: "International Physical AI & Robotics Symposium 2026"
 description: "2026 國際物理人工智慧與機器人研討會於臺中亞洲大學舉行，李綱教授受邀發表專題演講，主題為全域自主系統的安全實體與邊緣 AI 系統晶片。"
 date: 2026-12-03
 endDate: 2026-12-04
+uvrdc: "international-physical-ai-robotics-symposium-2026"
 eventType: "國際學術研討會"
 location: "亞洲大學現代美術館，臺中"
 registrationDeadline: 2026-11-19

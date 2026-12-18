@@ -1,0 +1,131 @@
+{{- /* 活動單頁內容：所有活動（實驗室撰寫或由中心清單產生）使用同一版型，沒有資料的區塊直接省略。
+     順序：原文標題 → 日期／類型／地點（近期活動加報名）→ 主辦 → 摘要 → 圖片 → 內文 → 受邀演講 → 議程 → 主題 → 連結 → 上一則／下一則。
+     參數為活動 Page。 */ -}}
+{{- $p := . -}}
+{{- $e := partial "news/event.html" $p -}}
+{{- $en := eq $p.Lang "en" -}}
+{{- $register := slice -}}{{- $links := slice -}}
+{{- range $p.Params.links -}}
+  {{- if eq .kind "register" }}{{ if $e.upcoming }}{{ $register = $register | append . }}{{ end }}
+  {{- else }}{{ $links = $links | append . }}{{ end -}}
+{{- end -}}
+{{- /* 中心的完整活動紀錄：產生的頁面有 recordURL；實驗室頁面以 uvrdc 欄位找對應的中心活動 */ -}}
+{{- $record := $p.Params.recordURL | default "" -}}
+{{- with $p.Params.uvrdc }}{{ with site.GetPage (printf "/news/%s" .) }}{{ $record = .Params.recordURL | default "" }}{{ end }}{{ end -}}
+
+{{- /* 圖片：照片與海報共用同一組件；第一張為主圖 */ -}}
+{{- $media := slice -}}
+{{- range $p.Params.photos -}}
+  {{- $w := .width | default 0 }}{{ $h := .height | default 0 -}}
+  {{- $local := printf "static%s" .src -}}
+  {{- if and (not $w) (hasPrefix .src "/") (fileExists $local) }}{{ $cfg := imageConfig $local }}{{ $w = $cfg.Width }}{{ $h = $cfg.Height }}{{ end -}}
+  {{- $media = $media | append (dict "src" .src "alt" (.alt | default $p.Title) "caption" (.caption | default "") "width" $w "height" $h "portrait" (and $w $h (gt (float $h) (float $w)))) -}}
+{{- end -}}
+{{- with $p.Params.poster -}}
+  {{- $w := 0 }}{{ $h := 0 }}{{ $local := printf "static%s" . -}}
+  {{- if and (hasPrefix . "/") (fileExists $local) }}{{ $cfg := imageConfig $local }}{{ $w = $cfg.Width }}{{ $h = $cfg.Height }}{{ end -}}
+  {{- $media = $media | append (dict "src" . "alt" ($p.Params.posterAlt | default $p.Title) "caption" (i18n "eventPoster") "width" $w "height" $h "portrait" true) -}}
+{{- end -}}
+
+{{- /* 摘要與內文第一段相同時不重複顯示 */ -}}
+{{- $summary := $p.Params.summary -}}
+{{- with $summary -}}
+  {{- $first := trim (index (split $p.Content "</p>") 0 | plainify | htmlUnescape) " \n\t" -}}
+  {{- if or (eq $first .) (hasPrefix $first .) }}{{ $summary = "" }}{{ end -}}
+{{- end -}}
+<div class="event-article">
+  <header class="event-head">
+    {{- with $p.Params.originalTitle }}
+    <p class="event-original" lang="en">{{ . }}</p>
+    {{- end }}
+    <p class="event-meta">
+      {{- if $e.upcoming }}<span class="event-row-flag">{{ i18n "eventUpcoming" }}</span>{{ end -}}
+      {{- with $e.type }}<span>{{ . }}</span>{{ end -}}
+      <span><time datetime="{{ $e.start }}">{{ $e.dates.full }}</time></span>
+      {{- with $e.venue }}<span>{{ . }}</span>{{ end -}}
+    </p>
+    {{- with $p.Params.organizers }}
+    <p class="event-organizers"><span class="event-label">{{ i18n "eventOrganizers" }}</span>{{ . }}</p>
+    {{- end }}
+    {{- with $register }}
+    <div class="event-register">
+      {{- range . }}<a class="news-action news-action-primary" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+      {{- with $p.Params.registrationDeadline }}{{ $d := time.AsTime . }}<span class="event-deadline">{{ i18n "eventDeadline" }}：{{ if $en }}{{ $d.Format "January 2, 2006" }}{{ else }}{{ printf "%d 年 %d 月 %d 日" $d.Year (int $d.Month) $d.Day }}{{ end }}</span>{{ end }}
+    </div>
+    {{- end }}
+  </header>
+
+  {{- with $summary }}
+  <p class="event-lede">{{ . }}</p>
+  {{- end }}
+
+  {{- with $media }}
+  {{- /* 兩張時並排；其他情況第一張為主圖，其餘排成格狀（2 或 4 張時兩欄，否則三欄） */ -}}
+  {{- $pair := eq (len .) 2 -}}
+  {{- $rest := cond $pair . (after 1 .) -}}
+  <div class="event-gallery">
+    {{- if not $pair }}{{ partial "news/figure.html" (dict "m" (index . 0) "lead" true) }}{{ end }}
+    {{- with $rest }}
+    <div class="event-gallery-grid{{ if in (slice 2 4) (len .) }} is-2col{{ end }}">
+      {{- range . }}{{ partial "news/figure.html" (dict "m" . "lead" false) }}{{ end }}
+    </div>
+    {{- end }}
+  </div>
+  {{- end }}
+
+  {{- with $p.Content }}
+  <div class="event-prose">{{ . }}</div>
+  {{- end }}
+
+  {{- with $p.Params.keynote }}
+  <aside class="event-keynote" aria-label="{{ .label }}">
+    <p class="event-label">{{ .label }}{{ with .time }}<span class="event-keynote-time">{{ . }}</span>{{ end }}</p>
+    <p class="event-keynote-name">{{ .speaker }}{{ with .speakerEn }} <span lang="en">{{ . }}</span>{{ end }}</p>
+    {{- with .affiliation }}<p class="event-keynote-affil">{{ . }}</p>{{ end }}
+    {{- with .talk }}<p class="event-keynote-talk"><span class="event-label">{{ i18n "keynoteTitle" }}</span>{{ . }}</p>{{ end }}
+  </aside>
+  {{- end }}
+
+  {{- with $p.Params.agenda }}
+  <section class="event-section" aria-labelledby="event-agenda-title">
+    <h2 id="event-agenda-title">{{ $p.Params.agendaLabel | default (i18n "eventProgram") }}</h2>
+    <ol class="event-agenda">
+      {{- range . }}
+      <li>
+        {{- with .time }}<span class="event-agenda-time">{{ . }}</span>{{ end }}
+        <div class="event-agenda-text">
+          <p class="event-agenda-title">{{ .title }}</p>
+          {{- with .description }}<p class="event-agenda-desc">{{ . }}</p>{{ end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+  {{- end }}
+
+  {{- with $p.Params.topics }}
+  <div class="event-topics-wrap">
+    <p class="event-label" id="event-topics-title">{{ i18n "eventTopics" }}</p>
+    <ul class="event-topics" aria-labelledby="event-topics-title">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+  </div>
+  {{- end }}
+
+  {{- if or $links $record }}
+  <div class="event-links">
+    {{- range $links }}<a class="news-action" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+    {{- with $record }}<a class="news-action" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "eventFullRecord" }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </div>
+  {{- end }}
+
+  {{- $older := false }}{{ $newer := false }}{{ $found := false -}}
+  {{- range (where site.RegularPages "Section" "news").ByDate -}}
+    {{- if $found }}{{ if not $newer }}{{ $newer = . }}{{ end }}
+    {{- else if eq .RelPermalink $p.RelPermalink }}{{ $found = true }}
+    {{- else }}{{ $older = . }}{{ end -}}
+  {{- end }}
+  <nav class="event-pager" aria-label="{{ i18n "eventPagerLabel" }}">
+    {{- with $older }}<a class="event-pager-link event-pager-older" href="{{ .RelPermalink }}" rel="prev"><span class="event-pager-dir"><span aria-hidden="true">← </span>{{ i18n "olderEvent" }}</span><span class="event-pager-title">{{ .Title }}</span></a>{{ end }}
+    {{- with $newer }}<a class="event-pager-link event-pager-newer" href="{{ .RelPermalink }}" rel="next"><span class="event-pager-dir">{{ i18n "newerEvent" }}<span aria-hidden="true"> →</span></span><span class="event-pager-title">{{ .Title }}</span></a>{{ end }}
+  </nav>
+  {{ with $p.Parent }}<p class="news-back"><a href="{{ .RelPermalink }}"><span aria-hidden="true">← </span>{{ i18n "allEvents" }}</a></p>{{ end }}
+</div>
