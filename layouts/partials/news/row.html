@@ -1,5 +1,5 @@
-{{- /* 活動列表的一列（實驗室與中心活動共用）。
-     參數：dict "e"（news/events.html 的一則活動）"year"（true 時在日期下方顯示年份，用於沒有年份標題的區塊）。標題為 h3，放在 h2 區塊下。 */ -}}
+{{- /* 活動列表的一列（消息與活動頁、首頁共用）。
+     參數：dict "e"（news/event.html 整理的一則活動）"year"（true 時在日期下方顯示年份，用於沒有年份標題的區塊）。標題為 h3，放在 h2 區塊下。 */ -}}
 {{- $e := .e -}}
 <article class="event-row{{ if not $e.image }} event-row--text{{ end }}">
   <p class="event-row-date"><time datetime="{{ $e.start }}">{{ $e.dates.short }}</time>{{ if .year }}<span class="event-row-year">{{ substr $e.start 0 4 }}</span>{{ end }}</p>
@@ -7,7 +7,7 @@
     {{- if $e.upcoming }}
     <p class="event-row-meta"><span class="event-row-flag">{{ i18n "eventUpcoming" }}</span></p>
     {{- end }}
-    <h3 class="event-row-title"><a href="{{ $e.url }}"{{ if $e.external }} target="_blank" rel="noopener"{{ end }}>{{ $e.title }}{{ if $e.external }}<span class="event-row-ext" aria-hidden="true">↗</span><span class="visually-hidden">{{ i18n "opensUvrdcSite" }}</span>{{ end }}</a></h3>
+    <h3 class="event-row-title"><a href="{{ $e.url }}">{{ $e.title }}</a></h3>
     {{- with $e.summary }}
     <p class="event-row-summary">{{ . }}</p>
     {{- end }}

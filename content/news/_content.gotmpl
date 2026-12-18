@@ -1,0 +1,110 @@
+{{- /* 無人載具研發設計中心（UVRDC）活動：每則在本網站產生一個活動頁（/news/<slug>/、/en/news/<slug>/）。
+     每次建置抓取 params.uvrdcEventsURL；抓不到或沒有活動時使用 data/uvrdc_events.json 備份。
+     線上清單的某則活動缺少完整內容（sections）時，改用備份中同一 slug 的那一則。
+     實驗室已有頁面的活動（content/news/ 各活動資料夾的 front matter 填了 uvrdc: <slug>）不另外產生頁面，
+     只留一個不輸出、不列出的頁面，供實驗室活動頁取得中心完整紀錄的網址。
+     產生的頁面使用與實驗室活動相同的 front matter 欄位，由 layouts/news/single.html 以同一版型呈現。 */ -}}
+{{- .EnableAllLanguages -}}
+{{- $lang := cond (eq .Site.Language.Lang "en") "en" "zh" -}}
+
+{{- /* 讀取清單 */ -}}
+{{- $bundled := site.Data.uvrdc_events.events | default slice -}}
+{{- $live := slice -}}
+{{- with site.Params.uvrdcEventsURL -}}
+  {{- with $r := resources.GetRemote . -}}
+    {{- with .Err -}}
+      {{- if eq $lang "zh" }}{{ warnf "UVRDC events: %s; using data/uvrdc_events.json" . }}{{ end -}}
+    {{- else -}}
+      {{- $live = ($r | transform.Unmarshal).events | default slice -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $byslug := dict -}}
+{{- range $bundled }}{{ $byslug = merge $byslug (dict .slug .) }}{{ end -}}
+{{- $events := $bundled -}}
+{{- with $live -}}
+  {{- $events = slice -}}
+  {{- range . -}}
+    {{- $e := . -}}
+    {{- if not $e.sections }}{{ with index $byslug $e.slug }}{{ $e = . }}{{ end }}{{ end -}}
+    {{- $events = $events | append $e -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* 實驗室活動頁對應的中心活動 slug（不重複產生），以及已被實驗室使用的路徑 */ -}}
+{{- $linked := slice -}}{{- $dirs := slice -}}
+{{- range os.ReadDir "content/news" -}}
+  {{- if .IsDir -}}
+    {{- $dir := .Name -}}
+    {{- $dirs = $dirs | append $dir -}}
+    {{- range os.ReadDir (printf "content/news/%s" $dir) -}}
+      {{- if and (not .IsDir) (strings.HasSuffix .Name ".md") -}}
+        {{- range findRESubmatch `(?m)^uvrdc:[ \t]*["']?([^"'\s#]+)` (os.ReadFile (printf "content/news/%s/%s" $dir .Name)) 1 -}}
+          {{- $linked = $linked | append (index . 1) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range $events -}}
+  {{- $e := . -}}
+  {{- if or (not $e.slug) (in $dirs $e.slug) }}{{ continue }}{{ end -}}
+  {{- $start := $e.date -}}
+  {{- $end := $e.endDate | default $e.date -}}
+  {{- $title := index $e.title $lang -}}
+  {{- $summary := (index ($e.summary | default dict) $lang) | default "" -}}
+  {{- $record := (index ($e.url | default dict) $lang) | default "" -}}
+  {{- $date := time.AsTime (cond (eq (len $start) 7) (printf "%s-01" $start) $start) -}}
+
+  {{- if in $linked $e.slug -}}
+    {{- $.AddPage (dict "path" $e.slug "title" $title "dates" (dict "date" $date)
+        "build" (dict "render" "never" "list" "never")
+        "params" (dict "recordURL" $record "linkedFromLab" true)) -}}
+    {{- continue -}}
+  {{- end -}}
+
+  {{- /* 照片：gallery；沒有 gallery 時以 image 為唯一一張 */ -}}
+  {{- $photos := slice -}}
+  {{- range $e.gallery -}}
+    {{- $photos = $photos | append (dict "src" .url "width" .width "height" .height
+        "alt" ((index (.alt | default dict) $lang) | default "")
+        "caption" ((index (.caption | default dict) $lang) | default "")) -}}
+  {{- end -}}
+  {{- if and (not $photos) $e.image }}{{ $photos = slice (dict "src" $e.image "alt" $title) }}{{ end -}}
+
+  {{- $links := slice -}}
+  {{- range index ($e.resources | default dict) $lang -}}
+    {{- $r := . -}}
+    {{- with $r.url }}{{ $links = $links | append (dict "label" ($r.label | default .) "url" . "kind" "external") }}{{ end -}}
+  {{- end -}}
+
+  {{- /* 內文：sections 轉成與 Markdown 相同的 h2 + 段落 */ -}}
+  {{- $body := "" -}}
+  {{- range index ($e.sections | default dict) $lang -}}
+    {{- with .title }}{{ $body = printf "%s<h2>%s</h2>\n" $body (htmlEscape .) }}{{ end -}}
+    {{- range .paragraphs }}{{ $body = printf "%s<p>%s</p>\n" $body (htmlEscape .) }}{{ end -}}
+  {{- end -}}
+
+  {{- $params := dict
+      "summary" $summary
+      "eventStart" $start "eventEnd" $end
+      "eventType" ((index ($e.format | default dict) $lang) | default "")
+      "location" ((index ($e.venue | default dict) $lang) | default "")
+      "organizers" ((index ($e.organizers | default dict) $lang) | default "")
+      "topics" ((index ($e.topics | default dict) $lang) | default slice)
+      "agenda" ((index ($e.agenda | default dict) $lang) | default slice)
+      "agendaLabel" ((index ($e.agendaLabel | default dict) $lang) | default "")
+      "photos" $photos
+      "cover" ($e.image | default "")
+      "links" $links
+      "recordURL" $record
+      "uvrdcSlug" $e.slug -}}
+  {{- $.AddPage (dict
+      "path" $e.slug
+      "title" $title
+      "description" $summary
+      "dates" (dict "date" $date)
+      "params" $params
+      "content" (dict "mediaType" "text/html" "value" $body)) -}}
+{{- end -}}

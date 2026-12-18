@@ -1,4 +1,4 @@
-{{- /* 首頁「最新消息」：只在有近期活動（實驗室或中心）時出現，最多三則；過去活動在消息與活動頁。 */ -}}
+{{- /* 首頁「最新消息」：只在有近期活動時出現，最多三則；過去活動在消息與活動頁。 */ -}}
 {{- $ev := partialCached "news/events.html" . .Lang -}}
 {{- with $ev.upcoming -}}
 {{- $newsPage := site.GetPage "/news" -}}

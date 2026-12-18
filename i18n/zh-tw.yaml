@@ -34,7 +34,7 @@
 - id: keynoteTitle
   translation: "專題演講"
 - id: eventTopics
-  translation: "活動主題"
+  translation: "主題"
 - id: upcomingEvents
   translation: "近期活動"
 - id: allEvents
@@ -92,10 +92,12 @@
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/"
 - id: eventUpcoming
   translation: "即將舉行"
-- id: opensUvrdcSite
-  translation: "（在無人載具研發設計中心網站開啟）"
-- id: uvrdcFullRecord
-  translation: "在無人載具研發設計中心網站查看完整紀錄"
+- id: eventFullRecord
+  translation: "完整活動紀錄"
+- id: eventOrganizers
+  translation: "主辦／參與"
+- id: eventProgram
+  translation: "議程"
 - id: noEvents
   translation: "目前沒有活動紀錄。"
 - id: eventPagerLabel

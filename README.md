@@ -56,18 +56,27 @@ hugo server -D
 
 ### 新增／管理活動（消息與活動）
 
-每則實驗室活動是 `content/news/` 下的一個資料夾，中英文各一個檔案：
+消息與活動頁的每一則活動都有本網站自己的活動頁（`/news/<資料夾或 slug>/`，英文 `/en/news/…/`），列表不區分來源，全部連到站內頁面。活動有兩種來源，但版面、欄位與排序完全相同：
 
-```bash
-hugo new news/2027-example-workshop/index.zh.md
-hugo new news/2027-example-workshop/index.en.md
-```
+1. **實驗室撰寫的活動**：`content/news/` 下的一個資料夾，中英文各一個檔案：
 
-- 檔案會依 `archetypes/news.md` 產生範本：必填只有 `title`、`date`、`summary`，其餘欄位（結束日、類型、地點、海報、照片、主題、受邀演講、連結）都是選填，範本內有中文註解。
-- 圖片放在 `static/events/`（照片較多時建一個與活動同名的子資料夾），front matter 以 `/events/檔名.jpg` 引用。列表縮圖依序使用 `cover` → `poster` → `photos` 的第一張；都沒有時該列只顯示文字。
-- **近期／過去活動自動判斷**：每次建置以臺灣日期比對結束日（`endDate`，未填則為 `date`）。尚未結束的活動列在「近期活動」並出現在首頁（最多三則），報名按鈕也只在此時顯示；結束後自動移到依年份排列的列表。網站每天自動重建一次。
-- **中心活動自動同步**：無人載具研發設計中心（UVRDC）的活動於建置時讀取中心網站的 `events.json`（`hugo.toml` 的 `uvrdcEventsURL`），讀不到時改用 `data/uvrdc_events.json` 備份。這些活動不需要在本網站維護，點擊後前往中心網站。
-- **避免重複**：若同一個活動實驗室也有自己的頁面，在 front matter 填 `uvrdc: <中心活動的 slug>`。列表只會顯示實驗室這一筆，活動頁會附上「在無人載具研發設計中心網站查看完整紀錄」連結。
+   ```bash
+   hugo new news/2027-example-workshop/index.zh.md
+   hugo new news/2027-example-workshop/index.en.md
+   ```
+
+2. **中心活動（自動產生）**：無人載具研發設計中心（UVRDC）網站輸出的 `events.json`（`hugo.toml` 的 `uvrdcEventsURL`）在每次建置時由 `content/news/_content.gotmpl`（Hugo content adapter）讀取，每則活動自動產生一個活動頁，不需要在本網站維護。讀不到時改用 `data/uvrdc_events.json` 備份；線上清單的某一則缺少完整內容（`sections`）時，改用備份中同一 slug 的那一則。更新備份：把中心網站最新的 `events.json` 覆蓋 `data/uvrdc_events.json`。
+
+- 檔案會依 `archetypes/news.md` 產生範本：必填只有 `title`、`date`、`summary`，其餘欄位都是選填，範本內有中文註解。
+- **統一的活動頁版型**（`layouts/partials/news/detail.html`）：依序為 原文標題 → 類型・日期・地點（近期活動加報名按鈕與截止日）→ 主辦 → 摘要 → 圖片 → 內文 → 受邀演講 → 議程 → 主題 → 連結 → 上一則／下一則。沒有資料的區塊自動省略。對應欄位：
+  - 類型 `eventType`、地點 `location`、原文標題 `originalTitle`、報名截止 `registrationDeadline`。
+  - 圖片：`photos`（照片）與 `poster`（海報）共用同一個圖片區，第一張為主圖、其餘排成格狀（共兩張時並排），每張可加 `caption`；直式圖片會放在淺色底板內並限制高度。點擊在新分頁開啟原圖。
+  - 內文：Markdown；用 `## 小標` 分段（中心活動的段落標題使用同一樣式）。
+  - `keynote`（本實驗室受邀演講）、`topics`（主題標籤）、`links`（連結按鈕；`kind: register` 只在活動結束前顯示在日期下方）。
+  - 中心活動另有議程（`agenda`）與主辦（`organizers`），以及「完整活動紀錄 ↗」連到中心網站的原始紀錄。
+- 圖片放在 `static/events/`（照片較多時建一個與活動同名的子資料夾），front matter 以 `/events/檔名.jpg` 引用。列表縮圖依序使用 `cover` → `poster` → `photos` 的第一張（中心活動為 `image`）；都沒有時該列只顯示文字。
+- **近期／過去活動自動判斷**：每次建置以臺灣日期比對結束日（`endDate`，未填則為 `date`；只有月份的日期以該月底判斷）。尚未結束的活動列在「近期活動」並出現在首頁（最多三則），報名按鈕也只在此時顯示；結束後自動移到依年份排列的列表。網站每天自動重建一次。
+- **避免重複**：若中心也有同一個活動，而實驗室想用自己的頁面，在 front matter 填 `uvrdc: <中心活動的 slug>`。中心清單就不會再產生那一則的頁面，實驗室頁面會附上「完整活動紀錄 ↗」連結。
 
 ### 新增圖片
 

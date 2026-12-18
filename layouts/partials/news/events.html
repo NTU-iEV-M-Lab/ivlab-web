@@ -1,72 +1,10 @@
-{{- /* 實驗室活動（content/news/）與無人載具研發設計中心（UVRDC）活動合併成同一份清單。
+{{- /* 消息與活動的完整清單：news 區塊的所有活動頁（實驗室撰寫的頁面，以及 content/news/_content.gotmpl 由中心清單產生的頁面）。
      參數：任一頁面（用來取得目前語言站台）。建議以 partialCached "news/events.html" . .Lang 呼叫。
-     中心活動：每次建置抓取 params.uvrdcEventsURL；抓不到時使用 data/uvrdc_events.json 備份。
-     實驗室已有頁面的活動（front matter 的 uvrdc 欄位）不重複列出中心那一筆。
-     回傳 dict：
-       upcoming（開始日由近到遠）、past（開始日由新到舊）：每則為 dict，欄位
-         title summary start end dates（news/dates.html 的 full/short）venue type image portrait
-         url external source（lab | uvrdc）upcoming
-       uvrdcURLs：中心活動 slug → 本語言的中心活動頁網址（含被去重的活動）。 */ -}}
-{{- $lang := cond (eq site.Language.Lang "en") "en" "zh" -}}
-{{- $today := partial "news/today.html" . -}}
+     回傳 dict：upcoming（開始日由近到遠）、past（開始日由新到舊），每則為 news/event.html 的欄位。 */ -}}
 {{- $items := slice -}}
-
-{{- /* 實驗室活動 */ -}}
-{{- $skip := slice -}}
 {{- range where site.RegularPages "Section" "news" -}}
-  {{- with .Params.uvrdc }}{{ $skip = $skip | append . }}{{ end -}}
-  {{- $start := .Date.Format "2006-01-02" -}}
-  {{- $end := partial "news/end-date.html" . -}}
-  {{- $img := "" -}}{{- $portrait := false -}}
-  {{- with .Params.cover }}{{ $img = . }}
-  {{- else }}{{ with .Params.poster }}{{ $img = . }}{{ $portrait = true }}
-  {{- else }}{{ with .Params.photos }}{{ $img = (index . 0).src }}{{ end }}{{ end }}{{ end -}}
-  {{- $items = $items | append (dict
-      "title" .Title
-      "summary" (.Params.summary | default .Description)
-      "start" $start "end" $end
-      "dates" (partial "news/dates.html" (dict "start" $start "end" $end "lang" $lang))
-      "venue" (.Params.location | default "")
-      "type" (.Params.eventType | default "")
-      "image" (cond (ne $img "") (partial "news/url.html" $img) "")
-      "portrait" $portrait
-      "url" .RelPermalink "external" false "source" "lab"
-      "upcoming" (ge $end $today)) -}}
+  {{- $items = $items | append (partial "news/event.html" .) -}}
 {{- end -}}
-
-{{- /* 中心活動 */ -}}
-{{- $feed := dict -}}
-{{- with site.Params.uvrdcEventsURL -}}
-  {{- with $r := resources.GetRemote . -}}
-    {{- with .Err -}}{{- warnf "UVRDC events: %s; using data/uvrdc_events.json" . -}}
-    {{- else -}}{{- $feed = $r | transform.Unmarshal -}}{{- end -}}
-  {{- end -}}
-{{- end -}}
-{{- if not $feed.events -}}{{- $feed = site.Data.uvrdc_events -}}{{- end -}}
-{{- $urls := dict -}}
-{{- range $feed.events -}}
-  {{- $url := index .url $lang -}}
-  {{- $urls = merge $urls (dict .slug $url) -}}
-  {{- if not (in $skip .slug) -}}
-    {{- $start := .date -}}
-    {{- $end := .endDate | default .date -}}
-    {{- /* 只有月份的日期，以該月最後可能的一天判斷是否結束 */ -}}
-    {{- $endCmp := cond (eq (len $end) 7) (printf "%s-31" $end) $end -}}
-    {{- $img := .image | default "" -}}
-    {{- $items = $items | append (dict
-        "title" (index .title $lang)
-        "summary" ((index .summary $lang) | default "")
-        "start" $start "end" $end
-        "dates" (partial "news/dates.html" (dict "start" $start "end" $end "lang" $lang))
-        "venue" ((index .venue $lang) | default "")
-        "type" ""
-        "image" $img
-        "portrait" (in (lower $img) "poster")
-        "url" $url "external" true "source" "uvrdc"
-        "upcoming" (ge $endCmp $today)) -}}
-  {{- end -}}
-{{- end -}}
-
 {{- $up := where $items "upcoming" true -}}
 {{- $past := where $items "upcoming" false -}}
-{{- return dict "upcoming" (sort $up "start" "asc") "past" (sort $past "start" "desc") "uvrdcURLs" $urls -}}
+{{- return dict "upcoming" (sort $up "start" "asc") "past" (sort $past "start" "desc") -}}

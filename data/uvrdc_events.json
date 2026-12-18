@@ -20,6 +20,268 @@
     "zh": "亞洲大學，臺灣臺中",
     "en": "Asia University, Taichung, Taiwan"
    },
+   "format": {
+    "zh": "國際研討會",
+    "en": "International symposium"
+   },
+   "organizers": {
+    "zh": "議程列活動於亞洲大學舉行，邀集國內外學研與產業講者。",
+    "en": "The program lists Asia University as the venue and features academic and industry speakers from Taiwan and abroad."
+   },
+   "topics": {
+    "zh": [
+     "實體人工智慧與機器人自主系統",
+     "安全實體與邊緣 AI 系統單晶片",
+     "AI 運算、資料基礎設施與規模化部署",
+     "醫療照護、輔助機器人與人機協作"
+    ],
+    "en": [
+     "Physical AI, robotics and autonomous systems",
+     "Secured physical and edge-AI systems on chip",
+     "AI compute, data infrastructure and deployment at scale",
+     "Healthcare, assistive robotics and human–machine collaboration"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "研討會宗旨與活動資訊",
+      "paragraphs": [
+       "「International Physical AI & Robotics Symposium 2026」預定於 2026 年 12 月 3 日至 4 日在臺中亞洲大學舉行，以「Turning Intelligence into Physical Action」為主題，探討人工智慧如何結合實體設備，透過感知、推理與動作執行，應用於機器人、工廠、載具與自主系統。首日 08:30 開始報到，兩日議程均自 09:00 展開，規劃專題演講及主題座談。"
+      ]
+     },
+     {
+      "title": "三大主軸：基礎設施、自主系統與醫療整合",
+      "paragraphs": [
+       "研討會規劃三大主軸：國家級 AI 資料與運算基礎設施及實體人工智慧、機器人與自主系統，以及醫療與臨床整合。議題涵蓋具身 AI、空間智慧、機器人控制、開發工具與部署流程，並延伸至智慧醫院、輔助裝置及居家照護。討論重點包括可靠性、安全性、人機協作，以及由原型驗證走向實際場域與規模化運作所需的系統條件。"
+      ]
+     },
+     {
+      "title": "李綱主任專題演講與座談",
+      "paragraphs": [
+       "依 V.1.8 議程，李綱主任將於 12 月 4 日 10:00–11:00 以「Secured Physical & Edge-AI System on Chip (SOC) for All-Domain Autonomous Systems」為題進行專題演講，主題聚焦全域自主系統所需之安全實體與邊緣 AI 系統單晶片，由亞洲大學副校長Shuenn-Tsong Young主持。",
+       "同日 11:20–12:30 的「Humanoid Architecture」座談由Chao-Ming Fu主持，議程列李綱主任與 Bijan Najafi、亞洲大學附屬醫院Li-Wei Chou共同與談，連結自主系統架構、人形機器人與醫療應用等跨領域議題。"
+      ]
+     },
+     {
+      "title": "國際講者與跨領域議題",
+      "paragraphs": [
+       "首日議程包括 Stanford University 的 Allison Okamura 分享醫院與居家輔助醫療機器人、Pegatron 的 David Kuo 探討從生成式 AI 邁向實體 AI、臺灣大學 Tsung-Wei Ke 談機器人學習，以及 Allwave 的 George Cheng 介紹無人航空系統基礎設施與自主運作。",
+       "第二日除李綱主任演講外，議程亦列 Bijan Najafi 線上分享健康照護議題、Osaka University 的 Yuichiro Yoshikawa 探討社交機器人，以及資訊工業策進會 Alex Chu 介紹開源基礎模型與機器人技術。活動資訊依中心提供之 V.1.8 議程整理，實際安排以主辦單位最新公告為準。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Purpose and Event Information",
+      "paragraphs": [
+       "International Physical AI & Robotics Symposium 2026 is scheduled for December 3–4, 2026, at Asia University in Taichung, Taiwan. Under the theme “Turning Intelligence into Physical Action,” it explores AI systems that sense, reason and act through robots, factories, vehicles and other autonomous systems. Registration begins at 08:30 on December 3; sessions start at 09:00 on both days and include keynotes and panel discussions."
+      ]
+     },
+     {
+      "title": "Three Tracks: Infrastructure, Autonomy and Healthcare",
+      "paragraphs": [
+       "The program brings together national AI data and compute infrastructure and physical AI; robotics, autonomous systems and real-world AI; and healthcare and clinical integration. Topics include embodied AI, spatial intelligence, robot control, developer tools and deployment workflows, extending to smart hospitals, assistive devices and home care. Reliability, safety and human–machine collaboration connect discussions of prototype validation with real-world operation at scale."
+      ]
+     },
+     {
+      "title": "Director Kang Li’s Keynote and Panel",
+      "paragraphs": [
+       "Version 1.8 lists Director Kang Li’s keynote, “Secured Physical & Edge-AI System on Chip (SOC) for All-Domain Autonomous Systems,” for December 4, 10:00–11:00. The session is chaired by Asia University Vice President Shuenn-Tsong Young.",
+       "The Humanoid Architecture panel follows at 11:20–12:30, moderated by Chao-Ming Fu. The listed panelists are Bijan Najafi, Director Kang Li and Li-Wei Chou of Asia University Hospital, connecting autonomous system architecture, humanoid robotics and healthcare applications."
+      ]
+     },
+     {
+      "title": "International Speakers and Interdisciplinary Topics",
+      "paragraphs": [
+       "The first day features Allison Okamura of Stanford University on assistive medical robotics from hospital to home, David Kuo of Pegatron on the transition from generative AI to physical AI, Tsung-Wei Ke of National Taiwan University on robot learning, and George Cheng of Allwave on UAS infrastructure and autonomous operations.",
+       "The second day also lists an online keynote by Bijan Najafi on healthcare and longevity, Yuichiro Yoshikawa of Osaka University on social robotics, and Alex Chu of the Institute for Information Industry on open-source foundation models and robotics. This announcement follows the Version 1.8 program supplied to the Center; final arrangements are subject to the organizer’s latest announcements."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "12/03 08:30–09:20",
+      "title": "報到與開幕",
+      "description": "08:30 開始報到；09:00 開幕，議程列亞洲大學校長蔡進發致詞及國家實驗研究院副院長Jun-Liang Lin主題致詞。"
+     },
+     {
+      "time": "12/03 09:20–10:20",
+      "title": "When Robots Care: Assistive Medical Robotics from Hospital to Home",
+      "description": "Allison Okamura（Stanford University）：從醫院到居家的輔助醫療機器人。"
+     },
+     {
+      "time": "12/03 10:20–11:20",
+      "title": "From Generative AI to Physical AI",
+      "description": "David Kuo（Pegatron）：從生成式 AI 邁向實體人工智慧。"
+     },
+     {
+      "time": "12/03 11:40–12:40",
+      "title": "座談：Physical AI & Robotics",
+      "description": "Ren-Hung Hwang主持，與談人為 Allison Okamura、David Kuo。"
+     },
+     {
+      "time": "12/03 13:40–14:40",
+      "title": "Robot Learning Beyond Imitation",
+      "description": "Tsung-Wei Ke（National Taiwan University）：超越模仿的機器人學習。"
+     },
+     {
+      "time": "12/03 14:40–15:40",
+      "title": "Physical AI for UAS Infrastructure & Autonomous Operations",
+      "description": "George Cheng（Allwave）：無人航空系統基礎設施與自主運作之實體人工智慧。"
+     },
+     {
+      "time": "12/03 16:00–17:30",
+      "title": "座談：Robotics in Action",
+      "description": "Kuan-Tsae Huang 主持，議程列 George Cheng、Tsung-Wei Ke、Pao-Ta Yu 參與討論。"
+     },
+     {
+      "time": "12/04 09:00–10:00",
+      "title": "Physical AI for Longevity（線上演講）",
+      "description": "Bijan Najafi：實體人工智慧於長壽與健康照護之應用。"
+     },
+     {
+      "time": "12/04 10:00–11:00",
+      "title": "Secured Physical & Edge-AI System on Chip (SOC) for All-Domain Autonomous Systems",
+      "description": "李綱主任專題演講；主持人為亞洲大學副校長Shuenn-Tsong Young。"
+     },
+     {
+      "time": "12/04 11:20–12:30",
+      "title": "座談：Humanoid Architecture",
+      "description": "Chao-Ming Fu主持，與談人為 Bijan Najafi、李綱主任及亞洲大學附屬醫院Li-Wei Chou。"
+     },
+     {
+      "time": "12/04 13:30–14:30",
+      "title": "Social Robotics: From Easier Conversations to Social Connections",
+      "description": "Yuichiro Yoshikawa（Osaka University）：從對話互動到社會連結的社交機器人。"
+     },
+     {
+      "time": "12/04 14:30–15:30",
+      "title": "Physics-AI and Robotics Driven by Open-Source Foundation Models",
+      "description": "Alex Chu（Institute for Information Industry）：開源基礎模型驅動的 AI 與機器人技術。"
+     },
+     {
+      "time": "12/04 15:50–17:20",
+      "title": "座談：Robotics Operational Management",
+      "description": "Augustine Tsai 主持，與談人為 Yuichiro Yoshikawa、Alex Chu。"
+     },
+     {
+      "time": "12/04 17:20–17:30",
+      "title": "閉幕",
+      "description": "Kuan-Tsae Huang（Asia University）閉幕致詞。"
+     }
+    ],
+    "en": [
+     {
+      "time": "12/03 08:30–09:20",
+      "title": "Registration and Opening",
+      "description": "Registration from 08:30; opening at 09:00, with Jeffrey JP Tsai and Jun-Liang Lin listed in the program."
+     },
+     {
+      "time": "12/03 09:20–10:20",
+      "title": "When Robots Care: Assistive Medical Robotics from Hospital to Home",
+      "description": "Allison Okamura, Stanford University: assistive medical robotics from hospital to home."
+     },
+     {
+      "time": "12/03 10:20–11:20",
+      "title": "From Generative AI to Physical AI",
+      "description": "David Kuo, Pegatron: the transition from generative AI to physical AI."
+     },
+     {
+      "time": "12/03 11:40–12:40",
+      "title": "Panel: Physical AI & Robotics",
+      "description": "Moderator: Ren-Hung Hwang; panelists: Allison Okamura and David Kuo."
+     },
+     {
+      "time": "12/03 13:40–14:40",
+      "title": "Robot Learning Beyond Imitation",
+      "description": "Tsung-Wei Ke, National Taiwan University: robot learning beyond imitation."
+     },
+     {
+      "time": "12/03 14:40–15:40",
+      "title": "Physical AI for UAS Infrastructure & Autonomous Operations",
+      "description": "George Cheng, Allwave: physical AI for UAS infrastructure and autonomous operations."
+     },
+     {
+      "time": "12/03 16:00–17:30",
+      "title": "Panel: Robotics in Action",
+      "description": "Moderator: Kuan-Tsae Huang; listed panelists: George Cheng, Tsung-Wei Ke and Pao-Ta Yu."
+     },
+     {
+      "time": "12/04 09:00–10:00",
+      "title": "Physical AI for Longevity (Online)",
+      "description": "Bijan Najafi: physical AI for longevity and healthcare."
+     },
+     {
+      "time": "12/04 10:00–11:00",
+      "title": "Secured Physical & Edge-AI System on Chip (SOC) for All-Domain Autonomous Systems",
+      "description": "Keynote by Director Kang Li; chaired by Shuenn-Tsong Young, Vice President of Asia University."
+     },
+     {
+      "time": "12/04 11:20–12:30",
+      "title": "Panel: Humanoid Architecture",
+      "description": "Moderator: Chao-Ming Fu; panelists: Bijan Najafi, Director Kang Li and Li-Wei Chou."
+     },
+     {
+      "time": "12/04 13:30–14:30",
+      "title": "Social Robotics: From Easier Conversations to Social Connections",
+      "description": "Yuichiro Yoshikawa, Osaka University: social robotics and social connections."
+     },
+     {
+      "time": "12/04 14:30–15:30",
+      "title": "Physics-AI and Robotics Driven by Open-Source Foundation Models",
+      "description": "Alex Chu, Institute for Information Industry: open-source foundation models and robotics."
+     },
+     {
+      "time": "12/04 15:50–17:20",
+      "title": "Panel: Robotics Operational Management",
+      "description": "Moderator: Augustine Tsai; panelists: Yuichiro Yoshikawa and Alex Chu."
+     },
+     {
+      "time": "12/04 17:20–17:30",
+      "title": "Closing Remarks",
+      "description": "Closing remarks by Kuan-Tsae Huang, Asia University."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": "兩日重點議程",
+    "en": "Two-Day Program Highlights"
+   },
+   "resources": {
+    "zh": [],
+    "en": []
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-physical-ai-2026-overview.webp",
+     "width": 1101,
+     "height": 1425,
+     "alt": {
+      "zh": "研討會介紹頁，列活動名稱、日期、地點與實體人工智慧之主題說明。",
+      "en": "Symposium overview listing the event title, dates, venue and physical AI themes."
+     },
+     "caption": {
+      "zh": "2026 國際實體人工智慧與機器人研討會介紹頁（V.1.8）：12 月 3–4 日，臺中亞洲大學。",
+      "en": "Symposium overview, Version 1.8: December 3–4, 2026, Asia University, Taichung."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-physical-ai-2026-day2.webp",
+     "width": 1101,
+     "height": 1425,
+     "alt": {
+      "zh": "第二日議程節錄，列李綱主任演講題目、時段與人形機器人架構座談。",
+      "en": "Second-day program excerpt listing Director Kang Li’s keynote title, time and Humanoid Architecture panel."
+     },
+     "caption": {
+      "zh": "12 月 4 日議程節錄（V.1.8），包含李綱主任 10:00 專題演講及 11:20 座談。",
+      "en": "December 4 program excerpt, Version 1.8, including Director Kang Li’s 10:00 keynote and 11:20 panel."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-physical-ai-2026-overview.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/international-physical-ai-robotics-symposium-2026/",
@@ -44,6 +306,129 @@
     "zh": "國立臺灣大學機械工程學系 ME103 進學講堂",
     "en": "ME103 Lecture Hall, Department of Mechanical Engineering, National Taiwan University"
    },
+   "format": {
+    "zh": "專題演講",
+    "en": "Seminar"
+   },
+   "organizers": {
+    "zh": "國立臺灣大學機械工程學系；講者：史丹佛大學航太系張福國教授。",
+    "en": "Department of Mechanical Engineering, NTU; speaker: Professor Fu-Kuo Chang, Department of Aeronautics and Astronautics, Stanford University."
+   },
+   "topics": {
+    "zh": [
+     "多功能材料與智慧感測網路",
+     "結構健康監測（SHM）",
+     "Fly-by-feel 與自主飛行"
+    ],
+    "en": [
+     "Multifunctional materials and intelligent sensor networks",
+     "Structural health monitoring (SHM)",
+     "Fly-by-feel and autonomous flight"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "讓結構感知自身狀態",
+      "paragraphs": [
+       "史丹佛大學航太系張福國教授於 2026 年 11 月 4 日 15:30，於臺大機械系 ME103 進學講堂進行「Structures That Feel」專題演講。演講以生物神經系統為啟發，說明嵌入智慧感測網路的多功能材料，如何使航空結構與基礎設施感知自身狀態及健康情形。"
+      ]
+     },
+     {
+      "title": "結構健康監測與診斷",
+      "paragraphs": [
+       "結構健康監測（Structural Health Monitoring, SHM）透過分布式感測資訊，協助評估結構狀態、辨識損傷並支援維護決策。演講連結智慧感測診斷與多功能複合材料，探討提升操作安全、運作效率及降低停機時間的研究方向。"
+      ]
+     },
+     {
+      "title": "Fly-by-feel 與自主飛行",
+      "paragraphs": [
+       "Fly-by-feel 借鏡鳥類感知環境變化的方式，透過機翼等結構的分布式感測，使飛行器掌握氣動環境與自身反應。相關研究應用涵蓋無人航空載具（UAV）及電動垂直起降飛行器（eVTOL），強調感測資訊與自主操作之間的整合。"
+      ]
+     },
+     {
+      "title": "講者研究背景",
+      "paragraphs": [
+       "張福國教授任教於史丹佛大學航太系，研究領域包括多功能材料、智慧結構、結構健康監測及感測診斷，並為美國航太學會（AIAA）與美國機械工程師學會（ASME）會士。本次交流提供材料、結構、感測與控制等領域師生跨域討論的機會。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Structures That Sense Their Own Condition",
+      "paragraphs": [
+       "Professor Fu-Kuo Chang of Stanford University’s Department of Aeronautics and Astronautics presents “Structures That Feel” at 15:30 on November 4, 2026, in NTU Mechanical Engineering’s ME103 Lecture Hall. Inspired by biological nervous systems, the seminar explores how multifunctional materials embedded with intelligent sensor networks can give aircraft structures and infrastructure awareness of their own physical condition and health."
+      ]
+     },
+     {
+      "title": "Structural Health Monitoring and Diagnostics",
+      "paragraphs": [
+       "Structural health monitoring (SHM) uses distributed sensing to assess structural condition, identify damage and support maintenance decisions. The seminar connects intelligent sensing diagnostics and multifunctional composites with research aimed at improving operational safety and efficiency and reducing downtime."
+      ]
+     },
+     {
+      "title": "Fly-by-Feel and Autonomous Flight",
+      "paragraphs": [
+       "Fly-by-feel draws inspiration from how birds sense changes in their environment. Distributed sensing in wings and other structures helps aircraft understand aerodynamic conditions and their own responses. Applications include unmanned aerial vehicles (UAVs) and electric vertical takeoff and landing (eVTOL) aircraft, emphasizing integration between sensing information and autonomous operation."
+      ]
+     },
+     {
+      "title": "Speaker Background",
+      "paragraphs": [
+       "Professor Chang’s research at Stanford encompasses multifunctional materials, intelligent structures, structural health monitoring and sensing diagnostics. He is a Fellow of the American Institute of Aeronautics and Astronautics (AIAA) and the American Society of Mechanical Engineers (ASME). The exchange connects students and researchers working across materials, structures, sensing and control."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "15:30",
+      "title": "Structures That Feel 專題演講",
+      "description": "張福國教授；ME103 進學講堂。"
+     }
+    ],
+    "en": [
+     {
+      "time": "15:30",
+      "title": "Structures That Feel",
+      "description": "Professor Fu-Kuo Chang; ME103 Lecture Hall."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "史丹佛大學張福國教授官方介紹",
+      "url": "https://profiles.stanford.edu/fu-kuo-chang"
+     }
+    ],
+    "en": [
+     {
+      "label": "Professor Fu-Kuo Chang’s official Stanford profile",
+      "url": "https://profiles.stanford.edu/fu-kuo-chang"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-chang-2026-poster.webp",
+     "width": 1262,
+     "height": 1785,
+     "alt": {
+      "zh": "臺大機械系專題演講海報，載有史丹佛大學張福國教授、Structures That Feel 題目、演講摘要、時間與地點。",
+      "en": "NTU Mechanical Engineering seminar poster with Stanford Professor Fu-Kuo Chang, the title Structures That Feel, an abstract, time and venue."
+     },
+     "caption": {
+      "zh": "張福國教授「Structures That Feel」專題演講海報：2026 年 11 月 4 日 15:30，ME103 進學講堂。",
+      "en": "Poster for Professor Fu-Kuo Chang’s “Structures That Feel” seminar: November 4, 2026, 15:30, ME103 Lecture Hall."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-chang-2026-poster.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/fu-kuo-chang-structures-that-feel-2026/",
@@ -68,6 +453,192 @@
     "zh": "關島大學及關島交流場域",
     "en": "University of Guam and exchange venues in Guam"
    },
+   "format": {
+    "zh": "學研互訪",
+    "en": "Academic exchange visit"
+   },
+   "organizers": {
+    "zh": "關島大學邀請；臺大無人載具研發設計中心主任李綱赴訪",
+    "en": "Invited by the University of Guam; visit by Kang Li, Director of the Unmanned Vehicles Research and Development Center, NTU"
+   },
+   "topics": {
+    "zh": [
+     "空中、海上與自主載具研究",
+     "師生交流、研究合作與人才訓練",
+     "產業及製造合作的可能性",
+     "西太平洋與印太區域長期合作"
+    ],
+    "en": [
+     "Research in aerial, maritime, and autonomous vehicles",
+     "Faculty and student exchange, collaborative research, and talent training",
+     "Potential industry and manufacturing collaboration",
+     "Long-term cooperation in the western Pacific and Indo-Pacific"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "訪問背景與校際交流",
+      "paragraphs": [
+       "國立臺灣大學無人載具研發設計中心主任李綱應關島大學（University of Guam, UOG）邀請，於2026年10月22日至23日赴關島進行學研交流。關島大學於同年10月16日發出正式邀請函，延續此前於臺北之初步聯繫，提出結合臺大無人載具專長與關島區域研究資源之合作方向。",
+       "此次訪問以學術研究、科技發展與人才培育為主要交流範圍，並透過與關島大學及關島經濟發展局代表之互動，建立校際合作與區域產業連結之基礎。本文依邀請函、訪問照片及相關機構公開資料，分項說明交流背景與後續合作研議重點。"
+      ]
+     },
+     {
+      "title": "無人與自主系統之研究合作方向",
+      "paragraphs": [
+       "邀請函所列研究方向涵蓋無人航空、海事載具及自主系統之技術研發，並提出評估關島地理環境於研究、測試與開發之應用條件。相關技術可結合環境感知、定位導航、任務規劃、載具控制與軟硬體整合，形成跨領域研究之共同主題。",
+       "從系統研發角度，後續可依空中或海上任務需求，研議感測資料取得、定位可靠度、通訊條件及系統驗證方式，並比較模擬、地面整合與實際環境之測試需求。此類工作重點在於界定技術問題與評估方法，作為共同研究提案及實驗設計之依據。"
+      ]
+     },
+     {
+      "title": "師生交流與無人系統人才培育",
+      "paragraphs": [
+       "校際人才合作方向包括教師與學生交流、共同研究、專業訓練及新興科技技能培育。關島大學邀請函提及工程學院、NASA Guam Space Grant Program、UOG Drone Corps及Sea Grant等既有資源，提供工程教育、研究參與與區域人才需求之合作脈絡。",
+       "依關島大學公開介紹，Drone Corps結合無人機知識課程、操作實習與任務參與，應用範圍包括遙測、航測、影像資料取得及環境相關任務。此一培育模式可作為後續比較操作訓練、研究實作與專業實習之參考，進一步研議雙方在課程主題、技術專長及師生交流上的互補方式。"
+      ]
+     },
+     {
+      "title": "海洋與環境監測之跨域研究背景",
+      "paragraphs": [
+       "關島大學Sea Grant公開研究方向涵蓋海岸生態、永續漁業與養殖、社區韌性，以及環境教育與人才發展。其區域研究與推廣工作提供海洋科學、環境監測及應用研究之背景，與邀請函所列海事及自主載具合作方向具有議題上的連結。",
+       "無人載具相關研究可依實際科學問題，研議影像與感測資料蒐集、任務覆蓋範圍、資料品質及長期觀測需求。透過工程與海洋環境專業之協作，可將載具性能評估與研究資料需求共同納入後續題目設計。"
+      ]
+     },
+     {
+      "title": "關島經濟發展局交流與區域產學連結",
+      "paragraphs": [
+       "訪團另與關島經濟發展局（Guam Economic Development Authority, GEDA）代表交流。依GEDA官方介紹，其業務涉及經濟發展、投資促進與企業支援，並推動產業多元化。與此類區域機構之交流，有助於了解學術研發以外之產業條件與合作需求。",
+       "邀請函提出之產業合作範圍，包括結合學界、產業及政府資源，評估研究、開發、製造與組裝能力之連結。後續研議可就技術成熟度、供應鏈配合、專業人力及在地應用需求進行分析，以利界定研究成果應用與產學合作之適當範圍。"
+      ]
+     },
+     {
+      "title": "後續合作研議與長期交流",
+      "paragraphs": [
+       "此次訪問延伸既有聯繫，為後續校際研究、人才交流及西太平洋區域合作提供基礎。可持續研議之事項包括共同研究主題、教師與學生參與方式、專業訓練內容、共同提案及外部研究資源之銜接。",
+       "後續工作宜依研究需求與專長互補性，確認參與單位、工作分工、資料及設備條件、階段目標與成果評估方式。各項研究、訓練及測試安排，依雙方確認之範圍與相關執行條件辦理。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Visit Background and Interuniversity Exchange",
+      "paragraphs": [
+       "At the invitation of the University of Guam (UOG), Kang Li, Director of the Unmanned Vehicles Research and Development Center, National Taiwan University (NTU), visited Guam on October 22–23, 2026. UOG issued its formal invitation on October 16, following preliminary contacts in Taipei, proposing collaboration that connects NTU’s unmanned vehicle expertise with Guam’s regional research resources.",
+       "The visit addressed academic research, technology development, and professional education. Engagement with representatives of UOG and the Guam Economic Development Authority provided a basis for interuniversity and regional industry connections. This account draws on the invitation, visit photographs, and official institutional information to explain the context and prospective areas for further work."
+      ]
+     },
+     {
+      "title": "Research Directions in Unmanned and Autonomous Systems",
+      "paragraphs": [
+       "The invitation identified unmanned aviation, maritime vehicles, and autonomous systems as potential research areas, including assessment of Guam’s geographic setting for research, testing, and development. Environmental perception, localization and navigation, mission planning, control, and hardware–software integration provide possible interdisciplinary themes.",
+       "From a systems engineering perspective, subsequent work could define sensing requirements, positioning reliability, communications conditions, and validation methods for aerial or maritime missions. Comparing simulation, ground integration, and environmental test requirements would help establish research questions and evaluation methods for joint proposals and experimental design."
+      ]
+     },
+     {
+      "title": "Faculty and Student Exchange and Professional Education",
+      "paragraphs": [
+       "Prospective educational activities include faculty and student exchange, collaborative research, specialized training, and skills development in emerging technologies. UOG’s invitation referenced its School of Engineering, NASA Guam Space Grant Program, UOG Drone Corps, and Sea Grant as existing resources connecting engineering education, research participation, and regional workforce needs.",
+       "UOG’s official description of Drone Corps combines UAV knowledge courses, practical training, and mission participation, with applications including remote sensing, mapping, imaging, and environmental work. This established approach offers context for comparing operational training, research practice, and internships, and for identifying complementary course topics, expertise, and exchange opportunities."
+      ]
+     },
+     {
+      "title": "Marine and Environmental Research Context",
+      "paragraphs": [
+       "UOG Sea Grant’s published research priorities include coastal ecosystems, sustainable fisheries and aquaculture, community resilience, and environmental education and workforce development. Its regional research and outreach provide a marine science and environmental monitoring context for the maritime and autonomous vehicle topics identified in the invitation.",
+       "Future vehicle research could be developed around specific scientific questions, including imagery and sensor acquisition, mission coverage, data quality, and long-term observation requirements. Collaboration between engineering and marine or environmental specialists would allow vehicle performance and research data needs to be considered together when defining projects."
+      ]
+     },
+     {
+      "title": "GEDA Exchange and Regional Industry Connections",
+      "paragraphs": [
+       "The delegation also met with representatives of the Guam Economic Development Authority (GEDA). Its official information describes responsibilities in economic development, investment promotion, and business support, including economic diversification. Exchange with a regional institution of this kind provides context on industry conditions and collaboration requirements beyond academic research.",
+       "The invitation proposed examining links among research, development, manufacturing, and assembly through academia, industry, and government. Subsequent assessment could consider technology readiness, supply-chain coordination, professional skills, and local applications to define an appropriate scope for research translation and industry–academia collaboration."
+      ]
+     },
+     {
+      "title": "Further Collaboration Development",
+      "paragraphs": [
+       "The visit extended existing contacts and established a basis for further research, educational exchange, and regional cooperation in the western Pacific. Areas for continued discussion include shared research topics, faculty and student participation, specialized training, joint proposals, and access to external research resources.",
+       "Subsequent work should identify participating units, responsibilities, data and equipment requirements, milestones, and evaluation methods in accordance with research needs and complementary expertise. Research, training, and testing arrangements will be developed within the scope and conditions confirmed by both parties."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [],
+    "en": []
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "關島大學・官方網站",
+      "url": "https://www.uog.edu/"
+     },
+     {
+      "label": "關島大學・UOG Drone Corps",
+      "url": "https://www.uog.edu/nasa-guam-space-grant/uog-drone-corps"
+     },
+     {
+      "label": "關島大學Sea Grant・研究方向",
+      "url": "https://seagrant.uog.edu/research/"
+     },
+     {
+      "label": "關島經濟發展局・官方網站",
+      "url": "https://www.investguam.com/"
+     }
+    ],
+    "en": [
+     {
+      "label": "University of Guam | Official Website",
+      "url": "https://www.uog.edu/"
+     },
+     {
+      "label": "University of Guam | UOG Drone Corps",
+      "url": "https://www.uog.edu/nasa-guam-space-grant/uog-drone-corps"
+     },
+     {
+      "label": "UOG Sea Grant | Research Priorities",
+      "url": "https://seagrant.uog.edu/research/"
+     },
+     {
+      "label": "Guam Economic Development Authority | Official Website",
+      "url": "https://www.investguam.com/"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-guam-2026-uog.webp",
+     "width": 1400,
+     "height": 788,
+     "alt": {
+      "zh": "臺灣訪問團與關島大學代表於校徽前合影。",
+      "en": "The Taiwan visiting delegation and University of Guam representatives pose in front of the university emblem."
+     },
+     "caption": {
+      "zh": "關島大學交流合影。",
+      "en": "Exchange visit group photo at the University of Guam."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-guam-2026-geda.webp",
+     "width": 1400,
+     "height": 1050,
+     "alt": {
+      "zh": "訪問團與關島經濟發展局代表於 Guam Economic Development Authority 背板前合影。",
+      "en": "The visiting delegation and Guam Economic Development Authority representatives pose in front of a Guam Economic Development Authority backdrop."
+     },
+     "caption": {
+      "zh": "關島經濟發展局交流合影。",
+      "en": "Exchange visit group photo at the Guam Economic Development Authority."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-guam-2026-uog.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/university-of-guam-exchange-2026/",
@@ -92,6 +663,303 @@
     "zh": "臺大機械工程學系宗倬章館",
     "en": "Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
    },
+   "format": {
+    "zh": "共同開發",
+    "en": "Collaborative development"
+   },
+   "organizers": {
+    "zh": "European Defense Tech Hub、臺大無人載具研發設計中心、財團法人國防安全研究院共同籌辦",
+    "en": "Co-organized by the European Defense Tech Hub, the Unmanned Vehicles Research and Development Center, NTU, and the Institute for National Defense and Security Research"
+   },
+   "topics": {
+    "zh": [
+     "離線協作、通訊韌性與 GNSS 受限導航",
+     "無人載具偵測、多載具協作與感知技術",
+     "海事安全、海底電纜與社會韌性",
+     "邊緣 AI、模擬測試與技術驗證"
+    ],
+    "en": [
+     "Offline collaboration, communications resilience, and GNSS-denied navigation",
+     "Unmanned vehicle detection, multi-vehicle collaboration, and sensing technologies",
+     "Maritime security, undersea cables, and societal resilience",
+     "Edge AI, simulation testing, and technology validation"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "以工程協作回應安全與韌性需求",
+      "paragraphs": [
+       "臺灣國防科技黑客松 2026（Taiwan Defense Tech Hackathon）於 2026 年 10 月 2 日至 4 日在國立臺灣大學宗倬章館舉行，由 European Defense Tech Hub（EDTH）、臺大無人載具研發設計中心及國防安全研究院共同籌辦。活動結合專題分享、工作坊、團隊開發、導師交流與成果發表，讓參與團隊將安全需求轉化為可展示的技術構想。"
+      ]
+     },
+     {
+      "title": "跨領域團隊探索多元技術題目",
+      "paragraphs": [
+       "活動平台記錄 15 個提案團隊，題目涵蓋離線協作、GNSS 受限導航、多載具任務分配、無人機偵測、影像融合、海事安全、聲學感知、邊緣 AI 及商用無人機風險評估。團隊可依挑戰題目或自訂方向提出構想，並與不同專業背景的導師交流。"
+      ]
+     },
+     {
+      "title": "三天議程由啟動開發走向成果發表",
+      "paragraphs": [
+       "首日安排開幕、專題分享、競賽說明及工作坊，隨後團隊展開開發；第二日以實作及導師交流為主；第三日進行簡報測試、成果發表、評審回饋及閉幕。工作坊以戰爭型態變化及打造符合需求的技術為題，引導參與者從實際情境思考原型設計。"
+      ]
+     },
+     {
+      "title": "公布提案團隊成果與獎項",
+      "paragraphs": [
+       "平台公布的評分結果中，MARLIN 獲第一名，提案聚焦臺灣周邊海底電纜安全；UAV/USV Threat-Reporter 獲第二名，提出以行動應用通報可疑無人機、無人船等載具；DeVoSim 獲第三名，著重軟硬體及混合環境的測試、自動化與模擬；MEERKAT SENTRY 獲 Honorable Mention，提出結合屋頂監看與無人機偵測的構想。這些獎項呈現平台公布的提案結果，各方案仍可透過後續測試與驗證深化。"
+      ]
+     },
+     {
+      "title": "中心協力串連場地與活動執行",
+      "paragraphs": [
+       "臺大無人載具研發設計中心是共同籌辦單位，協助場地、報到及現場行政安排，支持團隊協作與成果交流。中心與 EDTH、國防安全研究院及合作夥伴促進跨領域對話，連結工程研發能力與安全需求，為後續交流及人才互動建立起點。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Engineering Collaboration for Security and Resilience",
+      "paragraphs": [
+       "The Taiwan Defense Tech Hackathon 2026 was held from October 2 to 4, 2026, at Tsung Cho Chang Hall, National Taiwan University. It was co-organized by the European Defense Tech Hub (EDTH), the Unmanned Vehicles Research and Development Center, NTU, and the Institute for National Defense and Security Research. The program combined topic presentations, workshops, team development, mentor discussions, and project presentations, giving participating teams a setting to turn security needs into demonstrable technical concepts."
+      ]
+     },
+     {
+      "title": "Interdisciplinary Teams Explore a Range of Technical Challenges",
+      "paragraphs": [
+       "The event platform listed 15 proposing teams, with topics spanning offline collaboration, navigation in GNSS-denied environments, multi-vehicle task allocation, drone detection, image fusion, maritime security, acoustic sensing, edge AI, and commercial drone risk assessment. Teams could respond to challenge topics or develop their own directions, and exchange ideas with mentors from different professional backgrounds."
+      ]
+     },
+     {
+      "title": "A Three-Day Program from Kickoff to Project Presentations",
+      "paragraphs": [
+       "The first day featured an opening, keynote presentations, a competition briefing, and workshops, followed by the start of team development. The second day focused on hands-on work and mentor discussions. On the third day, teams tested their presentations, presented their work, received judging feedback, and joined the closing session. A workshop on changing forms of warfare and building the right things invited participants to consider prototype design in light of real-world scenarios."
+      ]
+     },
+     {
+      "title": "Announcing Team Proposals and Awards",
+      "paragraphs": [
+       "Among the results published on the platform, MARLIN placed first with a proposal focused on undersea cable security around Taiwan. UAV/USV Threat-Reporter placed second, proposing a mobile application for reporting suspicious vehicles such as drones and unmanned vessels. DeVoSim placed third, focusing on testing, automation, and simulation across software, hardware, and hybrid environments. MEERKAT SENTRY received an Honorable Mention for a concept combining rooftop monitoring with drone detection. These awards reflect the proposals reported by the platform; each concept may be developed further through subsequent testing and validation."
+      ]
+     },
+     {
+      "title": "Center Support for the Venue and Event Operations",
+      "paragraphs": [
+       "The Unmanned Vehicles Research and Development Center, NTU, co-organized the event and supported venue arrangements, registration, and on-site administration, enabling team collaboration and the exchange of project work. Together with EDTH, the Institute for National Defense and Security Research, and other partners, the Center helped facilitate interdisciplinary dialogue connecting engineering capabilities with security needs and opening a starting point for further exchange and engagement among talent."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "10/2 12:00–14:00",
+      "title": "開門、報到與交流",
+      "description": "參與者報到並進行交流。"
+     },
+     {
+      "time": "10/2 14:00–15:00",
+      "title": "主辦開場與專題分享",
+      "description": "開幕及 Keynote 專題分享。"
+     },
+     {
+      "time": "10/2 15:00–15:30",
+      "title": "競賽與場地說明",
+      "description": "說明活動規則及場地安排。"
+     },
+     {
+      "time": "10/2 15:30–16:00",
+      "title": "交流休息",
+      "description": "茶敘交流。"
+     },
+     {
+      "time": "10/2 16:00–16:45",
+      "title": "工作坊：The changing face of war – build the right things",
+      "description": "以戰爭型態變化及打造符合需求的技術為題進行工作坊。"
+     },
+     {
+      "time": "10/2 16:45–17:30",
+      "title": "導師與挑戰題目介紹",
+      "description": "介紹導師及活動挑戰題目。"
+     },
+     {
+      "time": "10/2 17:30–18:00",
+      "title": "開發啟動與移動至教室",
+      "description": "團隊開始開發並移至工作空間。"
+     },
+     {
+      "time": "10/2 18:00–23:30",
+      "title": "團隊開發",
+      "description": "團隊進行方案開發。"
+     },
+     {
+      "time": "10/3 08:30–09:00",
+      "title": "開門入場",
+      "description": "參與者進場。"
+     },
+     {
+      "time": "10/3 09:00–23:30",
+      "title": "團隊開發",
+      "description": "團隊持續實作與準備展示。"
+     },
+     {
+      "time": "10/4 08:30–09:00",
+      "title": "開門入場",
+      "description": "參與者進場。"
+     },
+     {
+      "time": "10/4 09:00–10:30",
+      "title": "最後開發",
+      "description": "團隊完成方案及展示準備。"
+     },
+     {
+      "time": "10/4 10:30–11:30",
+      "title": "簡報提交與測試",
+      "description": "提交簡報並測試展示內容。"
+     },
+     {
+      "time": "10/4 11:30–13:00",
+      "title": "午餐與開發結束",
+      "description": "午餐休息並結束開發。"
+     },
+     {
+      "time": "10/4 13:00–15:00",
+      "title": "團隊成果簡報",
+      "description": "各隊發表提案成果並接受評審回饋。"
+     },
+     {
+      "time": "10/4 15:00–15:30",
+      "title": "成果公告與閉幕時段",
+      "description": "公告平台結果並進行閉幕。"
+     },
+     {
+      "time": "10/4 15:30–17:00",
+      "title": "交流",
+      "description": "參與者交流。"
+     }
+    ],
+    "en": [
+     {
+      "time": "10/2 12:00–14:00",
+      "title": "Doors Open, Registration, and Networking",
+      "description": "Participants checked in and networked."
+     },
+     {
+      "time": "10/2 14:00–15:00",
+      "title": "Organizer Welcome and Keynote Presentations",
+      "description": "Opening remarks and keynote presentations."
+     },
+     {
+      "time": "10/2 15:00–15:30",
+      "title": "Competition and Venue Briefing",
+      "description": "An overview of the event rules and venue arrangements."
+     },
+     {
+      "time": "10/2 15:30–16:00",
+      "title": "Networking Break",
+      "description": "A tea break and informal networking."
+     },
+     {
+      "time": "10/2 16:00–16:45",
+      "title": "Workshop: The Changing Face of War – Build the Right Things",
+      "description": "A workshop on changing forms of warfare and developing technology that meets real needs."
+     },
+     {
+      "time": "10/2 16:45–17:30",
+      "title": "Mentor and Challenge Topic Introductions",
+      "description": "Introduction of mentors and the event challenge topics."
+     },
+     {
+      "time": "10/2 17:30–18:00",
+      "title": "Development Kickoff and Move to Workrooms",
+      "description": "Teams began development and moved to their workspaces."
+     },
+     {
+      "time": "10/2 18:00–23:30",
+      "title": "Team Development",
+      "description": "Teams worked on developing their proposals."
+     },
+     {
+      "time": "10/3 08:30–09:00",
+      "title": "Doors Open",
+      "description": "Participants entered the venue."
+     },
+     {
+      "time": "10/3 09:00–23:30",
+      "title": "Team Development",
+      "description": "Teams continued building and preparing their presentations."
+     },
+     {
+      "time": "10/4 08:30–09:00",
+      "title": "Doors Open",
+      "description": "Participants entered the venue."
+     },
+     {
+      "time": "10/4 09:00–10:30",
+      "title": "Final Development",
+      "description": "Teams completed their proposals and presentation preparations."
+     },
+     {
+      "time": "10/4 10:30–11:30",
+      "title": "Presentation Submission and Testing",
+      "description": "Teams submitted presentations and tested their demonstrations."
+     },
+     {
+      "time": "10/4 11:30–13:00",
+      "title": "Lunch and End of Development",
+      "description": "Lunch break and conclusion of the development period."
+     },
+     {
+      "time": "10/4 13:00–15:00",
+      "title": "Team Project Presentations",
+      "description": "Teams presented their proposals and received feedback from the judges."
+     },
+     {
+      "time": "10/4 15:00–15:30",
+      "title": "Results Announcement and Closing Session",
+      "description": "Platform results were announced, followed by the closing session."
+     },
+     {
+      "time": "10/4 15:30–17:00",
+      "title": "Networking",
+      "description": "Participants networked and exchanged views."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "活動公開網站",
+      "url": "https://tdth.org/"
+     }
+    ],
+    "en": [
+     {
+      "label": "Official event website",
+      "url": "https://tdth.org/"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-tdth.webp",
+     "width": 1200,
+     "height": 675,
+     "alt": {
+      "zh": "2026 臺灣國防科技黑客松參與者在會場合影，前方展示活動布條與中心標誌。",
+      "en": "Participants at the 2026 Taiwan Defense Tech Hackathon pose at the venue, with the event banner and Center logo displayed in front."
+     },
+     "caption": {
+      "zh": "2026 臺灣國防科技黑客松活動合影。",
+      "en": "Group photo at the 2026 Taiwan Defense Tech Hackathon."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-tdth.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-defense-tech-hackathon-2026/",
@@ -116,6 +984,243 @@
     "zh": "臺大機械工程學系與明達館",
     "en": "Department of Mechanical Engineering, NTU, and Ming-Da Hall"
    },
+   "format": {
+    "zh": "圓桌會議",
+    "en": "Roundtable"
+   },
+   "organizers": {
+    "zh": "臺大無人載具研發設計中心主辦；SelectFlorida 合辦；臺大前瞻綠色材料高值化研究中心協辦",
+    "en": "Hosted by the Unmanned Vehicles Research and Development Center, NTU; co-hosted by SelectFlorida; supported by the NTU Research Center for Advanced Green Materials and High-Value Applications"
+   },
+   "topics": {
+    "zh": [
+     "臺灣與佛州 UAV／AAM 生態系及產業能力",
+     "測試環境、交通基礎設施與部署條件",
+     "研究合作、商業化與產業連結",
+     "國防應用、先進技術與供應鏈韌性"
+    ],
+    "en": [
+     "Taiwan and Florida UAV/AAM ecosystems and industry capabilities",
+     "Testing environments, transportation infrastructure, and deployment conditions",
+     "Research collaboration, commercialization, and industry connections",
+     "Defense applications, advanced technologies, and supply chain resilience"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "佛州與臺灣無人機及先進空中運輸交流",
+      "paragraphs": [
+       "Drone & Advanced Air Mobility（AAM）Roundtable 於 2026 年 9 月 3 日在國立臺灣大學舉行，由臺大無人載具研發設計中心主辦、SelectFlorida 合辦，臺大前瞻綠色材料高值化研究中心協辦。活動串連佛州與臺灣政府、學研、交通運輸及產業領域代表，分享各自無人航空載具（UAV）與先進空中運輸生態系的發展概況、能力及關注方向。"
+      ]
+     },
+     {
+      "title": "從生態系發展談研究與產業連結",
+      "paragraphs": [
+       "上午三個討論單元依序聚焦 UAV／AAM 生態系成長、測試與基礎設施，以及國防、先進技術與佛州—臺灣合作。與會者就研究合作、商業化、投資與產業交流交換看法，也討論測試環境、法規考量、示範計畫、機場與垂直起降場等基礎設施，以及技術從研究走向實際應用所需的合作條件。"
+      ]
+     },
+     {
+      "title": "探索互補能力與後續交流方向",
+      "paragraphs": [
+       "議程亦納入國防與國家安全應用、先進技術、供應鏈韌性及雙重用途創新等主題，並討論佛州航空、研究及經濟發展資源與臺灣夥伴之間可能的連結。下午安排合作機會與後續步驟討論，目標是辨識優先合作領域、可能的引介或計畫方向，釐清各方需求與後續聯繫安排。"
+      ]
+     },
+     {
+      "title": "中心搭建跨境對話平台",
+      "paragraphs": [
+       "臺大無人載具研發設計中心主辦本次圓桌，安排跨領域交流與分段討論，促進臺灣及佛州相關組織認識彼此的需求與能力。SelectFlorida 合辦並連結佛州代表團，臺大前瞻綠色材料高值化研究中心協助支持活動。透過全天議程及午間移動交流，與會者得以由生態系概況逐步談到測試部署及可能的合作路徑。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Exchange on Drones and Advanced Air Mobility in Florida and Taiwan",
+      "paragraphs": [
+       "The Drone & Advanced Air Mobility (AAM) Roundtable was held at National Taiwan University on September 3, 2026. It was hosted by the Unmanned Vehicles Research and Development Center, NTU, co-hosted by SelectFlorida, and supported by the NTU Research Center for Advanced Green Materials and High-Value Applications. The event brought together representatives from government, academia, transportation, and industry in Florida and Taiwan to share an overview of their respective unmanned aerial vehicle (UAV) and advanced air mobility ecosystems, capabilities, and areas of interest."
+      ]
+     },
+     {
+      "title": "Connecting Ecosystem Development with Research and Industry",
+      "paragraphs": [
+       "The three morning sessions focused, in order, on the growth of UAV/AAM ecosystems; testing and infrastructure; and defense, advanced technology, and Florida–Taiwan collaboration. Participants exchanged views on research collaboration, commercialization, investment, and industry engagement. They also discussed testing environments, regulatory considerations, demonstration programs, and infrastructure such as airports and vertiports, as well as the conditions needed to move technology from research toward practical use."
+      ]
+     },
+     {
+      "title": "Exploring Complementary Capabilities and Future Exchange",
+      "paragraphs": [
+       "The agenda also covered defense and national security applications, advanced technologies, supply chain resilience, and dual-use innovation, while considering potential connections between Florida’s aviation, research, and economic development resources and partners in Taiwan. An afternoon session discussed collaboration opportunities and next steps, with the aim of identifying priority areas, possible introductions or project directions, and the needs of each party, and clarifying follow-up arrangements."
+      ]
+     },
+     {
+      "title": "The Center Creates a Platform for Cross-Border Dialogue",
+      "paragraphs": [
+       "The Unmanned Vehicles Research and Development Center, NTU, hosted the roundtable and organized interdisciplinary exchanges and sessions, helping organizations in Taiwan and Florida understand one another’s needs and capabilities. SelectFlorida co-hosted and connected the event with the Florida delegation, while the NTU Research Center for Advanced Green Materials and High-Value Applications supported the event. Through the day’s program and informal exchanges over lunch and during transit, participants moved from ecosystem overviews to discussion of testing, deployment, and potential paths to collaboration."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "09:00–09:15",
+      "title": "報到與代表團抵達",
+      "description": "代表團抵達及接待。"
+     },
+     {
+      "time": "09:15–09:30",
+      "title": "歡迎與介紹",
+      "description": "臺大歡迎、臺美與會者簡介，並說明圓桌目的及議程目標。"
+     },
+     {
+      "time": "09:30–10:00",
+      "title": "單元一：UAV／AAM 生態系成長與發展",
+      "description": "分享臺灣與佛州的生態系、優先方向與能力，交流研究、商業化、投資、技術及產業合作機會。"
+     },
+     {
+      "time": "10:00–10:30",
+      "title": "單元二：測試、基礎設施與部署",
+      "description": "探討測試環境、基礎設施、法規考量、示範計畫及研究成果進入市場的路徑。"
+     },
+     {
+      "time": "10:30–11:00",
+      "title": "單元三：國防、先進技術與佛州—臺灣合作",
+      "description": "交流國防與安全應用、先進技術、供應鏈韌性、雙重用途創新及機構合作可能。"
+     },
+     {
+      "time": "11:00–13:00",
+      "title": "前往明達館、午餐與交流",
+      "description": "交通往返明達館，安排午餐及非正式交流。"
+     },
+     {
+      "time": "13:00–14:30",
+      "title": "合作機會與後續步驟",
+      "description": "討論優先合作方向、後續引介與可能計畫，並確認各方後續聯繫方向。"
+     },
+     {
+      "time": "14:30–15:00",
+      "title": "閉幕與交流",
+      "description": "臺大與 SelectFlorida 閉幕致意及自由交流。"
+     }
+    ],
+    "en": [
+     {
+      "time": "09:00–09:15",
+      "title": "Registration and Delegation Arrival",
+      "description": "Arrival and reception of the delegation."
+     },
+     {
+      "time": "09:15–09:30",
+      "title": "Welcome and Introductions",
+      "description": "NTU welcome, introductions of Taiwan and U.S. participants, and an overview of the roundtable’s purpose and objectives."
+     },
+     {
+      "time": "09:30–10:00",
+      "title": "Session 1: UAV/AAM Ecosystem Growth and Development",
+      "description": "An exchange on ecosystems, priorities, and capabilities in Taiwan and Florida, including opportunities in research, commercialization, investment, technology, and industry collaboration."
+     },
+     {
+      "time": "10:00–10:30",
+      "title": "Session 2: Testing, Infrastructure, and Deployment",
+      "description": "Discussion of testing environments, infrastructure, regulatory considerations, demonstration programs, and pathways for bringing research outcomes to market."
+     },
+     {
+      "time": "10:30–11:00",
+      "title": "Session 3: Defense, Advanced Technology, and Florida–Taiwan Collaboration",
+      "description": "An exchange on defense and security applications, advanced technologies, supply chain resilience, dual-use innovation, and potential institutional collaboration."
+     },
+     {
+      "time": "11:00–13:00",
+      "title": "Travel to Ming-Da Hall, Lunch, and Networking",
+      "description": "Travel to and from Ming-Da Hall, with lunch and informal networking."
+     },
+     {
+      "time": "13:00–14:30",
+      "title": "Collaboration Opportunities and Next Steps",
+      "description": "Discussion of priority areas, follow-up introductions, and possible projects, and alignment on follow-up contacts."
+     },
+     {
+      "time": "14:30–15:00",
+      "title": "Closing and Networking",
+      "description": "Closing remarks from NTU and SelectFlorida, followed by open networking."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [],
+    "en": []
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-group.webp",
+     "width": 1477,
+     "height": 1108,
+     "alt": {
+      "zh": "圓桌會議與會者於臺大會場合影，後方投影顯示 SelectFlorida 標誌。",
+      "en": "Roundtable participants pose at the NTU venue, with the SelectFlorida logo projected behind them."
+     },
+     "caption": {
+      "zh": "2026 年 9 月 3 日臺美無人機與先進空中運輸圓桌會議與會者合影。",
+      "en": "Group photo at the Taiwan–U.S. UAV and Advanced Air Mobility Roundtable, September 3, 2026."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-discussion.webp",
+     "width": 1477,
+     "height": 1108,
+     "alt": {
+      "zh": "與會代表圍坐於會議桌旁，聆聽現場發言並進行討論。",
+      "en": "Delegates seated around conference tables listen to a participant speaking and exchange views."
+     },
+     "caption": {
+      "zh": "圓桌會議討論現場。",
+      "en": "Discussion during the roundtable."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-exchange.webp",
+     "width": 1477,
+     "height": 1108,
+     "alt": {
+      "zh": "與會代表於會議桌旁交談，現場設有名牌與簡報設備。",
+      "en": "Participants converse beside conference tables equipped with nameplates and presentation equipment."
+     },
+     "caption": {
+      "zh": "與會代表於會場交換意見。",
+      "en": "Participants exchange views at the venue."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-networking.webp",
+     "width": 1477,
+     "height": 1108,
+     "alt": {
+      "zh": "兩位與會代表於座位旁交換意見。",
+      "en": "Two participants exchange views beside their seats."
+     },
+     "caption": {
+      "zh": "臺美與會代表之個別交流。",
+      "en": "Individual exchange between Taiwanese and U.S. participants."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-presentation.webp",
+     "width": 1350,
+     "height": 1800,
+     "alt": {
+      "zh": "講者於會場前方簡報，投影呈現 AAM 航線構想，與會者面向螢幕聆聽。",
+      "en": "A speaker presents at the front of the room while participants view a projection showing proposed AAM routes."
+     },
+     "caption": {
+      "zh": "先進空中運輸發展議題簡報與現場交流。",
+      "en": "Presentation and exchange on advanced air mobility development."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-group.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uav-aam-roundtable-2026/",
@@ -140,6 +1245,171 @@
     "zh": "臺大機械系館宗倬章館 202 研討室",
     "en": "Room 202, Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
    },
+   "format": {
+    "zh": "圓桌會議",
+    "en": "Roundtable"
+   },
+   "organizers": {
+    "zh": "臺大無人載具研發設計中心主辦；美國 Institute for Security and Technology（IST）合辦；臺大前瞻綠色材料高值化研究中心等單位協辦",
+    "en": "Hosted by the Unmanned Vehicles Research and Development Center, NTU; co-hosted by the U.S. Institute for Security and Technology (IST); supported by the NTU Research Center for Advanced Green Materials and High-Value Applications and other units"
+   },
+   "topics": {
+    "zh": [
+     "臺美 AI 與半導體研發及供應鏈合作",
+     "共享科技基礎的安全與韌性",
+     "工程人才培育、留任與國際競爭",
+     "產學合作、研究成果應用與學術交流"
+    ],
+    "en": [
+     "Taiwan–U.S. AI and semiconductor research and supply chain collaboration",
+     "Security and resilience of shared technology foundations",
+     "Engineering talent development, retention, and international competition",
+     "Industry–academia collaboration, research applications, and academic exchange"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "聚焦臺美科技合作與供應鏈韌性",
+      "paragraphs": [
+       "臺美 AI 與半導體科技研發及供應鏈合作暨安全相關議題圓桌會議於 2026 年 7 月 30 日在國立臺灣大學機械工程學系宗倬章館舉行。會議由臺大無人載具研發設計中心主辦、美國 Institute for Security and Technology（IST）合辦，並邀集相關研究、產業與公共事務領域人士交流。活動以臺美共享科技基礎的安全與韌性為主軸，關注人工智慧、半導體研發、供應鏈合作及安全風險管理。"
+      ]
+     },
+     {
+      "title": "從研發合作延伸至人才與產業應用",
+      "paragraphs": [
+       "上午議程安排兩場主題討論。第一場探討臺美 AI 與半導體科技發展、供應鏈合作現況及安全風險管理措施；第二場則聚焦未來高科技合作可能面臨的安全風險與預防方式。討論議題涵蓋半導體與 AI 工程人才培育及留任、如何透過產學合作推進研究成果走向生產，以及全球技術人才競爭的變化。"
+      ]
+     },
+     {
+      "title": "以交流建立共同理解",
+      "paragraphs": [
+       "會議亦將臺美學術與研究交流列為重要切入點，思考研究機構、大學與產業如何共同強化科技基礎，並在合作深化的同時留意技術移轉、供應鏈可信度與安全治理。與會者透過議題分享與對談交換觀點，為後續跨領域交流提供共同討論脈絡。會議於中午以交流餐會延續對話。"
+      ]
+     },
+     {
+      "title": "中心投入跨域對話與國際連結",
+      "paragraphs": [
+       "臺大無人載具研發設計中心負責主辦及活動協調，串連校內外相關單位與美國 IST，促成科技研發、產業合作及安全議題的交流平台。中心期望透過國際對話，增進不同領域對合作條件與風險議題的理解，並為未來研究及人才交流累積互動基礎。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Taiwan–U.S. Technology Collaboration and Supply Chain Resilience",
+      "paragraphs": [
+       "The Taiwan–U.S. Roundtable on AI and Semiconductor Technology R&D, Supply Chain Cooperation, and Related Security Issues was held on July 30, 2026, at Tsung Cho Chang Hall, Department of Mechanical Engineering, National Taiwan University. It was hosted by the Unmanned Vehicles Research and Development Center, NTU, and co-hosted by the U.S. Institute for Security and Technology (IST), bringing together participants from research, industry, and public affairs. Centered on the security and resilience of shared Taiwan–U.S. technology foundations, the event addressed artificial intelligence, semiconductor research and development, supply chain collaboration, and security risk management."
+      ]
+     },
+     {
+      "title": "From Research Collaboration to Talent and Industry Applications",
+      "paragraphs": [
+       "The morning program featured two thematic discussions. The first examined Taiwan–U.S. developments in AI and semiconductor technology, the state of supply chain collaboration, and security risk management measures. The second focused on potential security risks in future high-tech collaboration and ways to prevent them. Topics included educating and retaining engineering talent in semiconductors and AI, advancing research toward production through industry–academia collaboration, and shifts in global competition for technical talent."
+      ]
+     },
+     {
+      "title": "Building Shared Understanding Through Exchange",
+      "paragraphs": [
+       "The meeting also treated academic and research exchange between Taiwan and the United States as an important starting point, considering how research institutions, universities, and industry can jointly strengthen the technology base while attending to technology transfer, trusted supply chains, and security governance as collaboration deepens. Participants shared perspectives through presentations and discussion, establishing common ground for future interdisciplinary exchange. A networking lunch continued the conversation at midday."
+      ]
+     },
+     {
+      "title": "The Center Advances Interdisciplinary Dialogue and International Connections",
+      "paragraphs": [
+       "The Unmanned Vehicles Research and Development Center, NTU, hosted and coordinated the event, connecting relevant units on and off campus with IST in the United States to create a platform for exchange on technology research, industry collaboration, and security. Through international dialogue, the Center seeks to deepen understanding across fields of the conditions for collaboration and related risks, and to build a foundation for future research and talent exchange."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "09:30–09:40",
+      "title": "報到",
+      "description": "與會者報到。"
+     },
+     {
+      "time": "09:40–09:50",
+      "title": "代表團介紹、開幕致詞與合影",
+      "description": "進行臺美代表團介紹、開幕致詞及團體合影。"
+     },
+     {
+      "time": "09:50–10:35",
+      "title": "第一場：臺美 AI 與半導體科技發展、供應鏈合作及安全風險管理",
+      "description": "交流科技發展與供應鏈合作現況，以及安全風險管理措施。"
+     },
+     {
+      "time": "10:35–10:45",
+      "title": "中場休息",
+      "description": "茶敘交流。"
+     },
+     {
+      "time": "10:45–11:30",
+      "title": "第二場：未來臺美高科技合作的潛在安全風險與預防措施",
+      "description": "探討高科技合作可能面臨的風險及預防方向。"
+     },
+     {
+      "time": "11:45",
+      "title": "交流餐會",
+      "description": "以午餐交流延續與會者對話。"
+     }
+    ],
+    "en": [
+     {
+      "time": "09:30–09:40",
+      "title": "Registration",
+      "description": "Participants checked in."
+     },
+     {
+      "time": "09:40–09:50",
+      "title": "Delegation Introductions, Opening Remarks, and Group Photo",
+      "description": "Introductions of Taiwan and U.S. delegations, opening remarks, and a group photo."
+     },
+     {
+      "time": "09:50–10:35",
+      "title": "Session 1: Taiwan–U.S. AI and Semiconductor Technology, Supply Chain Cooperation, and Security Risk Management",
+      "description": "An exchange on technology developments, the state of supply chain cooperation, and security risk management measures."
+     },
+     {
+      "time": "10:35–10:45",
+      "title": "Break",
+      "description": "Tea break and networking."
+     },
+     {
+      "time": "10:45–11:30",
+      "title": "Session 2: Potential Security Risks and Preventive Measures in Future Taiwan–U.S. High-Tech Cooperation",
+      "description": "Discussion of potential risks in high-tech collaboration and approaches to prevention."
+     },
+     {
+      "time": "11:45",
+      "title": "Networking Lunch",
+      "description": "A lunch gathering continued the participants’ conversation."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [],
+    "en": []
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ai.webp",
+     "width": 1200,
+     "height": 900,
+     "alt": {
+      "zh": "2026 年 7 月 30 日臺美 AI 與半導體圓桌會議與會者合影。",
+      "en": "Participants at the Taiwan–U.S. AI and semiconductor roundtable pose for a group photo on July 30, 2026."
+     },
+     "caption": {
+      "zh": "2026 年 7 月 30 日臺美 AI 與半導體圓桌會議合影。",
+      "en": "Group photo at the Taiwan–U.S. AI and semiconductor roundtable, July 30, 2026."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ai.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-ai-semiconductor-roundtable-2026/",
@@ -164,6 +1434,117 @@
     "zh": "加拿大英屬哥倫比亞大學及溫哥華港",
     "en": "University of British Columbia and Port of Vancouver, Canada"
    },
+   "format": {
+    "zh": "學研參訪",
+    "en": "Academic visit"
+   },
+   "organizers": {
+    "zh": "臺大工學院、無人載具研發設計中心及機械工程學系團隊；交流對象包括 UBC 應用科學院及 Tony Yang 教授團隊。",
+    "en": "NTU College of Engineering, the Center and Mechanical Engineering team; exchanges with UBC Applied Science and Professor Tony Yang’s team."
+   },
+   "topics": {
+    "zh": [
+     "智慧港埠與大型載具自主化",
+     "數位雙生與系統整合",
+     "國際學研合作與人才交流"
+    ],
+    "en": [
+     "Smart ports and autonomous heavy vehicles",
+     "Digital twins and system integration",
+     "International research and talent exchange"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "跨國學研交流",
+      "paragraphs": [
+       "2026 年 4 月，臺大工學院院長江茂雄率中心與機械系團隊赴加拿大，與英屬哥倫比亞大學（UBC）進行學術交流。"
+      ]
+     },
+     {
+      "title": "數位雙生與載具自主化",
+      "paragraphs": [
+       "雙方就智慧結構、數位雙生及大型載具自主化交換研究經驗，並與 Tony Yang 教授團隊討論合作方向。"
+      ]
+     },
+     {
+      "title": "港埠場域考察",
+      "paragraphs": [
+       "團隊走訪溫哥華港及 Centerm 貨櫃碼頭，了解港埠作業流程、載具調度與場域安全需求。"
+      ]
+     },
+     {
+      "title": "計畫連結與後續合作",
+      "paragraphs": [
+       "此次交流銜接詹魁元教授主持的貨櫃場站數位雙生計畫，並研議學生交換、共同研究與場域驗證等合作方向。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Academic Exchange",
+      "paragraphs": [
+       "In April 2026, Dean Mao-Hsiung Chiang led the Center and Mechanical Engineering team to Canada for exchanges with the University of British Columbia (UBC)."
+      ]
+     },
+     {
+      "title": "Digital Twins and Vehicle Autonomy",
+      "paragraphs": [
+       "The teams discussed smart structures, digital twins and autonomous heavy vehicles with Professor Tony Yang’s group."
+      ]
+     },
+     {
+      "title": "Port Site Visits",
+      "paragraphs": [
+       "Visits to the Port of Vancouver and Centerm explored operations, vehicle dispatch and site safety."
+      ]
+     },
+     {
+      "title": "Research and Future Cooperation",
+      "paragraphs": [
+       "The visit connected with Professor Kuei-Yuan Chan’s container terminal digital twin project and explored student exchange, joint research and field validation."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [],
+    "en": []
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "臺大工學院交流報導",
+      "url": "https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9"
+     }
+    ],
+    "en": [
+     {
+      "label": "NTU College of Engineering visit report",
+      "url": "https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ubc-2026-group.webp",
+     "width": 1000,
+     "height": 667,
+     "alt": {
+      "zh": "臺大與 UBC 交流代表於會場前方合影，背景投影顯示 NTU–UBC Collaboration Visit。",
+      "en": "NTU and UBC representatives pose at the venue, with “NTU–UBC Collaboration Visit” projected behind them."
+     },
+     "caption": {
+      "zh": "臺大工學院率團與 UBC 交流合影。照片來源：臺大工學院官方報導。",
+      "en": "NTU delegation and UBC representatives. Photo: NTU College of Engineering’s official visit report."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ubc-2026-group.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ntu-ubc-smart-port-exchange-2026/",
@@ -188,6 +1569,147 @@
     "zh": "集思會議場地",
     "en": "GIS Convention Center"
    },
+   "format": {
+    "zh": "供應鏈工作坊",
+    "en": "Supply chain workshop"
+   },
+   "organizers": {
+    "zh": "臺大無人載具研發設計中心主辦；臺大國際產學聯盟（NTU ILO）、臺灣大學系統科研產業化平台（T5GIP）協辦",
+    "en": "Hosted by the Unmanned Vehicles Research and Development Center, NTU; supported by the NTU Industry Liaison Office (NTU ILO) and the Global Industry Platform of NTU System (T5GIP)"
+   },
+   "topics": {
+    "zh": [
+     "Blue UAS 合規與資安評估制度",
+     "Green UAS 與 AUVSAP 籌備構想",
+     "無人機去紅供應鏈、品質與市場需求",
+     "無人載具及機器人科技的國防產業應用"
+    ],
+    "en": [
+     "Blue UAS compliance and cybersecurity assessment frameworks",
+     "Green UAS and AUVSAP planning",
+     "Trusted drone supply chains, quality, and market needs",
+     "Defense industry applications of unmanned vehicle and robotics technologies"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "聚焦無人機供應鏈發展",
+      "paragraphs": [
+       "台美無人機供應鏈發展交流會議於 2025 年 6 月 27 日舉行，由臺大無人載具研發設計中心主辦，臺大國際產學聯盟（NTU ILO）及臺灣大學系統科研產業化平台（T5GIP）協辦。活動邀集美國與臺灣相關領域人士，從無人機平台的合規與資安評估、供應鏈要求、Green UAS 及產業應用等面向交換資訊，協助參與者理解國際市場與技術發展議題。"
+      ]
+     },
+     {
+      "title": "理解 Blue UAS 與 Green UAS 議題",
+      "paragraphs": [
+       "會議由美國國防創新單位 DIU 的 Andrew Hong 介紹 Blue UAS 發展，討論無人機平台與零組件的合規、資安評估及第三方評估等制度方向。李綱主任則介紹 AUVSI Green UAS 相關議題與 AUVSAP 籌備構想，讓產業參與者從不同角度理解認證制度與組織籌備的背景。這些內容呈現活動當時的制度與討論方向。"
+      ]
+     },
+     {
+      "title": "交流去紅供應鏈與國際應用",
+      "paragraphs": [
+       "蔡建信與劉毅分享無人機去紅供應鏈的關鍵議題，從供應來源、品質要求及國際市場需求等角度，呈現臺灣產業參與國際供應鏈所面對的課題。Ghost Robotics 的 Jake Hong 以國際無人載具及機器人科技於國防產業的應用為題，擴展討論視野。會議透過不同專業的分享，讓供應鏈制度、產業需求與技術應用在同一場合交流。"
+      ]
+     },
+     {
+      "title": "技術交流之外的致謝時刻",
+      "paragraphs": [
+       "同日另安排向美國在台協會商務組組長謝貝晴女士致謝的退休慶祝酒會，作為交流與祝福的場合。技術工作坊及退休酒會分別安排，前者聚焦無人機供應鏈議題，後者延續與會者的人際交流。中心透過主辦活動，串連美台產業及研究相關人士，提供認識供應鏈制度、分享產業需求與建立後續對話的交流平台。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Focus on Unmanned Aircraft Supply Chain Development",
+      "paragraphs": [
+       "The U.S.–Taiwan UAS Supply Chain Development Workshop was held on June 27, 2025. It was hosted by the Unmanned Vehicles Research and Development Center, NTU, with support from the NTU Industry Liaison Office (NTU ILO) and the Global Industry Platform of NTU System (T5GIP). Bringing together participants from relevant fields in the United States and Taiwan, the event exchanged information on compliance and cybersecurity assessment for drone platforms, supply chain requirements, Green UAS, and industry applications, helping participants understand issues shaping international markets and technology development."
+      ]
+     },
+     {
+      "title": "Understanding Blue UAS and Green UAS",
+      "paragraphs": [
+       "Andrew Hong of the U.S. Defense Innovation Unit (DIU) introduced the development of Blue UAS, including approaches to compliance, cybersecurity assessment, and third-party evaluation for drone platforms and components. Center Director Kang Li discussed Green UAS topics from AUVSI and the preparations being considered for AUVSAP, giving industry participants context on certification frameworks and organizational planning. These presentations reflected the frameworks and discussion underway at the time of the event."
+      ]
+     },
+     {
+      "title": "Discussing Trusted Supply Chains and International Applications",
+      "paragraphs": [
+       "Chien-Hsin Tsai and Yi Liu shared key issues in trusted drone supply chains, presenting challenges for Taiwan’s participation in international supply chains from the perspectives of sourcing, quality requirements, and international market needs. Jake Hong of Ghost Robotics broadened the discussion with applications of international unmanned vehicle and robotics technologies in the defense industry. Contributions from different areas of expertise brought supply chain frameworks, industry needs, and technology applications into a shared discussion."
+      ]
+     },
+     {
+      "title": "Appreciation Beyond the Technology Exchange",
+      "paragraphs": [
+       "A retirement reception honoring Ms. Betsy Shieh, Chief of the Commercial Section at the American Institute in Taiwan, was also held that day as an occasion for exchange and well wishes. The technical workshop and the retirement reception were separate events: the former focused on drone supply chain issues, while the latter continued personal connections among attendees. By hosting the workshop, the Center connected industry and research participants from Taiwan and the United States, providing a platform to learn about supply chain frameworks, share industry needs, and begin further dialogue."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "主題一",
+      "title": "美國國防部 Blue UAS 認證",
+      "description": "Andrew Hong（DIU）介紹 Blue UAS 發展，以及平台與零組件的合規、資安評估和第三方評估等制度方向。"
+     },
+     {
+      "time": "主題二",
+      "title": "AUVSI Green UAS 與 AUVSAP 籌備說明",
+      "description": "李綱主任介紹 Green UAS 相關議題及 AUVSAP 組織籌備構想。"
+     },
+     {
+      "time": "主題三",
+      "title": "無人機去紅供應鏈關鍵議題及展示",
+      "description": "蔡建信與劉毅交流供應鏈來源、品質及國際市場需求等議題。"
+     },
+     {
+      "time": "主題四",
+      "title": "國際無人載具及機器人科技於國防產業之應用",
+      "description": "Jake Hong（Ghost Robotics）以國際無人載具與機器人科技的應用為題分享。"
+     }
+    ],
+    "en": [
+     {
+      "time": "Topic 1",
+      "title": "U.S. Department of Defense Blue UAS Certification",
+      "description": "Andrew Hong (DIU) introduced Blue UAS and approaches to compliance, cybersecurity assessment, and third-party evaluation for platforms and components."
+     },
+     {
+      "time": "Topic 2",
+      "title": "AUVSI Green UAS and AUVSAP Preparations",
+      "description": "Kang Li introduced Green UAS topics and the organizational planning being considered for AUVSAP."
+     },
+     {
+      "time": "Topic 3",
+      "title": "Key Issues and Demonstrations in Trusted Drone Supply Chains",
+      "description": "Chien-Hsin Tsai and Yi Liu discussed supply chain sourcing, quality, and international market needs."
+     },
+     {
+      "time": "Topic 4",
+      "title": "International Unmanned Vehicle and Robotics Applications in the Defense Industry",
+      "description": "Jake Hong (Ghost Robotics) shared perspectives on applications of international unmanned vehicle and robotics technologies."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": "交流主題",
+    "en": "Discussion Topics"
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "DIU・2025 年 Blue UAS 發展說明",
+      "url": "https://www.diu.mil/latest/blue-uas-to-evolve-to-meet-broader-department-of-defense-needs"
+     }
+    ],
+    "en": [
+     {
+      "label": "DIU · Blue UAS development update, 2025",
+      "url": "https://www.diu.mil/latest/blue-uas-to-evolve-to-meet-broader-department-of-defense-needs"
+     }
+    ]
+   },
+   "gallery": [],
    "image": null,
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uas-supply-chain-workshop-2025/",
@@ -212,6 +1734,169 @@
     "zh": "臺灣大學工學院綜合大樓 2 樓 203 國際會議廳",
     "en": "Room 203, 2F, College of Engineering Building, NTU"
    },
+   "format": {
+    "zh": "專題交流",
+    "en": "Technical Exchange"
+   },
+   "organizers": {
+    "zh": "主辦：池安量子安全遷移中心、臺大無人載具研發設計中心；協辦：臺灣量子安全產業協會、台灣無人機技術產業整合聯盟、台灣 RISC-V 聯盟。",
+    "en": "Organizers: Chelpis Quantum Safe Migration Center and NTU Unmanned Vehicles Research and Development Center. Supporting organizations: Taiwan Quantum Safe Association, Taiwan Unmanned Aircraft Systems Technology and Industry Integration Alliance, and Taiwan RISC-V Alliance."
+   },
+   "topics": {
+    "zh": [
+     "汽車資安工程的挑戰與趨勢",
+     "量子安全數位簽章",
+     "車用與無人載具的加密需求"
+    ],
+    "en": [
+     "Challenges and trends in automotive cybersecurity",
+     "Quantum-safe digital signatures",
+     "Cryptographic needs of vehicles and unmanned systems"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "從汽車產業連結載具資安",
+      "paragraphs": [
+       "2024 年 11 月 7 日，池安量子安全遷移中心與臺大無人載具研發設計中心於臺大工學院綜合大樓共同主辦專題交流，以後量子密碼學（PQC）在汽車產業的遷移應用與資安挑戰為題。原海報以「QSMC PQC Migration on Automotive Industry」為英文名稱，呈現汽車產業、密碼技術及無人載具領域的交流。"
+      ]
+     },
+     {
+      "title": "汽車資安工程與量子安全簽章",
+      "paragraphs": [
+       "主辦方公開議程安排 Dr. Yi（Estelle）Wang 分享汽車資安工程的挑戰與趨勢，並由 Dr. Matthias J. Kannwischer 介紹量子安全數位簽章的最新發展。前者從汽車產業資安工程切入，後者聚焦密碼技術，讓不同專業能在同一場交流中對照應用需求與技術議題。"
+      ]
+     },
+     {
+      "title": "主任主持車用與無人載具專題討論",
+      "paragraphs": [
+       "公開議程列中心主任李綱主持最後一場專題討論，題目為「車用與無人載具的加密挑戰與需求」（Automotives & UAS Cybersecurity in the Quantum Era）。原海報同時列出 Dr. Yi（Estelle）Wang、Dr. Matthias J. Kannwischer、李綱及 Ruben Niederhagen，並標示各自當時的任職資訊。"
+      ]
+     },
+     {
+      "title": "保留原始海報與公開議程",
+      "paragraphs": [
+       "海報載明活動時間為 09:30–12:15，主辦方公開頁面的逐項議程從 10:00 開始；下方保留已公布的時間，不另補未提供的流程。海報是 2024 年歷史宣傳資料，其中 QR code 與報名資訊不代表目前開放報名；本頁供查閱交流主題、中心角色及當時的議程安排。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Connecting automotive and unmanned-system security",
+      "paragraphs": [
+       "On November 7, 2024, Chelpis Quantum Safe Migration Center and the NTU Center co-organized an exchange at NTU’s College of Engineering Building. Its original poster is titled “QSMC PQC Migration on Automotive Industry,” connecting automotive applications, cryptography, and unmanned systems."
+      ]
+     },
+     {
+      "title": "Cybersecurity engineering and digital signatures",
+      "paragraphs": [
+       "The published program paired Dr. Yi (Estelle) Wang’s automotive cybersecurity keynote with Dr. Matthias J. Kannwischer’s update on quantum-safe digital signatures, bringing application needs and cryptographic research into the same discussion."
+      ]
+     },
+     {
+      "title": "The Center director’s panel role",
+      "paragraphs": [
+       "The program lists Director Kang Li as moderator of “Automotives & UAS Cybersecurity in the Quantum Era.” The poster also features Dr. Yi (Estelle) Wang, Dr. Matthias J. Kannwischer, and Ruben Niederhagen, with their affiliations at the time."
+      ]
+     },
+     {
+      "title": "An archival poster and program",
+      "paragraphs": [
+       "The poster gives 09:30–12:15 as the event time; individual published sessions begin at 10:00. The schedule below preserves those times. The poster, including its QR code and registration information, is historical material rather than a current invitation to register."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "10:00–10:10",
+      "title": "開幕致詞",
+      "description": "Mr. Ming Chih；依主辦方公開議程。"
+     },
+     {
+      "time": "10:10–11:00",
+      "title": "汽車資安工程的挑戰與趨勢",
+      "description": "Dr. Yi（Estelle）Wang 主題演講。"
+     },
+     {
+      "time": "11:00–11:15",
+      "title": "茶敘與交流",
+      "description": "公開議程的休息時段。"
+     },
+     {
+      "time": "11:15–11:45",
+      "title": "量子安全數位簽章的最新發展",
+      "description": "Dr. Matthias J. Kannwischer 技術演講。"
+     },
+     {
+      "time": "11:45–12:15",
+      "title": "車用與無人載具的加密挑戰與需求",
+      "description": "專題討論；公開議程列李綱主任主持。"
+     }
+    ],
+    "en": [
+     {
+      "time": "10:00–10:10",
+      "title": "Opening",
+      "description": "Mr. Ming Chih, as listed in the published program."
+     },
+     {
+      "time": "10:10–11:00",
+      "title": "Automotive cybersecurity: challenges and trends",
+      "description": "Keynote by Dr. Yi (Estelle) Wang."
+     },
+     {
+      "time": "11:00–11:15",
+      "title": "Coffee break",
+      "description": "Scheduled networking break."
+     },
+     {
+      "time": "11:15–11:45",
+      "title": "An update on quantum-safe digital signatures",
+      "description": "Technical presentation by Dr. Matthias J. Kannwischer."
+     },
+     {
+      "time": "11:45–12:15",
+      "title": "Cryptographic challenges for vehicles and unmanned systems",
+      "description": "Panel discussion; the program lists Director Kang Li as moderator."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": "主辦方公開議程",
+    "en": "Published Program"
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "主辦方活動介紹與歷史議程",
+      "url": "https://www.qsmc.org/event/qsmc-pqc-migration-on-automotive-industry---%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%E5%AD%B8-(pqc)-%E5%9C%A8%E6%B1%BD%E8%BB%8A%E7%94%A2%E6%A5%AD%E7%9A%84%E9%81%B7%E7%A7%BB%E6%87%89%E7%94%A8%E8%88%87%E8%B3%87%E5%AE%89%E6%8C%91%E6%88%B0"
+     }
+    ],
+    "en": [
+     {
+      "label": "Organizer’s event page and historical program",
+      "url": "https://www.qsmc.org/event/qsmc-pqc-migration-on-automotive-industry---%E5%BE%8C%E9%87%8F%E5%AD%90%E5%AF%86%E7%A2%BC%E5%AD%B8-(pqc)-%E5%9C%A8%E6%B1%BD%E8%BB%8A%E7%94%A2%E6%A5%AD%E7%9A%84%E9%81%B7%E7%A7%BB%E6%87%89%E7%94%A8%E8%88%87%E8%B3%87%E5%AE%89%E6%8C%91%E6%88%B0"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-pqc-2024-poster.webp",
+     "width": 1253,
+     "height": 1766,
+     "alt": {
+      "zh": "PQC 汽車產業資安交流歷史海報，載明11月7日09:30–12:15、四位專家及中心等主協辦單位。",
+      "en": "Historical poster for the PQC automotive cybersecurity exchange, listing November 7, 09:30–12:15, four featured experts, and the Center among the organizers."
+     },
+     "caption": {
+      "zh": "2024 年 11 月 7 日 PQC 汽車資安交流原始海報；QR code 與報名資訊為歷史資料，不代表目前開放報名。",
+      "en": "Original poster for the November 7, 2024 PQC automotive cybersecurity exchange. The QR code and registration information are historical and do not indicate current registration."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-pqc-2024-poster.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/pqc-automotive-cybersecurity-2024/",
@@ -236,6 +1921,225 @@
     "zh": "財團法人張榮發基金會國際會議中心 10 樓 1001 會議廳",
     "en": "Room 1001, 10F, Chang Yung-Fa Foundation International Convention Center"
    },
+   "format": {
+    "zh": "學術研討會",
+    "en": "Academic Conference"
+   },
+   "organizers": {
+    "zh": "主辦：財團法人人工智慧法律國際研究基金會。中心主任列為議程報告人；中心未列主辦單位。",
+    "en": "Organized by the International Artificial Intelligence and Law Research Foundation. The Center director is listed as a speaker; the Center is not listed as an organizer."
+   },
+   "topics": {
+    "zh": [
+     "可信任 AI 與技術模型",
+     "生成式 AI 商業模式及技術與法律風險",
+     "生成式 AI 治理與國際對話",
+     "AI 基本法與國際治理"
+    ],
+    "en": [
+     "Trustworthy AI and technical models",
+     "Generative AI business models and technical and legal risks",
+     "Generative AI governance and international dialogue",
+     "The AI Basic Act and international governance"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "AI 基本法與生成式 AI 的跨領域議程",
+      "paragraphs": [
+       "第七屆人工智慧與法律國際學術研討會以「AI 基本法與生成式 AI」為主題，日期為 2024 年 11 月 2 日，地點為張榮發基金會國際會議中心。主辦單位為財團法人人工智慧法律國際研究基金會，其官網另有活動後回顧。本頁依提供的雙頁議程整理中心相關講題與各場主題。"
+      ]
+     },
+     {
+      "title": "主任講題連結商業模式與技術風險",
+      "paragraphs": [
+       "官方議程將李綱主任列為第二場「生成式 AI 之技術模型問題」報告人，題目為「生成式 AI 之商業模式發展及可能遭遇的技術與法律風險」。同場議程包含模型完整性及創新架構等報告，呈現技術模型、應用與風險議題之間的關聯；中心在此以主任的議程報告角色呈現。"
+      ]
+     },
+     {
+      "title": "從可信任 AI 延伸至國際治理",
+      "paragraphs": [
+       "全天議程分成四場：可信任 AI 治理、生成式 AI 的技術模型問題、生成式 AI 治理，以及 AI 基本法與國際治理。議程列有來自美國、德國及西班牙學術機構的講者，涵蓋歐洲 AI 法案、人工智慧與洗錢及監管擴散等題目，連結工程、法律與產業觀點。"
+      ]
+     },
+     {
+      "title": "依歷史議程辨識中心參與角色",
+      "paragraphs": [
+       "本頁保留各場時間與主題，李綱主任的報告位於 10:55–12:20 第二場；原議程未提供該場每位報告人的獨立起訖時間，因此不另行切分。中心未列為主辦單位，主任角色與講題依官方議程記載；延伸閱讀提供主辦方的原公告及事後回顧。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "A program connecting AI technology and law",
+      "paragraphs": [
+       "The seventh conference focused on “The AI Basic Act and Generative AI” on November 2, 2024, at the Chang Yung-Fa Foundation International Convention Center. The organizer, the International Artificial Intelligence and Law Research Foundation, also published a post-event review. This page draws on the two-page program to present the Center-related topic and session themes."
+      ]
+     },
+     {
+      "title": "The director’s scheduled topic",
+      "paragraphs": [
+       "The official program lists Director Kang Li in Session 2, “Technical Model Issues in Generative AI.” His topic translates as “The Development of Generative AI Business Models and Potential Technical and Legal Risks.” Other scheduled reports addressed model integrity and innovative architectures, placing his topic alongside related questions about models, applications, and risks."
+      ]
+     },
+     {
+      "title": "From trustworthy AI to international governance",
+      "paragraphs": [
+       "The four sessions covered trustworthy AI governance, technical model issues, generative AI governance, and the AI Basic Act and international governance. The program included speakers from academic institutions in the United States, Germany, and Spain, with topics ranging from European AI legislation to AI and money laundering and the diffusion of regulation."
+      ]
+     },
+     {
+      "title": "Reading the Center’s role through the historical program",
+      "paragraphs": [
+       "The director’s report is listed within Session 2, 10:55–12:20. Individual presentation start and end times were not provided. The Center is not listed as an organizer; the director’s role and topic are presented as scheduled in the official program. Links below lead to the organizer’s original announcement and post-event review."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "08:30–09:00",
+      "title": "報到",
+      "description": "依原議程安排。"
+     },
+     {
+      "time": "09:00–09:40",
+      "title": "引言與嘉賓致詞",
+      "description": "引言主題：AI 的立法趨勢。"
+     },
+     {
+      "time": "09:40–09:50",
+      "title": "大會合影",
+      "description": "依原議程安排。"
+     },
+     {
+      "time": "09:50–10:45",
+      "title": "第一場：如何邁向可信任的 AI 治理時代",
+      "description": "可信任 AI 治理及未來工作場域。"
+     },
+     {
+      "time": "10:45–10:55",
+      "title": "茶敘",
+      "description": "上午交流休息時段。"
+     },
+     {
+      "time": "10:55–12:20",
+      "title": "第二場：生成式 AI 之技術模型問題",
+      "description": "議程列李綱主任報告生成式 AI 商業模式及可能遭遇的技術與法律風險；另有模型完整性及創新架構報告。"
+     },
+     {
+      "time": "12:20–13:50",
+      "title": "午間休息",
+      "description": "依原議程午間時段；不代表提供餐食。"
+     },
+     {
+      "time": "13:50–15:30",
+      "title": "第三場：生成式 AI 的治理",
+      "description": "治理風險、數位服務、出口管制及金融應用等講題。"
+     },
+     {
+      "time": "15:30–15:40",
+      "title": "茶敘",
+      "description": "下午交流休息時段。"
+     },
+     {
+      "time": "15:40–18:00",
+      "title": "第四場：AI 基本法與國際治理",
+      "description": "歐洲 AI 法案、人工智慧與洗錢、國際治理及監管擴散等講題。"
+     },
+     {
+      "time": "18:00–18:10",
+      "title": "閉幕致詞",
+      "description": "依原議程安排。"
+     }
+    ],
+    "en": [
+     {
+      "time": "08:30–09:00",
+      "title": "Registration",
+      "description": "As scheduled in the original program."
+     },
+     {
+      "time": "09:00–09:40",
+      "title": "Introduction and opening remarks",
+      "description": "Introduction: legislative trends in AI."
+     },
+     {
+      "time": "09:40–09:50",
+      "title": "Group photo",
+      "description": "As scheduled in the original program."
+     },
+     {
+      "time": "09:50–10:45",
+      "title": "Session 1: Toward trustworthy AI governance",
+      "description": "Trustworthy AI governance and the future workplace."
+     },
+     {
+      "time": "10:45–10:55",
+      "title": "Coffee break",
+      "description": "Morning networking break."
+     },
+     {
+      "time": "10:55–12:20",
+      "title": "Session 2: Technical model issues in generative AI",
+      "description": "The program lists Director Kang Li on generative AI business models and technical and legal risks, alongside reports on model integrity and innovative architectures."
+     },
+     {
+      "time": "12:20–13:50",
+      "title": "Midday break",
+      "description": "The scheduled midday interval; this does not indicate that meals were provided."
+     },
+     {
+      "time": "13:50–15:30",
+      "title": "Session 3: Governance of generative AI",
+      "description": "Topics included governance risks, digital services, export controls, and financial applications."
+     },
+     {
+      "time": "15:30–15:40",
+      "title": "Coffee break",
+      "description": "Afternoon networking break."
+     },
+     {
+      "time": "15:40–18:00",
+      "title": "Session 4: The AI Basic Act and international governance",
+      "description": "Topics included European AI legislation, AI and money laundering, international governance, and regulatory diffusion."
+     },
+     {
+      "time": "18:00–18:10",
+      "title": "Closing remarks",
+      "description": "As scheduled in the original program."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": "原公告議程",
+    "en": "Originally Announced Program"
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "基金會原公告與議程",
+      "url": "https://www.intlailaw.org/article_d.php?id=2404&lang=tw&tb=3"
+     },
+     {
+      "label": "基金會活動回顧",
+      "url": "https://www.intlailaw.org/article_d.php?id=2427&lang=tw&tb=3"
+     }
+    ],
+    "en": [
+     {
+      "label": "Foundation’s original announcement and program",
+      "url": "https://www.intlailaw.org/article_d.php?id=2404&lang=tw&tb=3"
+     },
+     {
+      "label": "Foundation’s post-event review",
+      "url": "https://www.intlailaw.org/article_d.php?id=2427&lang=tw&tb=3"
+     }
+    ]
+   },
+   "gallery": [],
    "image": null,
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ai-law-generative-ai-conference-2024/",
@@ -260,6 +2164,253 @@
     "zh": "臺大機械館成志國際演講廳及展示場域",
     "en": "Cheng-Chih International Lecture Hall and exhibition areas, Department of Mechanical Engineering, NTU"
    },
+   "format": {
+    "zh": "國際論壇",
+    "en": "International forum"
+   },
+   "organizers": {
+    "zh": "臺大無人載具研發設計中心、臺大海洋中心主辦",
+    "en": "Hosted by the Unmanned Vehicles Research and Development Center, NTU, and the Ocean Center, NTU"
+   },
+   "topics": {
+    "zh": [
+     "台美無人載具科技合作與產業應用",
+     "AI 晶片、感測、自主載具與無人機雷達",
+     "跨水空介質自主載具",
+     "高安全、高性能電池及產業展示媒合"
+    ],
+    "en": [
+     "U.S.–Taiwan unmanned vehicle technology collaboration and industry applications",
+     "AI chips, sensing, autonomous vehicles, and drone radar",
+     "Autonomous vehicles operating across air and water",
+     "High-safety, high-performance batteries and industry exhibition and matchmaking"
+    ]
+   },
+   "sections": {
+    "zh": [
+     {
+      "title": "串連台美無人載具科技與應用",
+      "paragraphs": [
+       "2024 台美國際無人載具科技及應用論壇於 2024 年 9 月 25 日在國立臺灣大學舉行，由臺大無人載具研發設計中心與臺大海洋中心共同主辦。活動以無人載具技術與產業應用為主軸，安排產業展示與媒合，以及午後技術論壇，讓研究、零組件、系統整合及應用領域的參與者在同一平台交流。論壇主場設於機械館成志國際演講廳，展示則分布於機械館多處空間。"
+      ]
+     },
+     {
+      "title": "從 AI 晶片、感測到自主系統",
+      "paragraphs": [
+       "午後議程由兩場主題討論構成。Session A 聚焦台美合作下的無人機系統 AI 晶片技術，由中心主任李綱主持。公開議程涵蓋 AI 晶片、Stanford 張福國教授的 Fly-by-Feel、臺大張慶瑞教授的量子感測，以及 UCLA 張懋中教授的無人機雷達系統單晶片等題目。不同技術視角將運算、感知與自主系統能力串接，提供學研及產業交換研發需求的討論基礎。"
+      ]
+     },
+     {
+      "title": "拓展跨介質載具與能源應用對話",
+      "paragraphs": [
+       "Session B 同樣由李綱主任主持，以無人機產業發展與創新應用為題。公開議程包括 Rutgers 的 F. Javier Diez 介紹 Naviator 水空跨介質自主載具，以及臺大吳乃立教授分享高安全與高性能電池。從載具跨越不同環境的運作需求，到能源系統的安全與性能，討論呈現無人載具研發所需的跨領域投入，並以茶敘及產業展示延續交流。"
+      ]
+     },
+     {
+      "title": "展示與論壇共同呈現產業生態",
+      "paragraphs": [
+       "除 13:00 至 17:20 的午後論壇外，活動當日 08:30 至 17:00 另安排產業展示與媒合，參觀者可在會場接觸無人載具相關技術與應用。中心與海洋中心透過共同主辦，促進無人載具跨域議題交流，連結校園研究能量與產業對技術發展、系統需求及應用場景的關注。活動議程另安排台美 UAS 合作啟動儀式，作為當日節目之一。"
+      ]
+     }
+    ],
+    "en": [
+     {
+      "title": "Connecting U.S.–Taiwan Unmanned Vehicle Technologies and Applications",
+      "paragraphs": [
+       "The 2024 U.S.–Taiwan International Forum on Unmanned Vehicle Technologies & Applications was held at National Taiwan University on September 25, 2024. It was co-hosted by the Unmanned Vehicles Research and Development Center, NTU, and the Ocean Center, NTU. Centered on unmanned vehicle technologies and industry applications, the event included an industry exhibition and matchmaking as well as an afternoon technical forum, bringing participants from research, components, systems integration, and applications together on one platform. The main forum took place in Cheng-Chih International Lecture Hall, while exhibits were located in several areas of the Department of Mechanical Engineering building."
+      ]
+     },
+     {
+      "title": "From AI Chips and Sensing to Autonomous Systems",
+      "paragraphs": [
+       "The afternoon program comprised two sessions. Session A focused on AI chip technologies for UAV systems in the context of U.S.–Taiwan collaboration and was chaired by Center Director Kang Li. The published program covered AI chips, Fly-by-Feel by Professor Fu-Kuo Chang of Stanford, quantum sensing by Professor Ching-Ray Chang of NTU, and a single-chip radar system for drones by Professor Mou-Chung Chang of UCLA. Together, these technical perspectives connected computing, sensing, and autonomous systems, providing a basis for research and industry participants to exchange development needs."
+      ]
+     },
+     {
+      "title": "Broadening Dialogue on Cross-Medium Vehicles and Energy Applications",
+      "paragraphs": [
+       "Session B was also chaired by Kang Li and focused on UAV industry development and innovative applications. The published program included Rutgers’ F. Javier Diez introducing Naviator, an autonomous vehicle that operates across air and water, and NTU Professor Nai-Li Wu discussing high-safety, high-performance batteries. From the operating needs of vehicles crossing different environments to the safety and performance of energy systems, the discussions highlighted the interdisciplinary work involved in unmanned vehicle development. A tea break and industry exhibition continued the exchange."
+      ]
+     },
+     {
+      "title": "Exhibition and Forum Presenting the Industry Ecosystem Together",
+      "paragraphs": [
+       "Alongside the afternoon forum, held from 1:00 to 5:20 p.m., an industry exhibition and matchmaking program ran from 8:30 a.m. to 5:00 p.m. that day, allowing visitors to encounter technologies and applications related to unmanned vehicles. The Center and the Ocean Center co-hosted the event to encourage cross-disciplinary exchange on unmanned vehicle topics and connect campus research capabilities with industry interests in technology development, system needs, and application settings. The agenda also included a U.S.–Taiwan UAS cooperation launch ceremony as one item in the day’s program."
+      ]
+     }
+    ]
+   },
+   "agenda": {
+    "zh": [
+     {
+      "time": "08:30–17:00",
+      "title": "產業展示與媒合",
+      "description": "於機械館多個教室及 B1 走廊安排展示與交流；此為同日展覽時段，與午後論壇分列。"
+     },
+     {
+      "time": "13:00–13:30",
+      "title": "報到",
+      "description": "午後論壇報到。"
+     },
+     {
+      "time": "13:30–13:45",
+      "title": "歡迎、開幕致詞及合照",
+      "description": "開場與合影。"
+     },
+     {
+      "time": "13:45–13:55",
+      "title": "台美 UAS 合作啟動儀式",
+      "description": "依公開議程安排合作啟動儀式。"
+     },
+     {
+      "time": "13:55–15:30",
+      "title": "Session A：台美合作下的無人機系統 AI 晶片技術",
+      "description": "交流安全 AI 晶片、感測、自主載具與雷達晶片等主題。"
+     },
+     {
+      "time": "15:30–16:00",
+      "title": "茶敘",
+      "description": "交流時段。"
+     },
+     {
+      "time": "16:00–17:05",
+      "title": "Session B：無人機產業發展與創新應用",
+      "description": "探討跨水空載具及高安全、高性能電池等應用方向。"
+     },
+     {
+      "time": "17:05–17:20",
+      "title": "閉幕致詞與頒獎",
+      "description": "依議程安排閉幕及頒獎。"
+     }
+    ],
+    "en": [
+     {
+      "time": "08:30–17:00",
+      "title": "Industry Exhibition and Matchmaking",
+      "description": "Exhibits and networking took place in several classrooms and the B1 corridor of the Department of Mechanical Engineering building; this was the same-day exhibition period, listed separately from the afternoon forum."
+     },
+     {
+      "time": "13:00–13:30",
+      "title": "Registration",
+      "description": "Registration for the afternoon forum."
+     },
+     {
+      "time": "13:30–13:45",
+      "title": "Welcome, Opening Remarks, and Group Photo",
+      "description": "Opening session and group photo."
+     },
+     {
+      "time": "13:45–13:55",
+      "title": "U.S.–Taiwan UAS Cooperation Launch Ceremony",
+      "description": "A cooperation launch ceremony was included in the published program."
+     },
+     {
+      "time": "13:55–15:30",
+      "title": "Session A: AI Chip Technologies for UAV Systems in U.S.–Taiwan Collaboration",
+      "description": "Discussion of secure AI chips, sensing, autonomous vehicles, and drone radar chips."
+     },
+     {
+      "time": "15:30–16:00",
+      "title": "Tea Break",
+      "description": "Networking break."
+     },
+     {
+      "time": "16:00–17:05",
+      "title": "Session B: UAV Industry Development and Innovative Applications",
+      "description": "Discussion of cross-medium air-and-water vehicles and high-safety, high-performance batteries."
+     },
+     {
+      "time": "17:05–17:20",
+      "title": "Closing Remarks and Awards",
+      "description": "Closing remarks and awards as listed in the program."
+     }
+    ]
+   },
+   "agendaLabel": {
+    "zh": null,
+    "en": null
+   },
+   "resources": {
+    "zh": [
+     {
+      "label": "官方活動網站與議程",
+      "url": "https://coda.oc.ntu.edu.tw/workshop/uvta2024/"
+     }
+    ],
+    "en": [
+     {
+      "label": "Official event website and program",
+      "url": "https://coda.oc.ntu.edu.tw/workshop/uvta2024/"
+     }
+    ]
+   },
+   "gallery": [
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-main.webp",
+     "width": 2000,
+     "height": 1128,
+     "alt": {
+      "zh": "2024 台美國際無人載具科技與應用論壇講堂實況，與會者面向講者及活動名稱投影。",
+      "en": "Proceedings at the 2024 Taiwan–U.S. International Forum on Unmanned Vehicle Technologies and Applications, with attendees facing the speaker and projected event title."
+     },
+     "caption": {
+      "zh": "2024 台美國際無人載具科技與應用論壇會場。",
+      "en": "Venue of the 2024 Taiwan–U.S. International Forum on Unmanned Vehicle Technologies and Applications."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-visit.webp",
+     "width": 1400,
+     "height": 1050,
+     "alt": {
+      "zh": "2024 論壇來賓於展場聆聽技術介紹，現場展示無人載具及系統。",
+      "en": "Guests at the 2024 forum listen to a technical presentation in an exhibition area displaying unmanned vehicles and systems."
+     },
+     "caption": {
+      "zh": "2024 論壇展場參訪與技術交流。",
+      "en": "Exhibition visit and technical exchange at the 2024 forum."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-exhibition.webp",
+     "width": 1400,
+     "height": 790,
+     "alt": {
+      "zh": "論壇參與者於企業展位觀看無人機、感測器及技術海報。",
+      "en": "Forum attendees view a drone, sensors, and technical posters at a company exhibition booth."
+     },
+     "caption": {
+      "zh": "2024 論壇參展單位的無人機與技術展示。",
+      "en": "Unmanned aircraft and technology exhibits by participating organizations at the 2024 forum."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-vehicles.webp",
+     "width": 1400,
+     "height": 790,
+     "alt": {
+      "zh": "2024 論壇雷虎科技展位陳列無人船與多架無人機，屬參展單位展示。",
+      "en": "An uncrewed boat and several drones on display at Thunder Tiger’s booth at the 2024 forum; these are exhibitor displays."
+     },
+     "caption": {
+      "zh": "2024 論壇參展單位展示的無人船與無人機。",
+      "en": "Uncrewed boat and drones displayed by an exhibitor at the 2024 forum."
+     }
+    },
+    {
+     "url": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-networking.webp",
+     "width": 1400,
+     "height": 790,
+     "alt": {
+      "zh": "2024 論壇中場時間，臺美產學界參與者在會場大廳交流。",
+      "en": "Taiwanese and U.S. academic and industry participants talk in the venue lobby during a break at the 2024 forum."
+     },
+     "caption": {
+      "zh": "2024 論壇與會者於會場交流。",
+      "en": "Forum attendees networking at the venue."
+     }
+    }
+   ],
    "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-main.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-unmanned-vehicle-forum-2024/",

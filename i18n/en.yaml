@@ -33,7 +33,7 @@
 - id: keynoteTitle
   translation: "Keynote title"
 - id: eventTopics
-  translation: "Event topics"
+  translation: "Topics"
 - id: upcomingEvents
   translation: "Upcoming events"
 - id: allEvents
@@ -91,10 +91,12 @@
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"
 - id: eventUpcoming
   translation: "Upcoming"
-- id: opensUvrdcSite
-  translation: " (opens the UVRDC Center website)"
-- id: uvrdcFullRecord
-  translation: "Full record on the UVRDC Center site"
+- id: eventFullRecord
+  translation: "Full event record"
+- id: eventOrganizers
+  translation: "Organizers"
+- id: eventProgram
+  translation: "Program"
 - id: noEvents
   translation: "No events are listed yet."
 - id: eventPagerLabel

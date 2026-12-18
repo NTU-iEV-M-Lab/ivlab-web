@@ -20,17 +20,17 @@ location: ""
 # originalTitle: ""
 # 列表縮圖。未填時依序使用 poster、photos 的第一張。圖片放在 static/events/，這裡寫 /events/檔名.jpg
 # cover: "/events/example-cover.jpg"
-# 直式海報（沒有 photos 時，活動頁右側顯示海報）。
+# 海報（與照片一起顯示在活動頁的圖片區，排在照片之後；直式圖片會限制高度）。
 # poster: "/events/example-poster.jpg"
 # posterAlt: "海報的文字說明"
-# 活動照片（1 張滿版、2 張並排、3 張以上排成格狀）。放在 static/events/<活動資料夾>/
+# 活動照片。第一張為主圖，其餘排成格狀（共兩張時並排），點擊開啟原圖。放在 static/events/<活動資料夾>/
 # photos:
 #   - src: "/events/example/group.jpg"
 #     alt: "照片內容的文字說明"
 #     caption: "照片說明（顯示在照片下方）"
 # 主題標籤。
 topics: []
-# 本實驗室受邀演講。
+# 本實驗室受邀演講（活動頁內文之後的重點框）。
 # keynote:
 #   label: "本實驗室受邀講者"
 #   time: "2026 年 12 月 4 日 · 10:00–11:00"
@@ -46,7 +46,7 @@ links: []
 #     url: "https://..."
 #     kind: "register"
 # 若這個活動也出現在無人載具研發設計中心網站，填中心活動的 slug：
-# 列表不會重複列出中心那一筆，活動頁會加上中心完整紀錄的連結。
+# 不會再由中心清單產生另一個活動頁，本頁會加上「完整活動紀錄」連結。
 # uvrdc: "international-physical-ai-robotics-symposium-2026"
 ---
 活動內文（Markdown）。
