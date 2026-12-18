@@ -1,7 +1,7 @@
 ---
 title: "Digital Twin Cross-Platform Collaborative R&D for Intelligent Automation of Container Terminal Vehicles"
 subtitle: "Autonomous straddle carriers at the Port of Taichung"
-status: "ongoing"
+status: "completed"
 category: "nstc"
 partner: "Chenxi Precision"
 investigators: "PI: Prof. Kuei-Yuan Chan | Co-PI: Prof. Kang Li"

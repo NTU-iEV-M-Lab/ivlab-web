@@ -1,7 +1,7 @@
 ---
 title: "貨櫃場站載具智動化與自主化之數位雙生跨平台協同研發計畫"
 subtitle: "臺中港自動駕駛跨運車"
-status: "ongoing"
+status: "completed"
 category: "nstc"
 partner: "辰熙精密"
 investigators: "主持人：詹魁元教授｜共同主持人：李綱教授"
