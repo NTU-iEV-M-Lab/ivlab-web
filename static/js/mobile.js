@@ -8,13 +8,29 @@
     less: en ? 'Show less' : '收合'
   };
 
-  // 選單展開時鎖住背景捲動
-  const menu = document.getElementById('primary-menu');
-  if (menu) {
-    const sync = () => document.documentElement.classList.toggle('menu-open', menu.dataset.open === 'true' && mobile.matches);
-    new MutationObserver(sync).observe(menu, { attributes: true, attributeFilter: ['data-open'] });
-    mobile.addEventListener('change', sync);
+  // 方案 B（漢堡選單）預覽：網址帶 ?nav=menu 時啟用。使用者選定方案後移除。
+  try {
+    const q = new URLSearchParams(location.search).get('nav');
+    if (q) sessionStorage.setItem('nav', q);
+    if ((q || sessionStorage.getItem('nav')) === 'menu') document.documentElement.classList.add('nav-menu');
+  } catch (e) { /* 無法使用 sessionStorage 時維持方案 A */ }
+
+  // 兩列頂部列（1100px 以下）：往下捲時收起、往上捲時出現；目前頁面的導覽連結捲進可見範圍
+  const twoRow = window.matchMedia(document.documentElement.lang.startsWith('en') ? '(max-width: 1180px)' : '(max-width: 1100px)');
+  const current = document.querySelector('.site-menu a[aria-current="page"]');
+  if (current && twoRow.matches) {
+    const nav = current.closest('.site-menu');
+    nav.scrollLeft = current.offsetLeft - (nav.clientWidth - current.offsetWidth) / 2;
   }
+  let lastY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    const root = document.documentElement;
+    const hide = twoRow.matches && !root.classList.contains('nav-menu') && y > lastY && y > 160;
+    if (y < lastY - 4 || y <= 160 || !twoRow.matches) root.classList.remove('header-hidden');
+    else if (hide) root.classList.add('header-hidden');
+    lastY = y;
+  }, { passive: true });
 
   // 長清單收合
   const groups = [];

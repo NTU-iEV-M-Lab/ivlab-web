@@ -1,6 +1,50 @@
-/* 手機版（700px 以下）專用調整。桌機版不受影響；只使用 custom.css 既有的設計變數。 */
+/* 窄螢幕調整：1180px 以下維持上方橫列導覽（1100px 以下放不下時改為可左右滑動的第二列），700px 以下為手機版。
+   1181px 以上的桌機版不受影響；只使用 custom.css 既有的設計變數。 */
 
 .lang-short { display: none; }
+
+/* ---------- 上方橫列導覽：取代 custom.css 在 1180px 以下的收合選單 ---------- */
+@media (max-width: 1180px) {
+  .js .menu-toggle { display: none; }
+  .js .primary-navigation { position: static; background: none; }
+  .js .site-menu[data-open] { display: flex; grid-template-columns: none; gap: 18px; padding: 0; border: 0; max-height: none; overflow: visible; }
+  .site-menu a { padding-block: 12px; font-size: .9375rem; }
+  .site-brand { flex: 0 1 auto; }
+  .brand-title { max-width: 220px; }
+  html[lang="en"] .brand-title { max-width: 270px; font-size: .875rem; }
+  .language-icon { display: none; }
+  .header-inner { min-height: 72px; gap: 20px; }
+}
+/* 一列放不下時：品牌與語言在第一列，導覽成為可左右滑動的第二列 */
+@media (max-width: 1100px) {
+  .site-brand { flex: 1 1 0; min-width: 0; }
+  .header-inner { flex-wrap: wrap; row-gap: 0; min-height: 0; padding-block: 10px 0; }
+  html[lang="en"] .brand-title { max-width: none; }
+  .js .primary-navigation, .primary-navigation { order: 3; flex: 0 0 auto; width: calc(100% + 2 * var(--nav-gutter, 32px)); margin: 6px calc(-1 * var(--nav-gutter, 32px)) 0; border-top: 1px solid #ffffff1a; }
+  .js .site-menu[data-open], .site-menu { flex-wrap: nowrap; gap: 22px; padding: 0 var(--nav-gutter, 32px); overflow-x: auto; scrollbar-width: none; scroll-padding-inline: var(--nav-gutter, 32px); }
+  .site-menu::-webkit-scrollbar { display: none; }
+  .site-menu a { padding: 11px 0 12px; font-size: .9375rem; }
+  .site-menu a::after { bottom: 0; }
+  .site-header { transition: transform .25s ease; }
+  html.header-hidden .site-header { transform: translateY(-100%); }
+  html.header-hidden { --sticky-top: 0px; }
+}
+/* 英文版選單較寬，1180px 以下就改為兩列 */
+@media (max-width: 1180px) {
+  html[lang="en"] .site-brand { flex: 1 1 0; min-width: 0; }
+  html[lang="en"] .header-inner { flex-wrap: wrap; row-gap: 0; min-height: 0; padding-block: 10px 0; }
+  html[lang="en"] .brand-title { max-width: none; }
+  html[lang="en"].js .primary-navigation, html[lang="en"] .primary-navigation { order: 3; flex: 0 0 auto; width: calc(100% + 2 * var(--nav-gutter, 32px)); margin: 6px calc(-1 * var(--nav-gutter, 32px)) 0; border-top: 1px solid #ffffff1a; }
+  html[lang="en"].js .site-menu[data-open], html[lang="en"] .site-menu { flex-wrap: nowrap; gap: 22px; padding: 0 var(--nav-gutter, 32px); overflow-x: auto; scrollbar-width: none; scroll-padding-inline: var(--nav-gutter, 32px); }
+  html[lang="en"] .site-menu::-webkit-scrollbar { display: none; }
+  html[lang="en"] .site-menu a { padding: 11px 0 12px; font-size: .9375rem; }
+  html[lang="en"] .site-menu a::after { bottom: 0; }
+  html[lang="en"] .site-header { transition: transform .25s ease; }
+  html[lang="en"].header-hidden .site-header { transform: translateY(-100%); }
+  html[lang="en"].header-hidden { --sticky-top: 0px; }
+}
+@media (max-width: 780px) { :root { --nav-gutter: 20px; } }
+@media (max-width: 520px) { :root { --nav-gutter: 16px; } }
 .list-toggle { display: none; }
 
 @media (max-width: 700px) {
@@ -9,7 +53,8 @@
   html.has-mobile-tabs { scroll-padding-top: calc(var(--header-height) + var(--mobile-tabs-height) + 20px); }
 
   /* ---------- 頂部列 ---------- */
-  .header-inner { min-height: 60px; padding-block: 8px; gap: 10px; }
+  .header-inner { padding-block: 8px 0; column-gap: 10px; }
+  html.nav-menu .header-inner { flex-wrap: nowrap; padding-block: 8px; }
   .site-brand { gap: 10px; }
   .brand-title { max-width: none; font-size: .8125rem; line-height: 1.35; }
   .brand-institution { margin-bottom: 1px; font-size: .6875rem; }
@@ -21,16 +66,19 @@
   .language-switch a { min-width: 40px; min-height: 40px; justify-content: center; }
   .lang-long { display: none; }
   .lang-short { display: inline; font-size: .875rem; font-weight: var(--weight-heading); letter-spacing: .04em; }
-  .menu-toggle { width: 40px !important; height: 40px; }
+  .js .header-inner { min-height: 56px; }
 
-  /* ---------- 全螢幕選單 ---------- */
-  .js .primary-navigation { position: fixed; top: var(--header-height); left: 0; right: 0; z-index: 60; }
-  .js .site-menu[data-open="true"] { display: flex; flex-direction: column; align-items: stretch; gap: 0; height: calc(100dvh - var(--header-height)); max-height: none; padding: 8px var(--gutter) 32px; background: var(--night); border-bottom: 0; overflow-y: auto; overscroll-behavior: contain; }
-  .js .site-menu[data-open="true"] a { padding: 16px 0; font-size: 1.125rem; border-bottom: 1px solid #ffffff1a; }
-  .js .site-menu[data-open="true"] li { text-align: left; }
-  .js .site-menu[data-open="true"] a::after { content: none; }
-  .js .site-menu[data-open="true"] a[aria-current="page"] { padding-left: 14px; box-shadow: inset 3px 0 0 var(--accent); }
-  html.menu-open, html.menu-open body { overflow: hidden; }
+  /* ---------- 方案 B：漢堡按鈕＋精簡下拉選單（html.nav-menu） ---------- */
+  html.nav-menu.js .menu-toggle { display: flex; width: 40px; height: 40px; }
+  html.nav-menu.js .site-header { transform: none !important; }
+  html.nav-menu.js .primary-navigation { position: absolute; top: 100%; left: 0; right: 0; order: 3; width: auto; margin: 0; border: 0; background: transparent; }
+  html.nav-menu.js .site-menu[data-open="false"] { display: none; }
+  html.nav-menu.js .site-menu[data-open="true"] { display: block; height: auto; max-height: calc(100dvh - var(--header-height)); padding: 6px var(--gutter) 14px; overflow-y: auto; background: var(--night); border-top: 1px solid #ffffff1f; box-shadow: 0 0 0 100vmax rgba(10,24,27,.45); }
+  html.nav-menu.js .site-menu[data-open="true"] li { display: block; }
+  html.nav-menu.js .site-menu[data-open="true"] a { display: flex; align-items: center; gap: 10px; padding: 11px 0; font-size: .9375rem; }
+  html.nav-menu.js .site-menu[data-open="true"] a::after { content: none; }
+  html.nav-menu.js .site-menu[data-open="true"] a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: transparent; }
+  html.nav-menu.js .site-menu[data-open="true"] a[aria-current="page"]::before { background: var(--accent); }
 
   /* ---------- 頁首標題 ---------- */
   .page-heading { padding-block: 18px 20px; }
@@ -40,7 +88,7 @@
   /* ---------- 頁內目錄：固定、可左右滑動的標籤列 ---------- */
   .page-shell.has-toc .page-toc,
   .research-directions-nav {
-    position: sticky; top: var(--header-height); z-index: 40;
+    position: sticky; top: var(--sticky-top, var(--header-height)); z-index: 40; transition: top .25s ease;
     display: flex; flex-wrap: nowrap; gap: 6px; align-items: center;
     height: var(--mobile-tabs-height); margin: 0 calc(var(--gutter) * -1) 28px; padding: 0 var(--gutter);
     overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: var(--gutter); scrollbar-width: none;
@@ -89,6 +137,15 @@
   .highlight-media > .highlight-figure:only-child { flex-basis: 100%; }
   .highlight-figure figcaption { font-size: .8125rem; }
 
+  /* ---------- 活動單頁 ---------- */
+  .news-single .event-lede { font-size: var(--type-body); line-height: 1.8; }
+  .event-gallery-grid.is-2col, .event-gallery-grid:has(> :nth-child(2)) {
+    display: flex; gap: 12px; margin-inline: calc(var(--gutter) * -1); padding: 0 var(--gutter) 4px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none;
+  }
+  .event-gallery-grid::-webkit-scrollbar { display: none; }
+  .event-gallery-grid.is-2col > *, .event-gallery-grid:has(> :nth-child(2)) > * { flex: 0 0 86%; min-width: 0; scroll-snap-align: start; }
+
   /* ---------- 聯絡資訊 ---------- */
   .contact-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0 20px; }
   .contact-grid > div { padding: 12px 0; }
@@ -128,7 +185,6 @@
 
 @media (max-width: 520px) {
   :root { --gutter: 16px; }
-  .header-inner { min-height: 60px; padding-block: 8px; }
   .brand-logo { --brand-logo-height: 18px; }
 }
 @media (max-width: 340px) {

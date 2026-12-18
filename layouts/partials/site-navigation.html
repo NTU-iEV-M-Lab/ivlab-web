@@ -12,7 +12,8 @@
       <ul class="site-menu" id="primary-menu" data-open="false">
         {{- $page := . -}}
         {{- range .Site.Menus.main -}}
-          {{- $active := or ($page.IsMenuCurrent "main" .) (eq .URL $page.RelPermalink) -}}
+          {{- $inSection := and (ne .URL $page.Site.Home.RelPermalink) (strings.HasPrefix $page.RelPermalink .URL) -}}
+          {{- $active := or ($page.IsMenuCurrent "main" .) (eq .URL $page.RelPermalink) $inSection -}}
           <li><a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
         {{- end -}}
       </ul>
