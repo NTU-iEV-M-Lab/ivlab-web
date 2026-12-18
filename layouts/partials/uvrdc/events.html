@@ -1,0 +1,24 @@
+{{- /* 回傳無人載具研發設計中心（UVRDC）的活動：upcoming（由近到遠）、past（由新到舊）。
+     每次建置抓取中心網站的 events.json；抓不到時使用 data/uvrdc_events.json 備份。
+     實驗室自己已有頁面的活動（front matter 的 uvrdc 欄位）不重複列出。 */ -}}
+{{- $feed := dict -}}
+{{- with site.Params.uvrdcEventsURL -}}
+  {{- with $r := resources.GetRemote . -}}
+    {{- with .Err -}}{{- warnf "UVRDC events: %s; using data/uvrdc_events.json" . -}}
+    {{- else -}}{{- $feed = $r | transform.Unmarshal -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $feed.events -}}{{- $feed = site.Data.uvrdc_events -}}{{- end -}}
+{{- $lang := cond (eq site.Language.Lang "en") "en" "zh" -}}
+{{- $skip := slice -}}
+{{- range where site.RegularPages "Section" "news" -}}{{- with .Params.uvrdc -}}{{- $skip = $skip | append . -}}{{- end -}}{{- end -}}
+{{- $today := partial "news/today.html" . -}}
+{{- $up := slice -}}{{- $past := slice -}}
+{{- range $feed.events -}}
+  {{- if not (in $skip .slug) -}}
+    {{- $end := .endDate | default .date -}}
+    {{- $e := dict "slug" .slug "date" .date "end" $end "title" (index .title $lang) "summary" (index .summary $lang) "venue" (index .venue $lang) "url" (index .url $lang) "announcement" (eq .recordType "announcement") -}}
+    {{- if ge $end $today -}}{{- $up = $up | append $e -}}{{- else -}}{{- $past = $past | append $e -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict "upcoming" (sort $up "date" "asc") "past" (sort $past "date" "desc") -}}

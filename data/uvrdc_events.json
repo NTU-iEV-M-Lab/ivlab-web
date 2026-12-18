@@ -1,0 +1,259 @@
+{
+ "version": 1,
+ "source": "https://ntu-iev-m-lab.github.io/UVRDC_web/",
+ "events": [
+  {
+   "slug": "international-physical-ai-robotics-symposium-2026",
+   "date": "2026-12-03",
+   "endDate": "2026-12-04",
+   "recordType": "announcement",
+   "category": "國際交流",
+   "title": {
+    "zh": "2026 國際實體人工智慧與機器人研討會",
+    "en": "International Physical AI & Robotics Symposium 2026"
+   },
+   "summary": {
+    "zh": "研討會將於 12 月 3–4 日在臺中亞洲大學舉行，聚焦實體人工智慧、機器人與自主系統、運算基礎設施及醫療應用。李綱主任將發表專題演講並參與人形機器人架構座談，分享全域自主系統之安全實體與邊緣 AI 晶片技術。",
+    "en": "Scheduled for December 3–4 at Asia University in Taichung, the symposium examines physical AI, robotics, autonomous systems, AI infrastructure and healthcare applications. Director Kang Li is listed for a keynote on secured physical and edge-AI chips and a panel on humanoid architecture."
+   },
+   "venue": {
+    "zh": "亞洲大學，臺灣臺中",
+    "en": "Asia University, Taichung, Taiwan"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/international-physical-ai-robotics-symposium-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/international-physical-ai-robotics-symposium-2026/"
+   }
+  },
+  {
+   "slug": "fu-kuo-chang-structures-that-feel-2026",
+   "date": "2026-11-04",
+   "endDate": "2026-11-04",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "史丹佛大學張福國教授專題演講：Structures That Feel",
+    "en": "Stanford Professor Fu-Kuo Chang: Structures That Feel"
+   },
+   "summary": {
+    "zh": "以具備「物理自覺」能力的智慧結構為主題，探討感測網路、結構健康監測與 fly-by-feel 技術在無人機及 eVTOL 的應用。",
+    "en": "A seminar on physical self-awareness in intelligent structures, addressing sensor networks, structural health monitoring and fly-by-feel technologies for UAVs and eVTOL aircraft."
+   },
+   "venue": {
+    "zh": "國立臺灣大學機械工程學系 ME103 進學講堂",
+    "en": "ME103 Lecture Hall, Department of Mechanical Engineering, National Taiwan University"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/fu-kuo-chang-structures-that-feel-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/fu-kuo-chang-structures-that-feel-2026/"
+   }
+  },
+  {
+   "slug": "university-of-guam-exchange-2026",
+   "date": "2026-10-22",
+   "endDate": "2026-10-23",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "臺大與關島大學交流訪問",
+    "en": "University of Guam Exchange Visit"
+   },
+   "summary": {
+    "zh": "李綱主任應關島大學邀請，於2026年10月22日至23日赴關島進行學研交流，並與關島經濟發展局代表交換意見。交流方向涵蓋無人與自主系統研究、人才培育及區域產學合作。",
+    "en": "At UOG’s invitation, Director Kang Li visited Guam on October 22–23, 2026, and met representatives of the Guam Economic Development Authority. The exchange addressed research in unmanned and autonomous systems, professional education, and regional industry–academia cooperation."
+   },
+   "venue": {
+    "zh": "關島大學及關島交流場域",
+    "en": "University of Guam and exchange venues in Guam"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/university-of-guam-exchange-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/university-of-guam-exchange-2026/"
+   }
+  },
+  {
+   "slug": "taiwan-defense-tech-hackathon-2026",
+   "date": "2026-10-02",
+   "endDate": "2026-10-04",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "臺灣國防科技黑客松 2026",
+    "en": "Taiwan Defense Tech Hackathon 2026"
+   },
+   "summary": {
+    "zh": "以三天共同開發、導師交流與 Demo Day，串連臺灣及歐洲工程社群，探索無人系統與社會韌性應用。",
+    "en": "A three-day program of collaborative development, mentor exchange, and Demo Day connecting engineering communities in Taiwan and Europe to explore applications of unmanned systems and societal resilience."
+   },
+   "venue": {
+    "zh": "臺大機械工程學系宗倬章館",
+    "en": "Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-defense-tech-hackathon-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-defense-tech-hackathon-2026/"
+   }
+  },
+  {
+   "slug": "taiwan-us-uav-aam-roundtable-2026",
+   "date": "2026-09-03",
+   "endDate": "2026-09-03",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "臺美無人機與先進空中運輸圓桌會議",
+    "en": "Taiwan–U.S. UAV and Advanced Air Mobility Roundtable"
+   },
+   "summary": {
+    "zh": "與 SelectFlorida 及佛州代表團交流 UAV／AAM 生態系、測試部署、基礎設施及產學合作方向。",
+    "en": "An exchange with SelectFlorida and a Florida delegation on UAV/AAM ecosystems, testing and deployment, infrastructure, and industry–academia collaboration."
+   },
+   "venue": {
+    "zh": "臺大機械工程學系與明達館",
+    "en": "Department of Mechanical Engineering, NTU, and Ming-Da Hall"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uav-aam-roundtable-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-uav-aam-roundtable-2026/"
+   }
+  },
+  {
+   "slug": "taiwan-us-ai-semiconductor-roundtable-2026",
+   "date": "2026-07-30",
+   "endDate": "2026-07-30",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "臺美 AI 與半導體科技圓桌會議",
+    "en": "Taiwan–U.S. AI and Semiconductor Technology Roundtable"
+   },
+   "summary": {
+    "zh": "從工程人才、研究產業化到科技供應鏈，交流臺美高科技研發合作與安全韌性。",
+    "en": "An exchange on Taiwan–U.S. high-tech research collaboration and security resilience, from engineering talent and research commercialization to technology supply chains."
+   },
+   "venue": {
+    "zh": "臺大機械系館宗倬章館 202 研討室",
+    "en": "Room 202, Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-ai-semiconductor-roundtable-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-ai-semiconductor-roundtable-2026/"
+   }
+  },
+  {
+   "slug": "ntu-ubc-smart-port-exchange-2026",
+   "date": "2026-04",
+   "endDate": "2026-04",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "工學院院長率團赴 UBC 與溫哥華港交流",
+    "en": "Engineering Dean Leads NTU Visit to UBC and the Port of Vancouver"
+   },
+   "summary": {
+    "zh": "江茂雄院長率中心及機械系團隊赴加拿大，交流數位雙生、智慧港埠與大型載具自主化，並考察港口作業場域。",
+    "en": "Dean Mao-Hsiung Chiang led the Center and Mechanical Engineering team to Canada for exchanges on digital twins, smart ports and autonomous heavy vehicles, including port site visits."
+   },
+   "venue": {
+    "zh": "加拿大英屬哥倫比亞大學及溫哥華港",
+    "en": "University of British Columbia and Port of Vancouver, Canada"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ntu-ubc-smart-port-exchange-2026/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/ntu-ubc-smart-port-exchange-2026/"
+   }
+  },
+  {
+   "slug": "taiwan-us-uas-supply-chain-workshop-2025",
+   "date": "2025-06-27",
+   "endDate": "2025-06-27",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "台美無人機供應鏈發展交流會議",
+    "en": "U.S.–Taiwan UAS Supply Chain Development Workshop"
+   },
+   "summary": {
+    "zh": "交流美國無人機合規與資安評估、Green UAS、去紅供應鏈議題，以及國際無人載具與機器人應用。",
+    "en": "An exchange on U.S. drone compliance and cybersecurity assessment, Green UAS, trusted supply chain issues, and international unmanned vehicle and robotics applications."
+   },
+   "venue": {
+    "zh": "集思會議場地",
+    "en": "GIS Convention Center"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uas-supply-chain-workshop-2025/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-uas-supply-chain-workshop-2025/"
+   }
+  },
+  {
+   "slug": "pqc-automotive-cybersecurity-2024",
+   "date": "2024-11-07",
+   "endDate": "2024-11-07",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "後量子密碼學在汽車產業的遷移應用與資安挑戰",
+    "en": "PQC Migration in the Automotive Industry: Applications and Cybersecurity Challenges"
+   },
+   "summary": {
+    "zh": "中心與池安量子安全遷移中心共同主辦，連結車用資安、量子安全簽章與無人載具加密議題；公開議程由李綱主任主持專題討論。",
+    "en": "Co-organized by the Center and QSMC, this exchange connected automotive cybersecurity, quantum-safe signatures, and unmanned systems. The published program lists Director Kang Li as panel moderator."
+   },
+   "venue": {
+    "zh": "臺灣大學工學院綜合大樓 2 樓 203 國際會議廳",
+    "en": "Room 203, 2F, College of Engineering Building, NTU"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/pqc-automotive-cybersecurity-2024/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/pqc-automotive-cybersecurity-2024/"
+   }
+  },
+  {
+   "slug": "ai-law-generative-ai-conference-2024",
+   "date": "2024-11-02",
+   "endDate": "2024-11-02",
+   "recordType": "program",
+   "category": "活動交流",
+   "title": {
+    "zh": "2024 第七屆人工智慧與法律國際學術研討會",
+    "en": "2024 7th International Academic Conference on AI Laws"
+   },
+   "summary": {
+    "zh": "以「AI 基本法與生成式 AI」為主題，連結技術模型、商業模式與治理討論。官方議程列中心主任李綱為第二場報告人，討論生成式 AI 的商業模式及技術與法律風險。",
+    "en": "Under the theme “The AI Basic Act and Generative AI,” the program connected technical models, business models, and governance. It lists Director Kang Li as a Session 2 speaker on generative AI business models and technical and legal risks."
+   },
+   "venue": {
+    "zh": "財團法人張榮發基金會國際會議中心 10 樓 1001 會議廳",
+    "en": "Room 1001, 10F, Chang Yung-Fa Foundation International Convention Center"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ai-law-generative-ai-conference-2024/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/ai-law-generative-ai-conference-2024/"
+   }
+  },
+  {
+   "slug": "taiwan-us-unmanned-vehicle-forum-2024",
+   "date": "2024-09-25",
+   "endDate": "2024-09-25",
+   "recordType": "record",
+   "category": "活動交流",
+   "title": {
+    "zh": "2024 台美國際無人載具科技及應用論壇",
+    "en": "2024 U.S.–Taiwan International Forum on Unmanned Vehicle Technologies & Applications"
+   },
+   "summary": {
+    "zh": "論壇結合產業展示與媒合、午後技術議程，聚焦台美無人載具合作、AI 晶片、感測與產業應用。",
+    "en": "The forum combined an industry exhibition and matchmaking with an afternoon technical program, focusing on U.S.–Taiwan unmanned vehicle collaboration, AI chips, sensing, and industry applications."
+   },
+   "venue": {
+    "zh": "臺大機械館成志國際演講廳及展示場域",
+    "en": "Cheng-Chih International Lecture Hall and exhibition areas, Department of Mechanical Engineering, NTU"
+   },
+   "url": {
+    "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-unmanned-vehicle-forum-2024/",
+    "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-unmanned-vehicle-forum-2024/"
+   }
+  }
+ ]
+}

@@ -1,12 +1,17 @@
-{{- /* Shown on the homepage only while an upcoming event exists; past events live on the News & Events page. */ -}}
+{{- /* Shown on the homepage only while an upcoming event exists (the lab's own or the UVRDC center's); past events live on the News & Events page. */ -}}
 {{- $split := partial "news/split.html" .Site.RegularPages -}}
-{{- with $split.upcoming -}}
+{{- $uv := partial "uvrdc/events.html" . -}}
+{{- if or $split.upcoming $uv.upcoming -}}
 {{- $newsPage := site.GetPage "/news" -}}
+{{- $lang := .Lang -}}
 <section class="news-section home-news" aria-labelledby="news-section-title">
   <header class="news-section-heading">
     <h2 id="news-section-title">{{ i18n "newsHeading" }}</h2>
     {{ with $newsPage }}<a class="home-news-all" href="{{ .RelPermalink }}">{{ i18n "allEvents" }} <span aria-hidden="true">→</span></a>{{ end }}
   </header>
-  {{ partial "news/feature.html" (dict "page" (index . 0) "link" true) }}
+  {{- with $split.upcoming }}{{ partial "news/feature.html" (dict "page" (index . 0) "link" true) }}{{ end }}
+  {{- with $uv.upcoming }}
+  <div class="event-list home-uvrdc-events">{{ range first 3 . }}{{ partial "uvrdc/card.html" (dict "e" . "lang" $lang) }}{{ end }}</div>
+  {{- end }}
 </section>
 {{- end -}}

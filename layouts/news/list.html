@@ -1,10 +1,13 @@
 {{ define "main" }}
 {{ partial "page-heading.html" . }}
 {{- $split := partial "news/split.html" .Site.RegularPages -}}
+{{- $uv := partial "uvrdc/events.html" . -}}
+{{- $lang := .Lang -}}
 <article class="site-container page-shell has-toc">
   <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
     <a href="#upcoming">{{ i18n "upcomingEvents" }}（{{ len $split.upcoming }}）</a>
     {{- range ($split.past.GroupByDate "2006") -}}<a href="#year-{{ .Key }}">{{ .Key }}</a>{{- end -}}
+    {{- if or $uv.upcoming $uv.past }}<a href="#uvrdc-events">{{ i18n "uvrdcEvents" }}</a>{{ end }}
   </nav>
   <div class="page-content news-page">
     <section class="news-block" aria-labelledby="upcoming">
@@ -24,6 +27,22 @@
         <p class="project-empty">{{ i18n "noPastEvents" }}</p>
       {{- end -}}
     </section>
+    {{- if or $uv.upcoming $uv.past }}
+    <section class="news-block uvrdc-events" aria-labelledby="uvrdc-events">
+      <h2 id="uvrdc-events">{{ i18n "uvrdcEvents" }}</h2>
+      <p class="uvrdc-events-intro">{{ i18n "uvrdcEventsIntro" }} <a href="{{ i18n "uvrdcURL" }}" target="_blank" rel="noopener">{{ i18n "uvrdcName" }} ↗</a></p>
+      {{- with $uv.upcoming }}
+      <h3 class="event-year">{{ i18n "upcomingEvents" }}</h3>
+      <div class="event-list">{{ range . }}{{ partial "uvrdc/card.html" (dict "e" . "lang" $lang) }}{{ end }}</div>
+      {{- end }}
+      {{- $years := slice }}{{ range $uv.past }}{{ $y := substr .date 0 4 }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end }}
+      {{- range $years }}
+      {{- $y := . }}
+      <h3 class="event-year">{{ $y }}</h3>
+      <div class="event-list">{{ range $uv.past }}{{ if eq (substr .date 0 4) $y }}{{ partial "uvrdc/card.html" (dict "e" . "lang" $lang) }}{{ end }}{{ end }}</div>
+      {{- end }}
+    </section>
+    {{- end }}
   </div>
 </article>
 {{ end }}

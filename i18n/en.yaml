@@ -99,3 +99,11 @@
   translation: "Research scope"
 - id: projectOutcomes
   translation: "Outcomes"
+- id: uvrdcShort
+  translation: "UVRDC"
+- id: uvrdcEvents
+  translation: "UVRDC Center Events"
+- id: uvrdcEventsIntro
+  translation: "Events of the NTU Unmanned Vehicles Research and Development Center (UVRDC), directed by Prof. Kang Li, synced automatically from the center’s website."
+- id: uvrdcURL
+  translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"

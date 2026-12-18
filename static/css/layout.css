@@ -210,3 +210,12 @@ html[lang="en"] .home-hero h1 { font-size: clamp(2rem,3.4vw,2.8rem); }
 }
 @media (prefers-reduced-motion: reduce) { .home-hero-btn, .home-hero-btn span { transition: none; } }
 
+
+/* UVRDC center events (synced from the center website) */
+.event-card--uvrdc .event-card-link { grid-template-columns: minmax(0,1fr); }
+.event-card-meta .event-card-source { padding: 0 8px; color: var(--paper); font-size: var(--type-small); font-weight: var(--weight-heading); background: var(--teal); border-radius: 3px; }
+.page-content .uvrdc-events-intro { margin: 0 0 8px; color: var(--muted); font-size: var(--type-caption); }
+.page-content .uvrdc-events-intro a { color: var(--teal); }
+.home-uvrdc-events { margin-top: 20px; }
+.page-content .uvrdc-events-intro { margin-bottom: 4px; }
+.uvrdc-events .event-list + .event-year { margin-top: 36px; }
