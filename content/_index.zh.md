@@ -29,11 +29,13 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <div class="highlight-video">
 <iframe title="臺中港自動駕駛跨運車影片" src="https://www.youtube.com/embed/LfY6EPtRupI?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<figcaption>臺中港自動駕駛跨運車實測（國科會與辰熙精密合作計畫）</figcaption>
+<figcaption>臺中港自動駕駛跨運車影片（一）</figcaption>
 </figure>
 <figure class="highlight-figure">
-<div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="臺中港貨櫃場站與跨運車概念圖"></div>
-<figcaption>臺中港貨櫃場站與跨運車（概念圖）</figcaption>
+<div class="highlight-video">
+<iframe title="臺中港自動駕駛跨運車影片 2" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<figcaption>臺中港自動駕駛跨運車影片（二）</figcaption>
 </figure>
 </div>
 </article>

@@ -29,11 +29,13 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <div class="highlight-video">
 <iframe title="Autonomous straddle carrier at the Port of Taichung" src="https://www.youtube.com/embed/LfY6EPtRupI?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<figcaption>Autonomous straddle carrier test at the Port of Taichung (a project with NSTC and Chenxi Precision)</figcaption>
+<figcaption>Autonomous straddle carrier at the Port of Taichung, video 1</figcaption>
 </figure>
 <figure class="highlight-figure">
-<div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="Concept rendering of a straddle carrier in a container yard at the Port of Taichung"></div>
-<figcaption>Container yard and straddle carrier (concept rendering)</figcaption>
+<div class="highlight-video">
+<iframe title="Autonomous straddle carrier at the Port of Taichung, video 2" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<figcaption>Autonomous straddle carrier at the Port of Taichung, video 2</figcaption>
 </figure>
 </div>
 </article>
