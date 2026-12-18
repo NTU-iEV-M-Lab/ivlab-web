@@ -20,8 +20,6 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <p>國科會前瞻技術產學合作計畫，與辰熙精密合作推動貨櫃場站跨運車的自動化與自主化。以數位雙生為核心，整合線控改裝、遠端操控、RTK-GNSS／INS 與 LiDAR 定位、多相機感知與營運管制中心，並在臺中港進行場域驗證。</p>
 <ul class="highlight-links">
 <li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">臺大工學院報導：智慧港埠與數位雙生研發</a></li>
-<li><a href="https://www.youtube.com/watch?v=LfY6EPtRupI" target="_blank" rel="noopener noreferrer">在 YouTube 觀看臺中港跨運車影片（一）</a></li>
-<li><a href="https://www.youtube.com/watch?v=vw9U3gArGp8" target="_blank" rel="noopener noreferrer">在 YouTube 觀看臺中港跨運車影片（二）</a></li>
 </ul>
 </div>
 </div>
@@ -54,7 +52,6 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
 <li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 臺灣團隊榮獲新創組亞軍報導</a></li>
 <li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 杜拜挑戰賽台大校內報導</a></li>
-<li><a href="https://www.youtube.com/watch?v=GQv2ITTWaR0" target="_blank" rel="noopener noreferrer">在 YouTube 觀看杜拜挑戰賽影片</a></li>
 </ul>
 </div>
 </div>
@@ -84,8 +81,6 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <p>智慧車輛與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法，實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。</p>
 <ul class="highlight-links">
 <li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?id=2199&chk=3d8ab894-2ace-4052-8c2f-2da1c02bdcbd&mid=9&cid=81&param=pn%3D7%26mid%3D9%26cid%3D81%26key%3D" target="_blank" rel="noopener noreferrer">NTUEAT 台大校園無人送餐實測新聞報導</a></li>
-<li><a href="https://www.youtube.com/watch?v=j1kVTjPE8es" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室外場景影片</a></li>
-<li><a href="https://www.youtube.com/watch?v=lImeZVryTdc" target="_blank" rel="noopener noreferrer">在 YouTube 觀看室內場景影片</a></li>
 </ul>
 </div>
 </div>
