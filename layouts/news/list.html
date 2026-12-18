@@ -4,24 +4,12 @@
 {{- $years := slice -}}
 {{- range $ev.past }}{{ $y := substr .start 0 4 }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end -}}
 {{- $total := add (len $ev.upcoming) (len $ev.past) -}}
-{{- $nLab := add (len (where $ev.upcoming "source" "lab")) (len (where $ev.past "source" "lab")) -}}
-{{- $nUv := sub $total $nLab -}}
 <article class="site-container page-shell has-toc">
   <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
-    {{- if $ev.upcoming }}<a href="#upcoming" data-group="upcoming">{{ i18n "upcomingEvents" }}</a>{{ end -}}
-    {{- range $years }}<a href="#year-{{ . }}" data-group="year-{{ . }}">{{ . }}</a>{{ end -}}
+    {{- if $ev.upcoming }}<a href="#upcoming">{{ i18n "upcomingEvents" }}</a>{{ end -}}
+    {{- range $years }}<a href="#year-{{ . }}">{{ . }}</a>{{ end -}}
   </nav>
   <div class="page-content news-page">
-    {{- if and (gt $nLab 0) (gt $nUv 0) }}
-    <div class="event-filter" role="group" aria-label="{{ i18n "filterSourceLabel" }}" hidden>
-      <button type="button" data-filter="all" aria-pressed="true">{{ i18n "filterAll" }}<span class="event-filter-count">{{ $total }}</span></button>
-      <button type="button" data-filter="lab" aria-pressed="false">{{ i18n "filterLab" }}<span class="event-filter-count">{{ $nLab }}</span></button>
-      <button type="button" data-filter="uvrdc" aria-pressed="false">{{ i18n "filterUvrdc" }}<span class="event-filter-count">{{ $nUv }}</span></button>
-    </div>
-    {{- end }}
-    {{- if gt $nUv 0 }}
-    <p class="event-sync-note">{{ i18n "uvrdcSyncNote" }}<a href="{{ i18n "uvrdcURL" }}" target="_blank" rel="noopener">{{ i18n "uvrdcName" }}<span aria-hidden="true"> ↗</span></a></p>
-    {{- end }}
     {{- with $ev.upcoming }}
     <section class="event-group event-group--upcoming" id="upcoming" aria-labelledby="upcoming-title">
       <h2 class="event-group-title" id="upcoming-title">{{ i18n "upcomingEvents" }}</h2>

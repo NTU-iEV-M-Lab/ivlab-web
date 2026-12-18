@@ -91,20 +91,8 @@
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/"
 - id: eventUpcoming
   translation: "即將舉行"
-- id: sourceLab
-  translation: "實驗室"
-- id: sourceUvrdc
-  translation: "無人載具研發設計中心"
 - id: opensUvrdcSite
   translation: "（在無人載具研發設計中心網站開啟）"
-- id: filterSourceLabel
-  translation: "依來源篩選活動"
-- id: filterLab
-  translation: "實驗室"
-- id: filterUvrdc
-  translation: "無人載具中心"
-- id: uvrdcSyncNote
-  translation: "標示「無人載具研發設計中心」的活動，自動同步自中心網站："
 - id: uvrdcFullRecord
   translation: "在無人載具研發設計中心網站查看完整紀錄"
 - id: noEvents

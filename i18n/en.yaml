@@ -91,20 +91,8 @@
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"
 - id: eventUpcoming
   translation: "Upcoming"
-- id: sourceLab
-  translation: "Lab"
-- id: sourceUvrdc
-  translation: "UVRDC Center"
 - id: opensUvrdcSite
   translation: " (opens the UVRDC Center website)"
-- id: filterSourceLabel
-  translation: "Filter events by source"
-- id: filterLab
-  translation: "Lab"
-- id: filterUvrdc
-  translation: "UVRDC Center"
-- id: uvrdcSyncNote
-  translation: "Events marked “UVRDC Center” sync automatically from the center’s website: "
 - id: uvrdcFullRecord
   translation: "Full record on the UVRDC Center site"
 - id: noEvents
