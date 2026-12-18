@@ -74,8 +74,6 @@
   translation: "Industry collaboration"
 - id: noProjects
   translation: "No projects are listed."
-- id: featuredProject
-  translation: "Featured project"
 - id: statusOngoing
   translation: "Active"
 - id: statusCompleted

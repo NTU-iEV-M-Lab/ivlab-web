@@ -66,9 +66,6 @@ directions:
   - title: 'SAVLink: Heterogeneous Unmanned Vehicle Coordination'
     venue: Research vision
     summary: Extends SDN-based UAV swarm research to mixed aerial and ground fleets, combining large language models and semantic mission communication so missions continue when bandwidth is limited or links drop.
-    link:
-      label: See the project
-      url: /projects/#savlink
     media:
     - youtube: UeHP9SrSc1M
       caption: SAVLink research vision video

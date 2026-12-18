@@ -4,7 +4,6 @@
 {{- $groups := slice (dict "key" "ongoing" "label" (i18n "ongoingProjects") "pages" (where $all "Params.status" "ongoing").ByWeight) (dict "key" "completed" "label" (i18n "completedProjects") "pages" (where $all "Params.status" "completed").ByWeight) -}}
 <article class="site-container page-shell has-toc">
   <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
-    <a href="#savlink">{{ i18n "featuredProject" }}・SAVLink</a>
     {{- range $groups -}}<a href="#{{ .key }}">{{ .label }}（{{ len .pages }}）</a>{{- end -}}
   </nav>
   <div class="page-content">

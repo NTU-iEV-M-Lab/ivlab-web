@@ -75,8 +75,6 @@
   translation: "產學合作"
 - id: noProjects
   translation: "目前沒有列出的計畫。"
-- id: featuredProject
-  translation: "重點計畫"
 - id: statusOngoing
   translation: "執行中"
 - id: statusCompleted

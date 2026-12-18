@@ -66,9 +66,6 @@ directions:
   - title: SAVLink 異質無人載具群控
     venue: 研究願景
     summary: 將 SDN 無人機群控研究擴展到空地異質載具，結合大型語言模型與任務語意通訊，探討任務如何在頻寬不足或連線間歇時接續執行。
-    link:
-      label: 看計畫
-      url: /projects/#savlink
     media:
     - youtube: UeHP9SrSc1M
       caption: SAVLink 研究願景影片
