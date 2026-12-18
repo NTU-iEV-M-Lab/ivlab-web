@@ -57,22 +57,15 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <div class="highlight-media">
 <figure class="highlight-figure">
 <div class="highlight-video">
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-truck-2019.jpg" aria-label="Autonomous truck for the 2019 Dubai World Challenge, road test at Ming Chi University of Technology"><source src="/videos/dubai-truck-2019.mp4" type="video/mp4"></video>
+</div>
+<figcaption>2019 autonomous truck road test (2nd place, start-up category)</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video">
 <video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="Autonomous bus competition run, Dubai World Challenge 2023"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
 <figcaption>Autonomous bus competition run, 2023</figcaption>
-</figure>
-<figure class="highlight-figure">
-<div class="card-carousel">
-<div class="card-track" id="dubaiSlider">
-<img src="/ivlab-web/images/dubi_world_challenge2.jpg" alt="Dubai Challenge 2023">
-<img src="/ivlab-web/images/dubi2021.jpg" alt="Dubai Challenge 2021">
-<img src="/ivlab-web/images/dubi2019.jpg" alt="Dubai Challenge 2019">
-</div>
-<button class="card-btn c-prev" id="dPrev">&#10094;</button>
-<button class="card-btn c-next" id="dNext">&#10095;</button>
-<div class="card-dots" id="dDots"></div>
-</div>
-<figcaption>Team photos from 2019, 2021 and 2023</figcaption>
 </figure>
 </div>
 </article>

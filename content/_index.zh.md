@@ -57,23 +57,15 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <div class="highlight-media">
 <figure class="highlight-figure">
 <div class="highlight-video">
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-truck-2019.jpg" aria-label="2019 杜拜挑戰賽自駕卡車，明志科大校園道路測試"><source src="/videos/dubai-truck-2019.mp4" type="video/mp4"></video>
+</div>
+<figcaption>2019 自駕卡車道路測試（新創組亞軍）</figcaption>
+</figure>
+<figure class="highlight-figure">
+<div class="highlight-video">
 <video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="2023 杜拜挑戰賽自駕巴士競賽實跑"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
 <figcaption>2023 自駕巴士競賽實跑</figcaption>
-</figure>
-<figure class="highlight-figure">
-<div class="card-carousel">
-<div class="card-track" id="dubaiSlider">
-
-<img src="/ivlab-web/images/dubi_world_challenge2.jpg" alt="Dubai Challenge 2023">
-<img src="/ivlab-web/images/dubi2021.jpg" alt="Dubai Challenge 2021">
-<img src="/ivlab-web/images/dubi2019.jpg" alt="Dubai Challenge 2019">
-</div>
-<button class="card-btn c-prev" id="dPrev">&#10094;</button>
-<button class="card-btn c-next" id="dNext">&#10095;</button>
-<div class="card-dots" id="dDots"></div>
-</div>
-<figcaption>2019、2021、2023 參賽照片</figcaption>
 </figure>
 </div>
 </article>
