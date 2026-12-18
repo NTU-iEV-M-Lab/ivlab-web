@@ -53,8 +53,6 @@
   translation: "所有消息與活動"
 - id: newsHeading
   translation: "最新消息"
-- id: recentEvents
-  translation: "近期沒有新的活動，以下是最近的活動紀錄。"
 - id: ongoingProjects
   translation: "執行中計畫"
 - id: completedProjects

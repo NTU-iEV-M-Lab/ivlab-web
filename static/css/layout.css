@@ -6,7 +6,6 @@
 .home-news-all { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--teal); font-size: var(--type-nav); font-weight: var(--weight-heading); text-decoration: none; }
 .home-news-all span { color: var(--warm); transition: transform .2s ease; }
 .home-news-all:hover span { transform: translateX(3px); }
-.home-news-note { margin: 20px 0 22px; color: var(--muted); font-size: var(--type-body); }
 .news-copy-heading h3 a { color: inherit; text-decoration: none; }
 .news-copy-heading h3 a:hover { color: var(--teal); }
 .news-ended { align-self: flex-start; margin: 0 0 16px; padding: 4px 12px; color: var(--muted); font-size: var(--type-caption); line-height: var(--leading-ui); border: 1px solid var(--line); background: var(--paper); }

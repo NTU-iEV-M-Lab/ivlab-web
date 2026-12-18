@@ -52,8 +52,6 @@
   translation: "All news & events"
 - id: newsHeading
   translation: "News & Events"
-- id: recentEvents
-  translation: "No new events are scheduled. Here are our most recent ones."
 - id: ongoingProjects
   translation: "Active projects"
 - id: completedProjects
