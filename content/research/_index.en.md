@@ -17,6 +17,7 @@ timeline:
     label: "UAV swarm control"
 themes:
   - id: "vehicle-control"
+    teaser: "From drive-by-wire retrofits to full autonomy, tested on real vehicles."
     title: "Vehicle Dynamics and Drive-by-Wire Integration"
     summary: "From drive-by-wire retrofits to perception, localization, control and V2X, the team builds the whole autonomy stack and validates it in closed loop on real vehicles. Three awards at the Dubai World Challenge for Self-Driving Transport."
     items:
@@ -31,6 +32,7 @@ themes:
       - video: "/videos/carsim1.mp4"
         caption: "High-speed trajectory tracking simulation"
   - id: "port-autonomy"
+    teaser: "Driverless straddle carriers and terminal trucks at the Port of Taichung."
     title: "Autonomous Container Transport in Ports"
     summary: "Driverless straddle carriers and terminal trucks for horizontal container transport at the Port of Taichung, in collaboration with the University of British Columbia (UBC)."
     items:
@@ -46,6 +48,7 @@ themes:
         caption: "Straddle carrier surround view (left), BEV fusion (center) and map-based localization (right)"
         wide: true
   - id: "navigation"
+    teaser: "An in-house fiber optic gyroscope for GPS-free localization."
     title: "Localization and Inertial Navigation"
     summary: "GNSS can fail through blockage, interference or spoofing. Our in-house three-axis fiber optic gyroscope (FOG), fused with vision, keeps localization accurate without GPS."
     items:
@@ -62,6 +65,7 @@ themes:
       - image: "/images/research/fog-mobile-robot.jpg"
         caption: "Mobile robot with FOG and vision"
   - id: "uav-systems"
+    teaser: "Wind-robust flight control and drone teams directed by voice."
     title: "UAV Control and Swarms"
     summary: "Quadrotors that track trajectories accurately under strong wind and model mismatch, and drone teams directed by one spoken sentence, even over weak radio links. Swarm control is joint work with the University of California, Berkeley."
     items:
@@ -77,6 +81,7 @@ themes:
       - video: "/videos/uav-swarm-search.mp4"
         caption: "Two drone teams search their zones (simulation)"
   - id: "heterogeneous-coordination"
+    teaser: "Routing for mixed fleets, validated in traffic co-simulation."
     title: "Multi-Vehicle Coordination and Traffic Simulation"
     summary: "A coordination framework for heterogeneous platforms such as ground vehicles, UAVs and AMRs, with multi-vehicle routing validated on a co-simulation platform."
     items:
@@ -90,6 +95,7 @@ themes:
       - video: "/videos/carla.mp4"
         caption: "CARLA and SUMO traffic simulation"
   - id: "physical-ai"
+    teaser: "Predicting the seismic behavior of steel from one tensile test."
     title: "Physical AI for Structural Engineering"
     summary: "Our physics-informed neural networks applied to civil engineering: predicting how structural steel behaves under earthquake loading from a single standard tensile test."
     items:

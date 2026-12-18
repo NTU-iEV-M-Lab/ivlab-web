@@ -1,0 +1,25 @@
+{{- with .Params.highlights }}
+<section class="home-block home-highlights" aria-labelledby="home-highlights-title">
+  <header class="news-section-heading home-block-heading">
+    <h2 id="home-highlights-title">{{ i18n "highlightsTitle" }}</h2>
+  </header>
+  <div class="home-highlight-grid">
+    {{- range . }}
+    {{- $h := . }}
+    <article class="home-highlight">
+      {{- with .image }}<div class="home-highlight-image"><img src="{{ partial "news/url.html" . }}" alt="{{ $h.imageAlt }}" loading="lazy" decoding="async"></div>{{ end }}
+      <div class="home-highlight-body">
+        {{ with .eyebrow }}<p class="home-highlight-eyebrow">{{ . }}</p>{{ end }}
+        <h3>{{ .title }}</h3>
+        <p class="home-highlight-text">{{ .text }}</p>
+        {{- with .links }}
+        <ul class="home-highlight-links">
+          {{- range . }}{{ $ext := not (hasPrefix .url "/") }}<li><a href="{{ partial "home/href.html" .url }}"{{ if $ext }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .label }}<span aria-hidden="true">{{ if $ext }} ↗{{ else }} →{{ end }}</span></a></li>{{ end }}
+        </ul>
+        {{- end }}
+      </div>
+    </article>
+    {{- end }}
+  </div>
+</section>
+{{- end }}

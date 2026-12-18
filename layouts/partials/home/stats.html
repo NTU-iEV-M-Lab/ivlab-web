@@ -1,0 +1,11 @@
+{{- with .Params.stats }}
+<section class="home-stats" aria-label="{{ i18n "labAtAGlance" }}">
+  <dl class="home-stats-grid">
+    {{- range . }}
+    {{- $value := .value }}
+    {{- if eq .count "projects" }}{{ with site.GetPage "/projects" }}{{ $value = len (where .Pages "Kind" "page") }}{{ end }}{{ end }}
+    <div><dt>{{ .label }}</dt><dd>{{ $value }}</dd></div>
+    {{- end }}
+  </dl>
+</section>
+{{- end }}

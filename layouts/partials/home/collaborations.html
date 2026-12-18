@@ -1,0 +1,10 @@
+{{- with .Params.collaborations }}
+<section class="home-block home-collab" aria-labelledby="home-collab-title">
+  <header class="news-section-heading home-block-heading">
+    <h2 id="home-collab-title">{{ i18n "collaborationTitle" }}</h2>
+  </header>
+  <ul class="home-collab-grid">
+    {{- range . }}<li><span class="home-collab-country">{{ .country }}</span><span class="home-collab-name">{{ .name }}</span><span class="home-collab-topic">{{ .topic }}</span></li>{{ end }}
+  </ul>
+</section>
+{{- end }}

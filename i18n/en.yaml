@@ -85,3 +85,15 @@
 
 - id: labTimeline
   translation: "Development of the lab"
+
+- id: labAtAGlance
+  translation: "The lab at a glance"
+
+- id: viewAllResearch
+  translation: "All research themes"
+
+- id: highlightsTitle
+  translation: "Highlights"
+
+- id: collaborationTitle
+  translation: "International collaboration"

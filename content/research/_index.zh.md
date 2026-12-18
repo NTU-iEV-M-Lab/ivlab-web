@@ -17,6 +17,7 @@ timeline:
     label: "無人機群集控制"
 themes:
   - id: "vehicle-control"
+    teaser: "線控改裝到自駕系統整合，實車閉迴路驗證。"
     title: "自駕車輛動態與線控整合"
     summary: "從線控改裝到感知、定位、控制與 V2X 整合，由團隊自行開發整套自駕系統，並在實車上完成閉迴路驗證。三度在杜拜自駕運輸世界挑戰賽獲獎。"
     items:
@@ -31,6 +32,7 @@ themes:
       - video: "/videos/carsim1.mp4"
         caption: "高速軌跡追蹤控制模擬"
   - id: "port-autonomy"
+    teaser: "臺中港無人跨運車與場站拖車。"
     title: "港區自主貨櫃運輸"
     summary: "在臺中港發展無人駕駛跨運車與場站拖車，讓貨櫃水平運輸自主化，並與加拿大英屬哥倫比亞大學（UBC）合作。"
     items:
@@ -46,6 +48,7 @@ themes:
         caption: "跨運車環景感知（左）、鳥瞰圖融合（中）與圖資定位（右）"
         wide: true
   - id: "navigation"
+    teaser: "自製光纖陀螺儀，無 GPS 也能定位。"
     title: "定位與慣性導航"
     summary: "GNSS 可能因遮蔽、干擾或欺騙而失效。我們自製三軸光纖陀螺儀（FOG），結合視覺在無 GPS 的環境下仍能精準定位。"
     items:
@@ -62,6 +65,7 @@ themes:
       - image: "/images/research/fog-mobile-robot.jpg"
         caption: "搭載 FOG 與視覺的移動機器人"
   - id: "uav-systems"
+    teaser: "抗風飛控與一句話指揮的無人機隊伍。"
     title: "無人機控制與群集"
     summary: "讓四旋翼在強風與模型誤差下仍能精準追蹤軌跡，並以一句話指揮整個無人機隊伍，即使無線電訊號微弱也能完成任務。群集控制與美國加州大學柏克萊分校合作。"
     items:
@@ -77,6 +81,7 @@ themes:
       - video: "/videos/uav-swarm-search.mp4"
         caption: "兩隊無人機分區搜救（模擬）"
   - id: "heterogeneous-coordination"
+    teaser: "異質載具路徑規劃與聯合交通模擬。"
     title: "多載具協作與交通模擬"
     summary: "建立地面車、無人機與 AMR 等異質平台的協作框架，研究多車路徑規劃，並以聯合模擬平台驗證。"
     items:
@@ -90,6 +95,7 @@ themes:
       - video: "/videos/carla.mp4"
         caption: "CARLA 與 SUMO 車流模擬"
   - id: "physical-ai"
+    teaser: "用一次拉伸試驗預測鋼材耐震行為。"
     title: "Physical AI 與結構工程"
     summary: "把實驗室的物理資訊神經網路用在土木工程：只用一次標準拉伸試驗，就能預測結構鋼材在地震反覆載重下的行為。"
     items:
