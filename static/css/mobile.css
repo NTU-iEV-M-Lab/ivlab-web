@@ -54,7 +54,6 @@
 
   /* ---------- 頂部列 ---------- */
   .header-inner { padding-block: 8px 0; column-gap: 10px; }
-  html.nav-menu .header-inner { flex-wrap: nowrap; padding-block: 8px; }
   .site-brand { gap: 10px; }
   .brand-title { max-width: none; font-size: .8125rem; line-height: 1.35; }
   .brand-institution { margin-bottom: 1px; font-size: .6875rem; }
@@ -67,18 +66,6 @@
   .lang-long { display: none; }
   .lang-short { display: inline; font-size: .875rem; font-weight: var(--weight-heading); letter-spacing: .04em; }
   .js .header-inner { min-height: 56px; }
-
-  /* ---------- 方案 B：漢堡按鈕＋精簡下拉選單（html.nav-menu） ---------- */
-  html.nav-menu.js .menu-toggle { display: flex; width: 40px; height: 40px; }
-  html.nav-menu.js .site-header { transform: none !important; }
-  html.nav-menu.js .primary-navigation { position: absolute; top: 100%; left: 0; right: 0; order: 3; width: auto; margin: 0; border: 0; background: transparent; }
-  html.nav-menu.js .site-menu[data-open="false"] { display: none; }
-  html.nav-menu.js .site-menu[data-open="true"] { display: block; height: auto; max-height: calc(100dvh - var(--header-height)); padding: 6px var(--gutter) 14px; overflow-y: auto; background: var(--night); border-top: 1px solid #ffffff1f; box-shadow: 0 0 0 100vmax rgba(10,24,27,.45); }
-  html.nav-menu.js .site-menu[data-open="true"] li { display: block; }
-  html.nav-menu.js .site-menu[data-open="true"] a { display: flex; align-items: center; gap: 10px; padding: 11px 0; font-size: .9375rem; }
-  html.nav-menu.js .site-menu[data-open="true"] a::after { content: none; }
-  html.nav-menu.js .site-menu[data-open="true"] a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: transparent; }
-  html.nav-menu.js .site-menu[data-open="true"] a[aria-current="page"]::before { background: var(--accent); }
 
   /* ---------- 頁首標題 ---------- */
   .page-heading { padding-block: 18px 20px; }

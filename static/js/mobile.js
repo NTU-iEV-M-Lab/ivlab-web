@@ -1,4 +1,4 @@
-// 手機版（700px 以下）：長清單收合、頁內目錄標示目前位置、選單展開時鎖住捲動。
+// 手機版（700px 以下）：長清單收合、頁內目錄標示目前位置。
 (() => {
   'use strict';
   const mobile = window.matchMedia('(max-width: 700px)');
@@ -7,13 +7,6 @@
     more: n => en ? `Show all (${n})` : `顯示全部（共 ${n} 項）`,
     less: en ? 'Show less' : '收合'
   };
-
-  // 方案 B（漢堡選單）預覽：網址帶 ?nav=menu 時啟用。使用者選定方案後移除。
-  try {
-    const q = new URLSearchParams(location.search).get('nav');
-    if (q) sessionStorage.setItem('nav', q);
-    if ((q || sessionStorage.getItem('nav')) === 'menu') document.documentElement.classList.add('nav-menu');
-  } catch (e) { /* 無法使用 sessionStorage 時維持方案 A */ }
 
   // 兩列頂部列（1100px 以下）：往下捲時收起、往上捲時出現；目前頁面的導覽連結捲進可見範圍
   const twoRow = window.matchMedia(document.documentElement.lang.startsWith('en') ? '(max-width: 1180px)' : '(max-width: 1100px)');
@@ -26,7 +19,7 @@
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     const root = document.documentElement;
-    const hide = twoRow.matches && !root.classList.contains('nav-menu') && y > lastY && y > 160;
+    const hide = twoRow.matches && y > lastY && y > 160;
     if (y < lastY - 4 || y <= 160 || !twoRow.matches) root.classList.remove('header-hidden');
     else if (hide) root.classList.add('header-hidden');
     lastY = y;
