@@ -107,3 +107,9 @@
   translation: "李綱教授擔任主任的國立臺灣大學無人載具研發設計中心（UVRDC）活動，自動同步自中心網站。"
 - id: uvrdcURL
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/"
+- id: eventReadMore
+  translation: "查看完整內容"
+- id: uvrdcEventOpen
+  translation: "到中心網站看這則活動"
+- id: dialogClose
+  translation: "關閉"

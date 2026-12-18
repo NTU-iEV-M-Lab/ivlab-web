@@ -107,3 +107,9 @@
   translation: "Events of the NTU Unmanned Vehicles Research and Development Center (UVRDC), directed by Prof. Kang Li, synced automatically from the center’s website."
 - id: uvrdcURL
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"
+- id: eventReadMore
+  translation: "Read more"
+- id: uvrdcEventOpen
+  translation: "View on the UVRDC website"
+- id: dialogClose
+  translation: "Close"

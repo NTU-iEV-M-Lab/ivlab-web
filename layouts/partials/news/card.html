@@ -1,5 +1,5 @@
 {{- /* 精簡活動卡（過去活動、首頁列表）。 */ -}}
-<article class="event-card">
+<article class="event-card" data-event-dialog>
   <a class="event-card-link" href="{{ .RelPermalink }}">
     {{- $img := .Params.poster -}}{{- $photo := false -}}
     {{- if and (not $img) .Params.photos }}{{ $img = (index .Params.photos 0).src }}{{ $photo = true }}{{ end -}}
@@ -11,4 +11,14 @@
       {{ with .Params.location }}<p class="event-card-place">{{ . }}</p>{{ end }}
     </div>
   </a>
+  <template class="event-dialog-tpl">
+    {{- with $img }}<div class="event-dialog-media{{ if $photo }} is-photo{{ end }}"><img src="{{ partial "news/url.html" . }}" alt=""></div>{{ end }}
+    <div class="event-dialog-body">
+      <p class="event-dialog-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "news/date-range.html" . }}</time>{{ with .Params.eventType }}<span>{{ . }}</span>{{ end }}</p>
+      <h2 class="event-dialog-title">{{ .Title }}</h2>
+      {{ with .Params.location }}<p class="event-dialog-place">{{ . }}</p>{{ end }}
+      {{ with .Params.summary }}<p class="event-dialog-summary">{{ . }}</p>{{ end }}
+      <a class="event-dialog-more" href="{{ .RelPermalink }}">{{ i18n "eventReadMore" }} <span aria-hidden="true">→</span></a>
+    </div>
+  </template>
 </article>

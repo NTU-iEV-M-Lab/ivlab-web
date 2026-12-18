@@ -1,0 +1,64 @@
+{{- /* 活動單頁：資訊列、照片、內文與側欄。參數為活動 Page。 */ -}}
+{{- $p := . -}}
+{{- $upcoming := partial "news/is-upcoming.html" $p -}}
+{{- $en := eq $p.Lang "en" -}}
+<div class="event-detail">
+  <header class="event-detail-head">
+    <p class="event-detail-kicker">
+      {{- with $p.Params.eventType }}<span>{{ . }}</span>{{ end -}}
+      {{- if not $upcoming }}<span class="event-detail-status">{{ i18n "eventEnded" }}</span>{{ end -}}
+    </p>
+    {{ with $p.Params.originalTitle }}<p class="event-detail-original">{{ . }}</p>{{ end }}
+    <p class="event-detail-meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "news/date-range.html" $p }}</time>{{ with $p.Params.location }}<span>{{ . }}</span>{{ end }}</p>
+  </header>
+  {{- with $p.Params.photos }}
+  <div class="event-gallery{{ if eq (len .) 1 }} event-gallery--single{{ end }}">
+    {{- range . }}
+    <figure class="event-photo">
+      <img src="{{ partial "news/url.html" .src }}" alt="{{ .alt | default $p.Title }}" loading="lazy">
+      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{- end }}
+  </div>
+  {{- end }}
+  <div class="event-detail-main">
+    <div class="event-detail-body">
+      <div class="event-detail-prose">{{ $p.Content }}</div>
+      {{- with $p.Params.keynote }}
+      <div class="news-keynote">
+        <div class="news-keynote-top">
+          <p class="news-label">{{ .label }}</p>
+          {{ with .time }}<p class="news-keynote-meta">{{ . }}</p>{{ end }}
+        </div>
+        <div class="news-keynote-main">
+          <div>
+            <p class="news-keynote-name">{{ .speaker }}{{ with .speakerEn }} <span>/ {{ . }}</span>{{ end }}</p>
+            {{ with .affiliation }}<p class="news-keynote-lab">{{ . }}</p>{{ end }}
+          </div>
+          {{ with .talk }}<div class="news-keynote-title-wrap"><p class="news-keynote-title-label">{{ i18n "keynoteTitle" }}</p><p class="news-keynote-title">{{ . }}</p></div>{{ end }}
+        </div>
+      </div>
+      {{- end }}
+    </div>
+    <aside class="event-detail-aside">
+      {{- with $p.Params.poster }}
+      <figure class="event-detail-poster">
+        <img src="{{ partial "news/url.html" . }}" alt="{{ $p.Params.posterAlt | default $p.Title }}" loading="lazy">
+        <figcaption>{{ i18n "eventPoster" }}</figcaption>
+      </figure>
+      {{- end }}
+      <dl class="event-facts">
+        <div><dt>{{ i18n "eventDates" }}</dt><dd>{{ partial "news/date-range.html" $p }}</dd></div>
+        {{ with $p.Params.location }}<div><dt>{{ i18n "eventVenue" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+        {{ if $upcoming }}{{ with $p.Params.registrationDeadline }}{{ $d := time.AsTime . }}<div><dt>{{ i18n "eventDeadline" }}</dt><dd>{{ if $en }}{{ $d.Format "January 2, 2006" }}{{ else }}{{ printf "%d 年 %d 月 %d 日" $d.Year (int $d.Month) $d.Day }}{{ end }}</dd></div>{{ end }}{{ end }}
+        {{ with $p.Params.topics }}<div><dt>{{ i18n "eventTopics" }}</dt><dd class="event-facts-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</dd></div>{{ end }}
+      </dl>
+      {{- $links := slice }}{{ range $p.Params.links }}{{ if or $upcoming (ne .kind "register") }}{{ $links = $links | append . }}{{ end }}{{ end }}
+      {{- with $links }}
+      <div class="event-facts-links">
+        {{- range . }}<a class="news-action{{ if and $upcoming (eq .kind "register") }} news-action-primary{{ end }}" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+      </div>
+      {{- end }}
+    </aside>
+  </div>
+</div>
