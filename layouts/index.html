@@ -1,28 +1,26 @@
 {{ define "main" }}
-<section class="research-hero" aria-labelledby="hero-title">
-  <div class="site-container hero-grid">
-    <div class="hero-copy">
-      <div class="hero-identity">
-        <p class="eyebrow">{{ .Site.Params.description }}</p>
-      </div>
-      <h1 id="hero-title">{{ if eq .Lang "zh" }}{{ $parts := split .Site.Title " " }}<span class="hero-institution">{{ index $parts 0 }}</span><span class="hero-lab-name"><span class="hero-title-line">{{ replace (delimit (after 1 $parts) " ") "與" "與</span><span class=\"hero-title-line\">" | safeHTML }}</span></span>{{ else }}{{ $parts := split .Site.Title " and " }}<span class="hero-title-line">{{ index $parts 0 }}</span>{{ if gt (len $parts) 1 }} <span class="hero-title-line">and {{ delimit (after 1 $parts) " and " }}</span>{{ end }}{{ end }}</h1>
-      <p class="hero-statement">{{ if eq .Lang "zh" }}從感知、定位導航到車輛控制，探索智慧載具與異質無人系統的機電整合。{{ else }}Exploring intelligent vehicles and heterogeneous unmanned systems through perception, localization, navigation, and vehicle control.{{ end }}</p>
-      <div class="hero-focus">
-        <span class="hero-focus-label">{{ if eq .Lang "zh" }}研究焦點{{ else }}Research focus{{ end }}</span>
-        <ul>
-          {{ if eq .Lang "zh" }}<li>自動駕駛</li><li>多模態感知</li><li>定位導航</li><li>車輛控制</li>{{ else }}<li>Autonomous driving</li><li>Multimodal perception</li><li>Localization &amp; navigation</li><li>Vehicle control</li>{{ end }}
-        </ul>
-      </div>
-      <div class="hero-links">
-        {{ range .Site.Menus.main }}{{ if or (eq .Weight 5) (eq .Weight 6) }}
-        <a href="{{ .URL }}">{{ .Name }} <span aria-hidden="true">↗</span></a>
-        {{ end }}{{ end }}
-      </div>
+<section class="home-hero" aria-labelledby="hero-title">
+  {{- with .Params.heroImage }}
+  <img class="home-hero-image" src="{{ partial "news/url.html" . }}" alt="{{ $.Params.heroImageAlt }}" width="1568" height="1046" fetchpriority="high">
+  {{- end }}
+  <div class="home-hero-shade" aria-hidden="true"></div>
+  <div class="site-container home-hero-inner">
+    <p class="home-hero-kicker">{{ if eq .Lang "zh" }}國立臺灣大學 機械工程學系{{ else }}National Taiwan University · Department of Mechanical Engineering{{ end }}</p>
+    <h1 id="hero-title">{{ if eq .Lang "zh" }}{{ $parts := split .Site.Title " " }}{{ replace (delimit (after 1 $parts) " ") "與" "與<br>" | safeHTML }}{{ else }}{{ .Site.Title }}{{ end }}</h1>
+    <p class="home-hero-statement">{{ if eq .Lang "zh" }}從感知、定位導航到車輛控制，探索智慧載具與異質無人系統的機電整合。{{ else }}Exploring intelligent vehicles and heterogeneous unmanned systems through perception, localization, navigation, and vehicle control.{{ end }}</p>
+    <ul class="home-hero-tags" aria-label="{{ if eq .Lang "zh" }}研究焦點{{ else }}Research focus{{ end }}">
+      {{ if eq .Lang "zh" }}<li>自動駕駛</li><li>多模態感知</li><li>定位導航</li><li>車輛控制</li>{{ else }}<li>Autonomous driving</li><li>Multimodal perception</li><li>Localization &amp; navigation</li><li>Vehicle control</li>{{ end }}
+    </ul>
+    <div class="home-hero-actions">
+      {{- range $i, $m := .Site.Menus.main }}{{ if or (eq $m.Weight 5) (eq $m.Weight 6) }}
+      <a class="home-hero-btn{{ if eq $m.Weight 5 }} home-hero-btn--primary{{ end }}" href="{{ $m.URL }}">{{ $m.Name }} <span aria-hidden="true">→</span></a>
+      {{- end }}{{ end }}
     </div>
   </div>
-  <div class="hero-bottom site-container" aria-hidden="true"><span></span><span>↓</span></div>
+  {{ with .Params.heroCaption }}<p class="home-hero-caption">{{ . }}</p>{{ end }}
 </section>
 <article class="site-container page-shell">
+  {{ partial "home-news.html" . }}
   <div class="page-content">{{ partial "render-content.html" . }}</div>
 </article>
 {{ end }}

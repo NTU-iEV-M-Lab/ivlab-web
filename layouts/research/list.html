@@ -1,0 +1,62 @@
+{{ define "main" }}
+{{ partial "page-heading.html" . }}
+<article class="site-container page-shell">
+  <div class="page-content research-page">
+    {{- with .Params.intro }}<p class="research-intro">{{ . }}</p>{{ end }}
+    <nav class="research-directions-nav" aria-label="{{ i18n "pageNavigation" }}">
+      {{- range $i, $d := .Params.directions }}<a href="#{{ $d.id }}"><span aria-hidden="true">{{ printf "%02d" (add $i 1) }}</span>{{ $d.title }}</a>{{ end }}
+    </nav>
+    {{- range $i, $d := .Params.directions }}
+    <section class="research-direction" id="{{ $d.id }}" aria-labelledby="{{ $d.id }}-title">
+      <header class="research-direction-head">
+        <p class="research-direction-number" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</p>
+        <div>
+          <h2 id="{{ $d.id }}-title">{{ $d.title }}</h2>
+          {{ with $d.summary }}<p class="research-direction-summary">{{ . }}</p>{{ end }}
+        </div>
+      </header>
+      <div class="research-cards">
+      {{- range $d.projects }}
+        {{- $p := . }}
+        {{- $media := cond (eq $.Params.showMedia false) slice (.media | default slice) }}
+        <article class="research-card{{ if not $media }} research-card--text{{ end }}">
+          {{- with $media }}{{ with index . 0 }}
+          <figure class="research-card-media{{ if .youtube }} research-card-media--youtube{{ end }}">
+            {{- if .youtube }}
+            <iframe src="https://www.youtube.com/embed/{{ .youtube }}?rel=0" title="{{ .caption }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            {{- else if .video }}
+            {{- $poster := replaceRE `\.mp4$` ".jpg" .video }}
+            <video autoplay loop muted playsinline preload="metadata"{{ if fileExists (printf "static%s" $poster) }} poster="{{ partial "news/url.html" $poster }}"{{ end }} aria-label="{{ .caption }}"><source src="{{ partial "news/url.html" .video }}" type="video/mp4"></video>
+            <figcaption>{{ .caption }}</figcaption>
+            {{- else if .image }}
+            <img src="{{ partial "news/url.html" .image }}" alt="{{ .caption }}" loading="lazy" decoding="async">
+            <figcaption>{{ .caption }}</figcaption>
+            {{- end }}
+          </figure>
+          {{- end }}{{ end }}
+          <div class="research-card-body">
+            <h3>{{ .title }}</h3>
+            {{ with .venue }}<p class="research-card-venue">{{ . }}</p>{{ end }}
+            <p class="research-card-summary">{{ .summary }}</p>
+            {{- if or (gt (len $media) 1) .link }}
+            <div class="research-card-foot">
+              {{- range after 1 $media }}
+              {{- $src := .image }}{{ $thumb := .image }}
+              {{- if .video }}{{ $src = .video }}{{ $thumb = replaceRE `\.mp4$` ".jpg" .video }}{{ end }}
+              <a class="research-card-more" href="{{ partial "news/url.html" $src }}" target="_blank" rel="noopener">
+                {{- if fileExists (printf "static%s" $thumb) }}<img src="{{ partial "news/url.html" $thumb }}" alt="" loading="lazy" decoding="async">{{ end }}
+                <span>{{ if .video }}▶ {{ end }}{{ .caption }}</span>
+              </a>
+              {{- end }}
+              {{- with $p.link }}<a class="research-card-link" href="{{ relLangURL (strings.TrimPrefix "/" .url) }}">{{ .label }} <span aria-hidden="true">→</span></a>{{ end }}
+            </div>
+            {{- end }}
+          </div>
+        </article>
+      {{- end }}
+      </div>
+    </section>
+    {{- end }}
+  </div>
+</article>
+{{ end }}

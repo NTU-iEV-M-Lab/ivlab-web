@@ -25,3 +25,61 @@
   translation: "相關網站"
 - id: uvrdcName
   translation: "國立臺灣大學無人載具研發設計中心"
+
+- id: eventPoster
+  translation: "官方活動海報"
+- id: eventEnded
+  translation: "活動已結束"
+- id: eventDates
+  translation: "活動日期"
+- id: eventVenue
+  translation: "活動地點"
+- id: eventDeadline
+  translation: "報名截止"
+- id: keynoteTitle
+  translation: "專題演講"
+- id: eventTopics
+  translation: "活動主題"
+- id: upcomingEvents
+  translation: "近期活動"
+- id: pastEvents
+  translation: "過去活動"
+- id: noUpcomingEvents
+  translation: "目前沒有即將舉行的活動。"
+- id: noPastEvents
+  translation: "目前沒有過去活動紀錄。"
+- id: allEvents
+  translation: "所有消息與活動"
+- id: newsHeading
+  translation: "最新消息"
+- id: ongoingProjects
+  translation: "執行中計畫"
+- id: completedProjects
+  translation: "已完成計畫"
+- id: filterAll
+  translation: "全部"
+- id: filterLabel
+  translation: "依狀態篩選計畫"
+- id: projectOverview
+  translation: "計畫概述"
+- id: partner
+  translation: "合作單位"
+- id: cat_nstc
+  translation: "國科會計畫"
+- id: cat_other
+  translation: "其他計畫"
+- id: cat_international
+  translation: "國際合作"
+- id: cat_industry
+  translation: "產學合作"
+- id: noProjects
+  translation: "目前沒有列出的計畫。"
+- id: statusOngoing
+  translation: "執行中"
+- id: statusCompleted
+  translation: "已完成"
+
+
+
+
+

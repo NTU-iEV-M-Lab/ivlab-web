@@ -1,98 +1,110 @@
 ---
-title: "研究方向"
-description: "探索實驗室在自主載具與先進駕駛輔助系統、異質無人載具群體協作、無人機飛控與抗干擾方面的研究，並觀看模擬與控制成果影片。"
+title: 研究方向
+description: 實驗室的五個研究方向：自駕感知與定位安全、車輛動態與線控、多載具與無人機群、無人機飛控與系統，以及 Physical AI。
+showMedia: false
+intro: 實驗室的研究分成五個方向，每個方向下列出目前的計畫與論文主線。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
+directions:
+- id: perception-localization
+  title: 自駕感知與定位安全
+  summary: 讓自駕車在惡劣天候與 GNSS 失效時，仍能看得清楚、定位可靠。
+  projects:
+  - title: 雨霧天候下的視覺感知
+    venue: Expert Systems with Applications 2026
+    summary: 以高效率的 Vision Transformer 改善單眼相機在雨天加霧氣時的可視度，提升自駕系統的感知能力。
+    media:
+    - video: /videos/carla.mp4
+      caption: CARLA 霧天模擬
+  - title: 定位完整性監測
+    venue: IET Intelligent Transport Systems 2026、CSME 2025
+    summary: 以自監督時空深度網路與 Gated Transformer 做故障偵測與排除（FDE），提升車道維持情境下定位系統的安全完整性。
+  - title: 高性能光纖陀螺儀慣性導航
+    venue: 國科會計畫
+    summary: GNSS 可能因遮蔽、干擾或欺騙而失效。實驗室自製三軸光纖陀螺儀，漂移低於一般 MEMS 陀螺儀，結合視覺裝在移動機器人上，日夜都能在沒有 GPS 的情況下精準定位。
+    link:
+      label: 看計畫
+      url: /projects/#fog-ins-multimodal-navigation
+    media:
+    - image: /images/research/fog-gyroscope.jpg
+      caption: 實驗室自製的三軸光纖陀螺儀
+    - image: /images/research/fog-mobile-robot.jpg
+      caption: 搭載 FOG 與視覺的移動機器人
+- id: vehicle-dynamics
+  title: 車輛動態與線控
+  summary: 從線控系統建模到高動態路徑跟蹤，讓車輛控制兼顧追蹤精度與穩定性。
+  projects:
+  - title: 四輪驅動自駕車高動態路徑跟蹤
+    venue: IEEE Transactions on Control Systems Technology 2026
+    summary: 以動態權重的模型預測控制（MPC）搭配滑移率限制的扭矩分配，在高動態路徑跟蹤中平衡追蹤精度與車輛穩定性。
+    media:
+    - video: /videos/carsim1.mp4
+      caption: 高速軌跡跟蹤模擬（一）
+    - video: /videos/carsim2.mp4
+      caption: 高速軌跡跟蹤模擬（二）
+  - title: 線控轉向系統建模
+    venue: Journal of the Chinese Institute of Engineers 2025
+    summary: 建立考慮轉向機構非線性的線控轉向模型，並以模型在環（MIL）模擬驗證。
+- id: multi-vehicle
+  title: 多載具與無人機群
+  summary: 讓多台、不同種類的無人載具分工合作，即使通訊受限也能完成任務。
+  projects:
+  - title: 異質多載具路徑規劃
+    venue: IEEE/ASME AIM 2026
+    summary: 以序列建構式強化學習，處理異質且動態變化的多載具路徑規劃問題。
+    media:
+    - video: /videos/routing.mp4
+      caption: 多載具動態路徑規劃
+  - title: 無人機群集控制
+    venue: 與 UC Berkeley 合作
+    summary: 一句話就能指揮整個無人機隊伍，即使無線電訊號微弱也能完成任務。AI 把語音轉成各隊伍的指令，LoRa 與 Wi-Fi 鏈路在地形遮蔽時以中繼無人機恢復連線。
+    media:
+    - video: /videos/uav-swarm-search.mp4
+      caption: 兩隊分區搜索並找到受困者（模擬）
+    - video: /videos/uav-swarm-ai-commands.mp4
+      caption: AI 把一句話轉成各隊伍的指令
+    - video: /videos/uav-swarm-relay.mp4
+      caption: 以中繼無人機恢復連線
+  - title: SAVLink 異質無人載具群控
+    venue: 研究願景
+    summary: 將 SDN 無人機群控研究擴展到空地異質載具，結合大型語言模型與任務語意通訊，探討任務如何在頻寬不足或連線間歇時接續執行。
+    media:
+    - youtube: UeHP9SrSc1M
+      caption: SAVLink 研究願景影片
+- id: uav-systems
+  title: 無人機飛控與系統
+  summary: 從飛行控制到動力系統與整機測試，提升無人機的性能與安全。
+  projects:
+  - title: 四旋翼抗風阻與模型不確定性補償
+    summary: 以風阻觀測器抵銷風阻、補償質量與螺旋槳不匹配，並用神經網路觀測器修正姿態動態誤差。室內風速最高 9.4 m/s 的測試中，四種情境的追蹤誤差都降低。
+    media:
+    - video: /videos/uav-wind-rejection.mp4
+      caption: 強風測試
+    - video: /videos/uav-wind-mass.mp4
+      caption: 強風加質量不匹配
+    - video: /videos/uav-wind-propeller.mp4
+      caption: 強風加較小螺旋槳
+  - title: 無人機複合動力系統 HIL
+    summary: 建立複合動力系統的架構與數學模型，並建置硬體在迴路（HIL）測試流程，驗證能量管理與控制策略。
+    link:
+      label: 看計畫
+      url: /projects/#uav-hybrid-propulsion-hil
+  - title: 大型無人直升機測試與驗證
+    summary: 整合動力傳動量測、振動分析、飛行控制與 HIL，以地面運轉測試與模擬飛行驗證整機性能與安全，降低實際試飛風險。
+    link:
+      label: 看計畫
+      url: /projects/#large-unmanned-helicopter-testing
+- id: physical-ai
+  title: Physical AI
+  summary: 把結合物理的 AI 用在工程問題上。
+  projects:
+  - title: ChaboGPT：預測結構鋼材的耐震行為
+    venue: 與名古屋大學合作
+    summary: 只用一次標準拉伸試驗，就能預測結構鋼材在地震反覆載重下的循環硬化行為，並用於評估鋼梁的耐震性能。合著論文審查中。
+    link:
+      label: 看計畫
+      url: /projects/#pinn-cyclic-hardening
+    media:
+    - video: /videos/chabogpt-prediction.mp4
+      caption: 由拉伸曲線預測七個循環硬化參數
+    - video: /videos/chabogpt-seismic.mp4
+      caption: 以預測參數模擬鋼構建築的地震反應
 ---
-<div class="w-100 mt4">
-
-<div class="w-100 mb4 pb3 bb b--black-10">
-<h2 class="f2 fw6 mt0 mb0 dark-gray">🔍 研究領域</h2>
-</div>
-
-<div class="flex flex-column flex-row-l w-100">
-
-<!-- 左側：文字區塊 (50%) -->
-<div class="w-100 w-50-l pr4-l black-80">
-
-<div class="mb5">
-<h3 class="f3 fw6 mb2 dark-gray bb b--light-silver pb2">自主載具與先進駕駛輔助系統</h3>
-<p class="f5 lh-copy black-70 mt2 mb3">以深度學習與感測器融合為核心，開發可在複雜交通與惡劣天氣下穩定運作的自駕系統，並整合至實際車輛進行閉迴路驗證。</p>
-<ul class="pl3 f5 lh-copy dark-gray mt0">
-<li class="mb2">基於 Vision Transformer 的多模態感知（相機、LiDAR、雷達融合）</li>
-<li class="mb2">雨霧等惡劣天氣下的視覺感知強健性研究</li>
-<li class="mb2">GNSS/INS 整合定位與完整性監測（Fault Detection and Exclusion）</li>
-<li class="mb2">線控轉向系統建模與模型在環模擬（MIL）</li>
-<li class="mb2">高速軌跡追蹤與橫向動態穩定控制</li>
-<li class="mb2">整車機電整合與車輛動力學控制系統設計</li>
-</ul>
-</div>
-
-<div class="mb5">
-<h3 class="f3 fw6 mb2 dark-gray bb b--light-silver pb2">異質無人載具群體協作與控制</h3>
-<p class="f5 lh-copy black-70 mt2 mb3">建立地面車、無人機與 AMR 等異質平台的統一協作框架，透過語意通訊與強化學習實現高效的多智能體協同任務。</p>
-<ul class="pl3 f5 lh-copy dark-gray mt0">
-<li class="mb2">異質平台（UGV、UAV、AMR）協同任務架構設計</li>
-<li class="mb2">深度強化學習多智能體端對端路徑規劃</li>
-<li class="mb2">CARLA + SUMO 聯合交通與模擬驗證平台</li>
-<li class="mb2">車聯網（V2X）與雲端/邊緣協同資源調度</li>
-</ul>
-</div>
-
-<div class="mb4">
-<h3 class="f3 fw6 mb2 dark-gray bb b--light-silver pb2">無人機系統與飛控抗干擾研究</h3>
-<p class="f5 lh-copy black-70 mt2 mb3">針對複雜電磁環境與無 GNSS 場域，研究高精度慣性導航、混合動力推進與群集飛控技術。</p>
-<ul class="pl3 f5 lh-copy dark-gray mt0">
-<li class="mb2">光纖陀螺儀（FOG）慣性導航系統開發與高精度定位</li>
-<li class="mb2">分散式無人機群集編隊控制演算法</li>
-<li class="mb2">無 GPS 環境下的抗干擾與備援定位機制</li>
-<li class="mb2">油電混合推進系統架構與硬體在環（HIL）測試</li>
-</ul>
-</div>
-
-</div>
-
-<!-- 右側：影片區塊 (50%) -->
-<div class="w-100 w-50-l">
-
-<div class="flex flex-column flex-row-l justify-between mb4">
-<div class="w-100 w-48-l mb3 mb0-l">
-<div class="bg-near-white br2 overflow-hidden shadow-4 ba b--black-05" style="aspect-ratio: 16/9;">
-<video style="width: 100%; height: 100%; object-fit: cover;" autoplay loop muted playsinline>
-<source src="/videos/carsim1.mp4" type="video/mp4">
-</video>
-</div>
-<p class="f5 mt2 mb0 dark-gray fw6 tc">高速軌跡跟蹤控制 (I)</p>
-</div>
-
-<div class="w-100 w-48-l">
-<div class="bg-near-white br2 overflow-hidden shadow-4 ba b--black-05" style="aspect-ratio: 16/9;">
-<video style="width: 100%; height: 100%; object-fit: cover;" autoplay loop muted playsinline>
-<source src="/videos/carsim2.mp4" type="video/mp4">
-</video>
-</div>
-<p class="f5 mt2 mb0 dark-gray fw6 tc">高速軌跡跟蹤控制 (II)</p>
-</div>
-</div>
-
-<div class="mb4 w-100">
-<div class="bg-near-white br2 overflow-hidden shadow-4 ba b--black-05" style="height: 300px;">
-<video style="width: 100%; height: 100%; object-fit: cover;" autoplay loop muted playsinline>
-<source src="/videos/routing.mp4" type="video/mp4">
-</video>
-</div>
-<p class="f5 mt2 mb0 dark-gray fw6 tc">多載具動態路徑規劃</p>
-</div>
-
-<div class="w-100">
-<div class="bg-near-white br2 overflow-hidden shadow-4 ba b--black-05" style="height: 300px;">
-<video style="width: 100%; height: 100%; object-fit: cover;" autoplay loop muted playsinline>
-<source src="/videos/carla.mp4" type="video/mp4">
-</video>
-</div>
-<p class="f5 mt2 mb0 dark-gray fw6 tc">CARLA & SUMO 車流模擬</p>
-</div>
-
-</div>
-
-</div>
-
-</div>

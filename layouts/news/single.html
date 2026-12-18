@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ partial "page-heading.html" . }}
+<article class="site-container page-shell">
+  <div class="page-content news-single">
+    {{ partial "news/feature.html" (dict "page" . "link" false) }}
+    <p class="news-back"><a href="{{ .Parent.RelPermalink }}">← {{ i18n "allEvents" }}</a></p>
+  </div>
+</article>
+{{ end }}

@@ -25,3 +25,61 @@
   translation: "Related Links"
 - id: uvrdcName
   translation: "NTU Unmanned Vehicles Research and Development Center (UVRDC)"
+
+- id: eventPoster
+  translation: "Official event poster"
+- id: eventEnded
+  translation: "This event has ended."
+- id: eventDates
+  translation: "Dates"
+- id: eventVenue
+  translation: "Venue"
+- id: eventDeadline
+  translation: "Registration deadline"
+- id: keynoteTitle
+  translation: "Keynote title"
+- id: eventTopics
+  translation: "Event topics"
+- id: upcomingEvents
+  translation: "Upcoming events"
+- id: pastEvents
+  translation: "Past events"
+- id: noUpcomingEvents
+  translation: "There are no upcoming events at the moment."
+- id: noPastEvents
+  translation: "No past events are listed yet."
+- id: allEvents
+  translation: "All news & events"
+- id: newsHeading
+  translation: "News & Events"
+- id: ongoingProjects
+  translation: "Active projects"
+- id: completedProjects
+  translation: "Completed projects"
+- id: filterAll
+  translation: "All"
+- id: filterLabel
+  translation: "Filter projects by status"
+- id: projectOverview
+  translation: "Project overview"
+- id: partner
+  translation: "Partner"
+- id: cat_nstc
+  translation: "NSTC project"
+- id: cat_other
+  translation: "Other project"
+- id: cat_international
+  translation: "International collaboration"
+- id: cat_industry
+  translation: "Industry collaboration"
+- id: noProjects
+  translation: "No projects are listed."
+- id: statusOngoing
+  translation: "Active"
+- id: statusCompleted
+  translation: "Completed"
+
+
+
+
+

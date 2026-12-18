@@ -1,0 +1,4 @@
+{{- /* 站內路徑（/events/...）加上網站子路徑；外部網址不變。 */ -}}
+{{- $u := . -}}
+{{- if hasPrefix $u "/" -}}{{- $u = relURL (strings.TrimPrefix "/" $u) -}}{{- end -}}
+{{- return $u -}}

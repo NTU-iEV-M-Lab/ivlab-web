@@ -67,6 +67,7 @@
     {{ block "footer" . }}{{ partialCached "site-footer.html" . }}{{ end }}
     <script src="{{ "js/site.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/site.js")) 0 12 }}" defer onerror="document.documentElement.classList.remove('js')"></script>
     {{ if .IsHome }}<script src="{{ "js/carousel.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/carousel.js")) 0 12 }}" defer></script>{{ end }}
+    {{ if and (eq .Section "projects") (eq .Kind "section") }}<script src="{{ "js/project-filter.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/project-filter.js")) 0 12 }}" defer></script>{{ end }}
     {{ if eq .Section "member" }}<script src="{{ "js/lab-carousel.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/lab-carousel.js")) 0 12 }}" defer></script>{{ end }}
     <script type="module" src="{{ "js/animations.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/animations.js")) 0 12 }}"></script>
   </body>

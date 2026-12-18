@@ -3,6 +3,8 @@ baseURL = 'https://ntu-iev-m-lab.github.io/ivlab-web/'
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
 theme = 'ananke'
+# 活動的開始日可能在未來，仍需輸出（近期活動）
+buildFuture = true
 
 [markup]
   [markup.goldmark]
@@ -12,7 +14,7 @@ theme = 'ananke'
 [params]
   description = "National Taiwan University Department of Mechanical Engineering"
   background_color_class = "bg-black"
-  custom_css = ["css/custom.css"]
+  custom_css = ["css/custom.css", "css/layout.css"]
   favicon = "/ivlab-web/images/logo-lab.ico"
 
 [languages]
@@ -46,6 +48,10 @@ theme = 'ananke'
       name = "研究計畫與專案"
       url = "/projects/"
       weight = 6
+    [[languages.zh.menus.main]]
+      name = "消息與活動"
+      url = "/news/"
+      weight = 7
 
   [languages.en]
     languageName = "English"
@@ -77,3 +83,7 @@ theme = 'ananke'
       name = "Research Projects"
       pageRef = "projects"
       weight = 6
+    [[languages.en.menus.main]]
+      name = "News & Events"
+      pageRef = "news"
+      weight = 7

@@ -1,0 +1,2 @@
+{{- /* 建置當天的臺灣日期（UTC+8），用來判斷活動是否結束。 */ -}}
+{{- return (now.UTC.Add (time.ParseDuration "8h")).Format "2006-01-02" -}}

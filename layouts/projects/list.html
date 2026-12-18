@@ -1,0 +1,60 @@
+{{ define "main" }}
+{{ partial "page-heading.html" . }}
+{{- $all := where .Pages "Kind" "page" -}}
+{{- $groups := slice (dict "key" "ongoing" "label" (i18n "ongoingProjects") "pages" (where $all "Params.status" "ongoing").ByWeight) (dict "key" "completed" "label" (i18n "completedProjects") "pages" (where $all "Params.status" "completed").ByWeight) -}}
+<article class="site-container page-shell has-toc">
+  <nav class="page-toc" aria-label="{{ i18n "pageNavigation" }}">
+    {{- range $groups -}}<a href="#{{ .key }}">{{ .label }}（{{ len .pages }}）</a>{{- end -}}
+  </nav>
+  <div class="page-content">
+    {{ partial "render-content.html" . }}
+    <div class="project-filter" role="group" aria-label="{{ i18n "filterLabel" }}" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">{{ i18n "filterAll" }}（{{ len $all }}）</button>
+      {{- range $groups -}}<button type="button" data-filter="{{ .key }}" aria-pressed="false">{{ .label }}（{{ len .pages }}）</button>{{- end -}}
+    </div>
+    {{- range $groups }}
+    <section class="project-category project-group{{ if eq .key "completed" }} project-category--completed{{ end }}" id="{{ .key }}" data-group="{{ .key }}" aria-labelledby="{{ .key }}-title">
+      <h2 id="{{ .key }}-title">{{ .label }} <span class="project-count">{{ len .pages }}</span></h2>
+      {{- if eq .key "completed" }}
+      {{- with .pages }}
+      <ul class="project-title-list">
+        {{- range . }}<li id="{{ .File.ContentBaseName }}">{{ .Title }}</li>{{- end }}
+      </ul>
+      {{- else }}
+      <p class="project-empty">{{ i18n "noProjects" }}</p>
+      {{- end }}
+      {{- else }}
+      <div class="project-grid">
+      {{- range .pages }}
+        <article class="project-card{{ if .Params.video }} project-card--wide{{ end }}" id="{{ .File.ContentBaseName }}">
+          {{ with .Params.subtitle }}<p class="project-subtitle">{{ . }}</p>{{ end }}
+          <h3>{{ .Title }}</h3>
+          <p class="project-tags">
+            <span class="project-tag project-tag--{{ .Params.status }}">{{ if eq .Params.status "ongoing" }}{{ i18n "statusOngoing" }}{{ else }}{{ i18n "statusCompleted" }}{{ end }}</span>
+            {{- with .Params.category }}<span class="project-tag">{{ i18n (printf "cat_%s" .) }}</span>{{ end -}}
+            {{- with .Params.partner }}<span class="project-tag">{{ i18n "partner" }}：{{ . }}</span>{{ end -}}
+          </p>
+          {{- with .Params.investigators }}<p class="project-investigators">{{ . }}</p>{{ end }}
+          {{- if .Params.video }}
+          <div class="project-body">
+            <div class="project-overview">{{ .Content }}</div>
+            <figure class="project-video">
+              <div class="project-video-frame"><iframe src="https://www.youtube.com/embed/{{ .Params.video }}?rel=0" title="{{ .Params.videoTitle | default .Title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+              <figcaption><a href="https://www.youtube.com/watch?v={{ .Params.video }}" target="_blank" rel="noopener noreferrer">{{ .Params.videoTitle | default .Title }} ↗</a></figcaption>
+            </figure>
+          </div>
+          {{- else }}
+          <div class="project-overview">{{ .Content }}</div>
+          {{- end }}
+          {{- with .Params.links }}<ul class="project-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a></li>{{ end }}</ul>{{ end }}
+        </article>
+      {{- else }}
+        <p class="project-empty">{{ i18n "noProjects" }}</p>
+      {{- end }}
+      </div>
+      {{- end }}
+    </section>
+    {{- end }}
+  </div>
+</article>
+{{ end }}
