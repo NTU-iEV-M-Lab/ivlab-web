@@ -27,6 +27,27 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <section class="highlights" aria-labelledby="highlights-title">
 <h2 id="highlights-title">實驗室亮點成果</h2>
 
+<article class="highlight" aria-labelledby="port-title">
+<div class="highlight-intro">
+<div class="highlight-heading">
+<p class="highlight-eyebrow">Port of Taichung</p>
+<h3 id="port-title">臺中港自動駕駛跨運車</h3>
+</div>
+<div class="highlight-overview">
+<p>國科會前瞻技術產學合作計畫，與辰熙精密合作推動貨櫃場站跨運車的自動化與自主化。以數位雙生為核心，整合線控改裝、遠端操控、RTK-GNSS／INS 與 LiDAR 定位、多相機感知與營運管制中心，並在臺中港進行場域驗證。</p>
+<ul class="highlight-links">
+<li><a href="{{< relref "/projects" >}}#container-terminal-digital-twin">貨櫃場站載具數位雙生計畫介紹</a></li>
+<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">臺大工學院報導：智慧港埠與數位雙生研發</a></li>
+</ul>
+</div>
+</div>
+<div class="highlight-media highlight-media--single">
+<div class="highlight-video">
+<iframe title="臺中港自動駕駛跨運車影片" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+</div>
+</article>
+
 <article class="highlight" aria-labelledby="dubai-title">
 <div class="highlight-intro">
 <div class="highlight-heading">

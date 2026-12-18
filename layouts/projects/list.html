@@ -18,14 +18,26 @@
       <h2 id="{{ .key }}-title">{{ .label }} <span class="project-count">{{ len .pages }}</span></h2>
       <div class="project-grid">
       {{- range .pages }}
-        <article class="project-card" id="{{ .File.ContentBaseName }}">
+        <article class="project-card{{ if .Params.video }} project-card--wide{{ end }}" id="{{ .File.ContentBaseName }}">
+          {{ with .Params.subtitle }}<p class="project-subtitle">{{ . }}</p>{{ end }}
           <h3>{{ .Title }}</h3>
           <p class="project-tags">
             <span class="project-tag project-tag--{{ .Params.status }}">{{ if eq .Params.status "ongoing" }}{{ i18n "statusOngoing" }}{{ else }}{{ i18n "statusCompleted" }}{{ end }}</span>
             {{- with .Params.category }}<span class="project-tag">{{ i18n (printf "cat_%s" .) }}</span>{{ end -}}
             {{- with .Params.partner }}<span class="project-tag">{{ i18n "partner" }}：{{ . }}</span>{{ end -}}
           </p>
+          {{- if .Params.video }}
+          <div class="project-body">
+            <div class="project-overview">{{ .Content }}</div>
+            <figure class="project-video">
+              <div class="project-video-frame"><iframe src="https://www.youtube.com/embed/{{ .Params.video }}?rel=0" title="{{ .Params.videoTitle | default .Title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+              <figcaption><a href="https://www.youtube.com/watch?v={{ .Params.video }}" target="_blank" rel="noopener noreferrer">{{ .Params.videoTitle | default .Title }} ↗</a></figcaption>
+            </figure>
+          </div>
+          {{- else }}
           <div class="project-overview">{{ .Content }}</div>
+          {{- end }}
+          {{- with .Params.links }}<ul class="project-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a></li>{{ end }}</ul>{{ end }}
         </article>
       {{- else }}
         <p class="project-empty">{{ i18n "noProjects" }}</p>
