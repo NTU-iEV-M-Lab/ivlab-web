@@ -49,7 +49,7 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 </div>
 <div class="highlight-media">
 <div class="highlight-video">
-<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-world-challenge.jpg" aria-label="Autonomous truck for the 2019 Dubai World Challenge, road test at Ming Chi University of Technology"><source src="/videos/dubai-world-challenge.mp4" type="video/mp4"></video>
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="Autonomous bus competition run, Dubai World Challenge 2023"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">

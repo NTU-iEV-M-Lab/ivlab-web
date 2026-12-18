@@ -49,7 +49,7 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 </div>
 <div class="highlight-media">
 <div class="highlight-video">
-<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-world-challenge.jpg" aria-label="2019 杜拜挑戰賽自駕卡車，明志科大校園道路測試"><source src="/videos/dubai-world-challenge.mp4" type="video/mp4"></video>
+<video autoplay loop muted playsinline poster="/ivlab-web/videos/dubai-bus-2023.jpg" aria-label="2023 杜拜挑戰賽自駕巴士競賽實跑"><source src="/videos/dubai-bus-2023.mp4" type="video/mp4"></video>
 </div>
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
