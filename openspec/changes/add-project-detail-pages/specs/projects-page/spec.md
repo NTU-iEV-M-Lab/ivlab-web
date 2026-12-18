@@ -1,0 +1,59 @@
+# Spec Delta
+
+## ADDED Requirements
+
+### Requirement: Project investigators
+計畫 MAY 設定 `investigators`（主持人與共同主持人），有設定時 SHALL 顯示在計畫獨立頁的側欄；未設定時 SHALL 省略該欄。
+
+#### Scenario: 顯示主持人
+- **WHEN** 訪客開啟有設定主持人的計畫頁
+- **THEN** 側欄顯示計畫主持人
+
+### Requirement: 研究計畫獨立頁
+每個研究計畫 SHALL 有獨立頁面，版面統一：頁首顯示狀態、類別、副標與計畫名稱；主欄依序顯示主視覺（影片或圖片）、計畫摘要、關鍵數據、圖片、計畫說明、研究內容、成果、相關論文與外部連結；側欄顯示計畫編號、執行期間、主持人、合作單位與研究方向。任一欄位未填時 SHALL 省略該區塊，不顯示空標題。執行中、尚未公開的計畫 MUST 只呈現已公開的簡短介紹，不放申請書或未公開的技術內容。
+
+#### Scenario: 資料齊全的計畫
+- **WHEN** 訪客開啟光纖陀螺儀計畫頁
+- **THEN** 頁面顯示計畫編號 NSTC 114-2221-E-002-157、執行期間、關鍵數據、圖片與計畫衍生論文
+
+#### Scenario: 資料較少的計畫
+- **WHEN** 訪客開啟只有摘要與研究內容的計畫頁
+- **THEN** 頁面只顯示有內容的區塊，版面與其他計畫一致
+
+### Requirement: 研究計畫影片
+計畫 MAY 設定 `video`（YouTube 影片 ID），計畫獨立頁 SHALL 在主視覺位置顯示影片封面與播放鈕；頁面直接開啟且訪客未要求減少動態時，影片進入畫面後 SHALL 以靜音自動循環播放（youtube-nocookie），未啟用 JavaScript 時 SHALL 連到 YouTube。圖片區的本機短片 SHALL 靜音自動循環播放。
+
+#### Scenario: ChaboGPT 介紹影片
+- **WHEN** 訪客開啟 ChaboGPT 計畫頁
+- **THEN** 介紹影片靜音自動循環播放，圖片區的兩段短片也自動循環播放
+
+#### Scenario: 減少動態
+- **WHEN** 訪客的系統設定為減少動態
+- **THEN** 影片不自動播放，保留封面與播放鈕
+
+## MODIFIED Requirements
+
+### Requirement: Grouped project list
+研究計畫頁 SHALL 依「執行中」「已完成」分兩區列出計畫並顯示各區數量，以時間軸式的列呈現：每列左側顯示執行期間（未填時顯示狀態）與類別，中間顯示副標、計畫名稱、摘要與合作單位，右側顯示縮圖（選填）。整列 SHALL 連到該計畫的獨立頁，頁面 SHALL 提供分區的側邊導覽。未啟用 JavaScript 時所有計畫 SHALL 仍然可見。
+
+#### Scenario: 開啟研究計畫頁
+- **WHEN** 訪客開啟研究計畫頁
+- **THEN** 先看到執行中計畫，再看到已完成計畫，兩區標題旁都有數量
+
+#### Scenario: 無 JavaScript
+- **WHEN** 瀏覽器停用 JavaScript
+- **THEN** 兩區與所有計畫都顯示，每列仍可連到計畫獨立頁
+
+#### Scenario: 開啟計畫
+- **WHEN** 訪客點擊列表中的任一計畫列
+- **THEN** 前往該計畫的獨立頁面
+
+#### Scenario: 從研究方向頁連到計畫
+- **WHEN** 訪客從研究方向頁的相關計畫連到 `/projects/#<slug>`
+- **THEN** 頁面捲到該計畫列
+
+## REMOVED Requirements
+
+### Requirement: Detailed project entries
+**Reason**: 計畫改以時間軸列表呈現並可點開，詳細內容改放在計畫獨立頁；計畫頁可內嵌介紹影片。
+**Migration**: 由 Grouped project list、研究計畫獨立頁與研究計畫影片規範。

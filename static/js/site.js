@@ -49,6 +49,12 @@
     });
   };
   updateMotion();
+  // 訪客要求減少動態時，YouTube 內嵌影片不自動播放。
+  if (reducedMotion.matches) {
+    document.querySelectorAll('iframe[src*="autoplay=1"]').forEach(frame => {
+      frame.src = frame.src.replace('autoplay=1&', '');
+    });
+  }
   reducedMotion.addEventListener('change', updateMotion);
 
   // Both galleries use the original image elements and retain previous/next behavior.

@@ -1,0 +1,2 @@
+{{- $f := "static/css/projects.css" -}}
+<link rel="stylesheet" href="{{ "css/projects.css" | relURL }}?v={{ substr (sha256 (readFile $f)) 0 12 }}">

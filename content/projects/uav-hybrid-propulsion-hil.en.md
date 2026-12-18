@@ -9,7 +9,7 @@ work:
 - An HIL test platform and workflow
 - Controller interface integration to validate energy management and control strategies
 build:
-  render: never
+  render: always
   list: always
 ---
 This project strengthens the design and testing of hybrid propulsion systems for UAVs, using hardware-in-the-loop (HIL) testing to validate energy management and control strategies.
