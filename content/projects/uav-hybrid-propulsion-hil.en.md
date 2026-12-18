@@ -1,10 +1,15 @@
 ---
-title: "Hardware-in-the-Loop (HIL) Research for UAV Hybrid Propulsion Systems"
-status: "ongoing"
-category: "other"
+title: Hardware-in-the-Loop (HIL) Research for UAV Hybrid Propulsion Systems
+status: ongoing
+category: other
 weight: 20
+direction: uav-systems
+work:
+- System architecture and mathematical models of the hybrid propulsion system
+- An HIL test platform and workflow
+- Controller interface integration to validate energy management and control strategies
 build:
   render: never
   list: always
 ---
-This project aims to enhance the design, modeling, and testing capabilities of hybrid propulsion systems for unmanned aerial vehicles. Its primary objectives include establishing the overall system architecture and mathematical models, as well as developing a Hardware-in-the-Loop (HIL) testing workflow for validating energy-management and control strategies. The research methodology encompasses system-level analysis, HIL platform development, and controller interface integration.
+This project strengthens the design and testing of hybrid propulsion systems for UAVs, using hardware-in-the-loop (HIL) testing to validate energy management and control strategies.

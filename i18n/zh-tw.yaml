@@ -84,3 +84,19 @@
 
 
 
+- id: researchTopics
+  translation: "研究主題"
+- id: representativePapers
+  translation: "代表性論文"
+- id: relatedProjects
+  translation: "相關計畫"
+- id: projectTeam
+  translation: "計畫團隊"
+- id: projectDirection
+  translation: "研究方向"
+- id: projectGoal
+  translation: "計畫目標"
+- id: projectWork
+  translation: "研究內容"
+- id: projectOutcomes
+  translation: "成果"

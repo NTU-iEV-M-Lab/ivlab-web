@@ -83,3 +83,19 @@
 
 
 
+- id: researchTopics
+  translation: "Research topics"
+- id: representativePapers
+  translation: "Representative papers"
+- id: relatedProjects
+  translation: "Related projects"
+- id: projectTeam
+  translation: "Team"
+- id: projectDirection
+  translation: "Research direction"
+- id: projectGoal
+  translation: "Objective"
+- id: projectWork
+  translation: "Research scope"
+- id: projectOutcomes
+  translation: "Outcomes"

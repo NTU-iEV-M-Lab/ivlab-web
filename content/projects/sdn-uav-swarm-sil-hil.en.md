@@ -1,10 +1,15 @@
 ---
-title: "SDN-Driven UAV Swarm Control: SIL/HIL Simulation Platform Architecture and Networked Control Performance Validation"
-status: "ongoing"
-category: "nstc"
+title: 'SDN-Driven UAV Swarm Control: SIL/HIL Simulation Platform Architecture and Networked Control Performance Validation'
+status: ongoing
+category: nstc
 weight: 10
+direction: multi-vehicle
+work:
+- A semantic-layer communication protocol that turns natural-language commands into executable instructions for the swarm
+- Better bandwidth use and resilience in interference-prone environments
+- A software-in-the-loop (SIL) and hardware-in-the-loop (HIL) platform to build and validate swarm missions and networked control
 build:
   render: never
   list: always
 ---
-This project develops an intelligent command and control framework with advanced environmental understanding and decision-making capabilities, enabling a single operator to intuitively coordinate complex UAV swarms. Through the SAVLink semantic-layer communication protocol, natural-language commands are translated into precise logical instructions, improving bandwidth utilization and enhancing system resilience in interference-prone environments. The project also integrates Software-in-the-Loop (SIL) and Hardware-in-the-Loop (HIL) simulation to establish and validate a platform for UAV swarm missions, networked control, and communication performance evaluation.
+This project develops a command-and-control framework with environmental understanding and decision-making, so that a single operator can intuitively direct complex UAV swarms and keep missions going under interference and limited bandwidth.

@@ -1,110 +1,131 @@
 ---
 title: Research
-description: 'Five research areas: perception and localization safety, vehicle dynamics and by-wire control, multi-vehicle and UAV swarms, UAV flight control and systems, and Physical AI.'
-showMedia: false
-intro: Our research is organized into five areas, each listing its current projects and lines of publications. Our results, including the autonomous straddle carriers at the Port of Taichung, the Dubai World Challenge and the campus delivery robot, are on the homepage.
+description: 'Five research directions: advanced autonomous driving; vehicle dynamics control and by-wire chassis; heterogeneous multi-vehicle coordination and UAV swarm control; UAV flight control and system integration; and Physical AI.'
+intro: The lab’s research is organized into five directions. Each states its scope and lists representative papers and related projects. Past achievements such as the Port of Taichung autonomous straddle carrier, the Dubai World Challenge and the campus delivery robot are on the home page.
 directions:
 - id: perception-localization
-  title: Perception and Localization Safety
-  summary: Seeing clearly in bad weather and localizing reliably when GNSS fails.
+  title: Advanced Autonomous Driving
+  scope: Core technologies for advanced autonomous driving systems, spanning perception and scene understanding, high-precision localization and navigation, decision-making and path planning, and safety integrity and functional safety, so that autonomous vehicles operate safely and reliably in complex traffic, adverse weather and GNSS-challenged environments.
+  topics:
+  - Perception and scene understanding
+  - Multi-sensor fusion
+  - High-precision localization and mapping
+  - GNSS/INS integrated navigation
+  - Decision-making and path planning
+  - Localization integrity and fault detection
+  - Functional safety and risk assessment
+  - Simulation and on-road validation
+  papers:
+  - title: 'Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach'
+    venue: Expert Systems with Applications
+    year: 2026
+  - title: Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network
+    venue: IET Intelligent Transport Systems
+    year: 2026
+  - title: 'Emulating Human Situation Awareness in Autonomous Driving: a Novel Risk-Guided Bi-Level Pruning Framework for Region-Adaptive Perception'
+    venue: CSME
+    year: 2025
+  - title: Enhancing Localization Integrity in Autonomous Driving via Gated Transformer–Based Fault Detection and Exclusion
+    venue: CSME
+    year: 2025
+  - title: Lane Semantic Segmentation with Weighted Loss for Robustness in Complex Scenes
+    venue: CSME
+    year: 2025
+  - title: High-Performance Fiber Optic Gyroscope for Inertial Navigation Systems
+    venue: CSME
+    year: 2025
+  - title: Fusion of Laser/Map Data with GNSS/DR for Precision Ground Vehicle Navigation in GNSS-denied Environments
+    venue: International Conference on Positioning Technology
+    year: 2012
+  - title: Map-Aided GPS/INS Localization Using a Low-Order Constrained Unscented Kalman Filter
+    venue: IEEE Conference on Decision and Control
+    year: 2009
   projects:
-  - title: Perception in Rain and Fog
-    venue: Expert Systems with Applications 2026
-    summary: An efficient Vision Transformer that improves visibility for monocular camera perception in rain with fog.
-    media:
-    - video: /videos/carla.mp4
-      caption: Fog simulation in CARLA
-  - title: Localization Integrity Monitoring
-    venue: IET Intelligent Transport Systems 2026; CSME 2025
-    summary: Fault detection and exclusion (FDE) with a self-supervised spatial-temporal network and a gated Transformer, raising the safety integrity of localization in lane keeping.
-  - title: High-Performance Fiber Optic Gyroscope for Inertial Navigation
-    venue: NSTC project
-    summary: GNSS can fail through blockage, interference or spoofing. Our in-house three-axis FOG has lower drift than typical MEMS gyros and, fused with vision on a mobile robot, localizes accurately without GPS by day and at night.
-    link:
-      label: See the project
-      url: /projects/#fog-ins-multimodal-navigation
-    media:
-    - image: /images/research/fog-gyroscope.jpg
-      caption: Three-axis FOG built in our lab
-    - image: /images/research/fog-mobile-robot.jpg
-      caption: Mobile robot with FOG and vision
+  - title: FOG inertial navigation and multimodal AI perception for autonomous vehicle localization (NSTC)
+    url: /projects/#fog-ins-multimodal-navigation
 - id: vehicle-dynamics
-  title: Vehicle Dynamics and By-Wire Control
-  summary: From by-wire system modeling to high-dynamic path following, balancing tracking accuracy and stability.
-  projects:
-  - title: High-Dynamic Path Following for 4WD Autonomous Vehicles
-    venue: IEEE Transactions on Control Systems Technology 2026
-    summary: MPC with dynamic weighting and slip-ratio-constrained torque allocation balances tracking and stability in high-dynamic path following.
-    media:
-    - video: /videos/carsim1.mp4
-      caption: High-speed trajectory tracking (I)
-    - video: /videos/carsim2.mp4
-      caption: High-speed trajectory tracking (II)
-  - title: Steer-by-Wire Modeling
-    venue: Journal of the Chinese Institute of Engineers 2025
-    summary: Steer-by-wire models that account for nonlinearities in the steering mechanism, validated in model-in-the-loop (MIL) simulation.
+  title: Vehicle Dynamics Control and By-Wire Chassis
+  scope: Motion control of vehicles in high-dynamic and near-limit conditions, and the modeling and validation of by-wire chassis systems, so that autonomous vehicles track accurately while remaining stable.
+  topics:
+  - Vehicle dynamics modeling
+  - Model predictive control
+  - Path tracking
+  - Torque allocation
+  - Stability control
+  - Steer-by-wire
+  - Model-in-the-loop validation
+  papers:
+  - title: Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation
+    venue: IEEE Transactions on Control Systems Technology
+    year: 2026
+  - title: Modeling of steer-by-wire control systems taking into account of nonlinearities in steering mechanism and model-in-the-loop simulation studies
+    venue: Journal of the Chinese Institute of Engineers
+    year: 2025
+  - title: Real-time, energy-efficient traction allocation strategy for the compound electric propulsion system
+    venue: IEEE/ASME Transactions on Mechatronics
+    year: 2017
+  - title: Digital map as a virtual sensor – dynamic road curve reconstruction for a curve speed assistant
+    venue: Vehicle System Dynamics
+    year: 2008
 - id: multi-vehicle
-  title: Multi-Vehicle Systems and UAV Swarms
-  summary: Many vehicles of different kinds sharing a mission, even with limited communication.
+  title: Heterogeneous Multi-Vehicle Coordination and UAV Swarm Control
+  scope: How fleets of heterogeneous unmanned vehicles allocate tasks, plan routes and act together, and how command and mission continuity are maintained when bandwidth is limited or links are intermittent.
+  topics:
+  - Task allocation
+  - Multi-vehicle routing
+  - Reinforcement learning
+  - Swarm control
+  - Air-ground coordination
+  - Networked control under constrained communication
+  - Language-model tasking
+  - SIL/HIL simulation
+  papers:
+  - title: A Sequential Constructive Reinforcement Learning Approach to Heterogeneous and Dynamic Multi-Vehicle Routing
+    venue: IEEE/ASME AIM
+    year: 2026
+  - title: Deep Reinforcement Learning-Based Efficient Multi-Agent End-to-End Path Planning for Heterogeneous Platoons
+    venue: CSME
+    year: 2025
   projects:
-  - title: Heterogeneous Multi-Vehicle Routing
-    venue: IEEE/ASME AIM 2026
-    summary: A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing.
-    media:
-    - video: /videos/routing.mp4
-      caption: Dynamic multi-vehicle routing
-  - title: Swarm Control of Unmanned Aerial Vehicles
-    venue: With UC Berkeley
-    summary: One spoken sentence directs whole drone teams, even with weak radio links. AI turns speech into commands for each team, and LoRa and Wi-Fi links use a relay drone when terrain blocks the signal.
-    media:
-    - video: /videos/uav-swarm-search.mp4
-      caption: Two teams search their zones and find the survivor (simulation)
-    - video: /videos/uav-swarm-ai-commands.mp4
-      caption: AI turns one sentence into commands for each team
-    - video: /videos/uav-swarm-relay.mp4
-      caption: A relay drone restores the link
-  - title: 'SAVLink: Heterogeneous Unmanned Vehicle Coordination'
-    venue: Research vision
-    summary: Extends SDN-based UAV swarm research to mixed aerial and ground fleets, combining large language models and semantic mission communication so missions continue when bandwidth is limited or links drop.
-    media:
-    - youtube: UeHP9SrSc1M
-      caption: SAVLink research vision video
+  - title: 'SDN-driven UAV swarm control: SIL/HIL simulation platform (NSTC)'
+    url: /projects/#sdn-uav-swarm-sil-hil
 - id: uav-systems
-  title: UAV Flight Control and Systems
-  summary: From flight control to propulsion and full-vehicle testing, for better UAV performance and safety.
+  title: UAV Flight Control and System Integration
+  scope: Flight control of UAVs under external disturbances and model uncertainty, together with test and validation methods at the propulsion and full-vehicle levels, to improve performance and flight safety.
+  topics:
+  - Flight control
+  - Disturbance observation and wind rejection
+  - Model uncertainty compensation
+  - Hybrid propulsion and energy management
+  - Hardware-in-the-loop (HIL)
+  - Full-vehicle ground testing
+  - Vibration analysis
+  papers:
+  - title: Development and Design of a Co-path Electro-optical Carrier for UAVs
+    venue: CSME
+    year: 2025
+  - title: Crucial Technologies of Unmanned Aerial Vehicles for Surveillance and Intelligence Reconnaissance
+    venue: CSME
+    year: 2025
   projects:
-  - title: Wind Drag Rejection and Model Uncertainty Compensation for Quadrotors
-    summary: A wind drag observer cancels drag, compensation handles mass and propeller mismatch, and a neural network observer corrects attitude dynamics. Indoor tests with wind up to 9.4 m/s showed lower tracking error in all four cases.
-    media:
-    - video: /videos/uav-wind-rejection.mp4
-      caption: Wind
-    - video: /videos/uav-wind-mass.mp4
-      caption: Wind and mass mismatch
-    - video: /videos/uav-wind-propeller.mp4
-      caption: Wind and a smaller propeller
-  - title: Hybrid Propulsion HIL for UAVs
-    summary: System architecture and mathematical models of hybrid propulsion, with a hardware-in-the-loop (HIL) test process to validate energy management and control strategies.
-    link:
-      label: See the project
-      url: /projects/#uav-hybrid-propulsion-hil
-  - title: Large Unmanned Helicopter Testing and Validation
-    summary: Drivetrain measurement, vibration analysis, flight control and HIL, with ground runs and simulated flight to validate performance and safety before real flight tests.
-    link:
-      label: See the project
-      url: /projects/#large-unmanned-helicopter-testing
+  - title: Hybrid propulsion HIL for UAVs
+    url: /projects/#uav-hybrid-propulsion-hil
+  - title: Large unmanned helicopter ground testing and simulated flight validation
+    url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
   title: Physical AI
-  summary: Physics-informed AI for engineering problems.
+  scope: How to embed physical laws in machine learning models so that predictions remain physically consistent with limited data, applied to engineering problems such as material and structural behavior.
+  topics:
+  - Physics-informed neural networks (PINN)
+  - Physically consistent learning
+  - Inverse parameter identification
+  - Uncertainty quantification
+  - Constitutive modeling
+  - Seismic assessment of structures
+  papers:
+  - title: 'ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data'
+    status: Under review
   projects:
-  - title: 'ChaboGPT: Seismic Behavior of Structural Steel'
-    venue: With Nagoya University
-    summary: Predicts the cyclic hardening of structural steel under earthquake loading from a single standard tensile test, and evaluates steel beams under cyclic loading. Joint paper under review.
-    link:
-      label: See the project
-      url: /projects/#pinn-cyclic-hardening
-    media:
-    - video: /videos/chabogpt-prediction.mp4
-      caption: Seven cyclic hardening parameters from a tensile curve
-    - video: /videos/chabogpt-seismic.mp4
-      caption: Earthquake response of a steel building
+  - title: Physics-informed prediction of cyclic hardening in structural steel (with Nagoya University)
+    url: /projects/#pinn-cyclic-hardening
 ---
