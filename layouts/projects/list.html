@@ -16,6 +16,15 @@
     {{- range $groups }}
     <section class="project-category project-group{{ if eq .key "completed" }} project-category--completed{{ end }}" id="{{ .key }}" data-group="{{ .key }}" aria-labelledby="{{ .key }}-title">
       <h2 id="{{ .key }}-title">{{ .label }} <span class="project-count">{{ len .pages }}</span></h2>
+      {{- if eq .key "completed" }}
+      {{- with .pages }}
+      <ul class="project-title-list">
+        {{- range . }}<li id="{{ .File.ContentBaseName }}">{{ .Title }}</li>{{- end }}
+      </ul>
+      {{- else }}
+      <p class="project-empty">{{ i18n "noProjects" }}</p>
+      {{- end }}
+      {{- else }}
       <div class="project-grid">
       {{- range .pages }}
         <article class="project-card{{ if .Params.video }} project-card--wide{{ end }}" id="{{ .File.ContentBaseName }}">
@@ -44,6 +53,7 @@
         <p class="project-empty">{{ i18n "noProjects" }}</p>
       {{- end }}
       </div>
+      {{- end }}
     </section>
     {{- end }}
   </div>

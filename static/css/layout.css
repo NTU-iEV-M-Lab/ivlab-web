@@ -169,3 +169,8 @@ html[lang="en"] .home-hero h1 { font-size: clamp(2rem,3.4vw,2.8rem); }
   .home-hero-btn { flex: 1 1 auto; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { .home-hero-btn, .home-hero-btn span { transition: none; } }
+
+/* Completed projects: titles only */
+.project-title-list { list-style: none; margin: 0; padding: 0; }
+.page-content .project-title-list li { margin: 0; padding: 14px 4px; border-bottom: 1px solid var(--line); color: var(--ink); line-height: 1.6; scroll-margin-top: 96px; }
+.project-title-list li:target { background: var(--paper); outline: 2px solid var(--teal); outline-offset: -2px; }
