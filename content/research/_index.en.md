@@ -1,23 +1,8 @@
 ---
 title: Research
-description: 'Current research at the lab: autonomous container transport at the Port of Taichung, SAVLink coordination of heterogeneous unmanned vehicles, wind-robust and swarm UAV control, fiber optic gyroscope navigation, and Physical AI for structural engineering.'
-intro: 'This is the lab''s current research: autonomous port transport, coordination of heterogeneous unmanned vehicles, UAV control, GPS-free navigation, and AI for structural engineering. Our earlier results, from the Dubai World Challenge to the campus delivery robot, are on the homepage.'
+description: 'Current research at the lab: SAVLink coordination of heterogeneous unmanned vehicles, wind-robust and swarm UAV control, fiber optic gyroscope navigation, and Physical AI for structural engineering.'
+intro: 'This is the lab''s current research: coordination of heterogeneous unmanned vehicles, UAV control, GPS-free navigation, and AI for structural engineering. Our results, including the autonomous straddle carriers at the Port of Taichung, the Dubai World Challenge and the campus delivery robot, are on the homepage.'
 themes:
-- id: port-autonomy
-  title: Autonomous Container Transport in Ports
-  summary: Driverless straddle carriers and terminal trucks for horizontal container transport at the Port of Taichung, in collaboration with the University of British Columbia (UBC).
-  items:
-  - 'Perception: surround-view object detection and ranging'
-  - 'Planning: bird''s-eye-view (BEV) fusion and motion planning'
-  - 'Control: map-based localization and path tracking'
-  - Digital twin, remote operation and an operations control center (OCC)
-  link:
-    label: See the Port of Taichung project
-    url: /projects/#container-terminal-digital-twin
-  media:
-  - video: /videos/port-perception.mp4
-    caption: Straddle carrier surround view (left), BEV fusion (center) and map-based localization (right)
-    wide: true
 - id: heterogeneous-coordination
   title: Heterogeneous Unmanned Vehicle Coordination (SAVLink)
   summary: Aerial and ground robots that divide a shared mission among themselves under limited communication. The work combines large language models, semantic mission communication and hierarchical fleet control, moving from simulation and hardware-in-the-loop to physical tests for search and rescue, disaster assessment and inspection.

@@ -1,23 +1,8 @@
 ---
 title: 研究方向
-description: 實驗室進行中的研究：臺中港自主貨櫃運輸、SAVLink 異質無人載具群控、無人機抗風與群集控制、光纖陀螺儀導航，以及 Physical AI 結構工程。
-intro: 這裡是實驗室目前進行中的研究：港區自主運輸、異質無人載具群控、無人機控制、無 GPS 導航，以及把 AI 用在結構工程。過去在杜拜挑戰賽與校園送餐機器人的成果，請見首頁。
+description: 實驗室進行中的研究：SAVLink 異質無人載具群控、無人機抗風與群集控制、光纖陀螺儀導航，以及 Physical AI 結構工程。
+intro: 這裡是實驗室目前進行中的研究：異質無人載具群控、無人機控制、無 GPS 導航，以及把 AI 用在結構工程。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
 themes:
-- id: port-autonomy
-  title: 港區自主貨櫃運輸
-  summary: 在臺中港發展無人駕駛跨運車與場站拖車，讓貨櫃水平運輸自主化，並與加拿大英屬哥倫比亞大學（UBC）合作。
-  items:
-  - 感知：環景物件偵測與測距
-  - 規劃：鳥瞰圖（BEV）融合與運動規劃
-  - 控制：圖資定位與路徑追蹤
-  - 數位雙生、遠端操控與營運管制中心（OCC）
-  link:
-    label: 看臺中港計畫
-    url: /projects/#container-terminal-digital-twin
-  media:
-  - video: /videos/port-perception.mp4
-    caption: 跨運車環景感知（左）、鳥瞰圖融合（中）與圖資定位（右）
-    wide: true
 - id: heterogeneous-coordination
   title: 異質無人載具群控（SAVLink）
   summary: 讓無人機與自主移動機器人在通訊受限的環境下，依共同任務自主分工。結合大型語言模型、任務語意通訊與分層群控，從軟體模擬、硬體在環逐步走向實體驗證，應用於搜救、災害勘查與自主巡檢。
