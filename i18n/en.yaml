@@ -28,12 +28,6 @@
 
 - id: eventPoster
   translation: "Official event poster"
-- id: eventEnded
-  translation: "This event has ended."
-- id: eventDates
-  translation: "Dates"
-- id: eventVenue
-  translation: "Venue"
 - id: eventDeadline
   translation: "Registration deadline"
 - id: keynoteTitle
@@ -42,12 +36,6 @@
   translation: "Event topics"
 - id: upcomingEvents
   translation: "Upcoming events"
-- id: pastEvents
-  translation: "Past events"
-- id: noUpcomingEvents
-  translation: "There are no upcoming events at the moment."
-- id: noPastEvents
-  translation: "No past events are listed yet."
 - id: allEvents
   translation: "All news & events"
 - id: newsHeading
@@ -99,17 +87,31 @@
   translation: "Research scope"
 - id: projectOutcomes
   translation: "Outcomes"
-- id: uvrdcShort
-  translation: "UVRDC"
-- id: uvrdcEvents
-  translation: "UVRDC Center Events"
-- id: uvrdcEventsIntro
-  translation: "Events of the NTU Unmanned Vehicles Research and Development Center (UVRDC), directed by Prof. Kang Li, synced automatically from the center’s website."
 - id: uvrdcURL
   translation: "https://ntu-iev-m-lab.github.io/UVRDC_web/en/"
-- id: eventReadMore
-  translation: "Read more"
-- id: uvrdcEventOpen
-  translation: "View on the UVRDC website"
-- id: dialogClose
-  translation: "Close"
+- id: eventUpcoming
+  translation: "Upcoming"
+- id: sourceLab
+  translation: "Lab"
+- id: sourceUvrdc
+  translation: "UVRDC Center"
+- id: opensUvrdcSite
+  translation: " (opens the UVRDC Center website)"
+- id: filterSourceLabel
+  translation: "Filter events by source"
+- id: filterLab
+  translation: "Lab"
+- id: filterUvrdc
+  translation: "UVRDC Center"
+- id: uvrdcSyncNote
+  translation: "Events marked “UVRDC Center” sync automatically from the center’s website: "
+- id: uvrdcFullRecord
+  translation: "Full record on the UVRDC Center site"
+- id: noEvents
+  translation: "No events are listed yet."
+- id: eventPagerLabel
+  translation: "More events"
+- id: olderEvent
+  translation: "Older event"
+- id: newerEvent
+  translation: "Newer event"

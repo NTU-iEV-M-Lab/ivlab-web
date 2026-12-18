@@ -20,6 +20,7 @@
     "zh": "亞洲大學，臺灣臺中",
     "en": "Asia University, Taichung, Taiwan"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-physical-ai-2026-overview.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/international-physical-ai-robotics-symposium-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/international-physical-ai-robotics-symposium-2026/"
@@ -43,6 +44,7 @@
     "zh": "國立臺灣大學機械工程學系 ME103 進學講堂",
     "en": "ME103 Lecture Hall, Department of Mechanical Engineering, National Taiwan University"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-chang-2026-poster.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/fu-kuo-chang-structures-that-feel-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/fu-kuo-chang-structures-that-feel-2026/"
@@ -66,6 +68,7 @@
     "zh": "關島大學及關島交流場域",
     "en": "University of Guam and exchange venues in Guam"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-guam-2026-uog.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/university-of-guam-exchange-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/university-of-guam-exchange-2026/"
@@ -89,6 +92,7 @@
     "zh": "臺大機械工程學系宗倬章館",
     "en": "Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-tdth.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-defense-tech-hackathon-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-defense-tech-hackathon-2026/"
@@ -112,6 +116,7 @@
     "zh": "臺大機械工程學系與明達館",
     "en": "Department of Mechanical Engineering, NTU, and Ming-Da Hall"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-uav-aam-2026-group.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uav-aam-roundtable-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-uav-aam-roundtable-2026/"
@@ -135,6 +140,7 @@
     "zh": "臺大機械系館宗倬章館 202 研討室",
     "en": "Room 202, Tsung Cho Chang Hall, Department of Mechanical Engineering, NTU"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ai.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-ai-semiconductor-roundtable-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-ai-semiconductor-roundtable-2026/"
@@ -158,6 +164,7 @@
     "zh": "加拿大英屬哥倫比亞大學及溫哥華港",
     "en": "University of British Columbia and Port of Vancouver, Canada"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-ubc-2026-group.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ntu-ubc-smart-port-exchange-2026/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/ntu-ubc-smart-port-exchange-2026/"
@@ -181,6 +188,7 @@
     "zh": "集思會議場地",
     "en": "GIS Convention Center"
    },
+   "image": null,
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-uas-supply-chain-workshop-2025/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-uas-supply-chain-workshop-2025/"
@@ -204,6 +212,7 @@
     "zh": "臺灣大學工學院綜合大樓 2 樓 203 國際會議廳",
     "en": "Room 203, 2F, College of Engineering Building, NTU"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-pqc-2024-poster.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/pqc-automotive-cybersecurity-2024/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/pqc-automotive-cybersecurity-2024/"
@@ -227,6 +236,7 @@
     "zh": "財團法人張榮發基金會國際會議中心 10 樓 1001 會議廳",
     "en": "Room 1001, 10F, Chang Yung-Fa Foundation International Convention Center"
    },
+   "image": null,
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/ai-law-generative-ai-conference-2024/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/ai-law-generative-ai-conference-2024/"
@@ -250,6 +260,7 @@
     "zh": "臺大機械館成志國際演講廳及展示場域",
     "en": "Cheng-Chih International Lecture Hall and exhibition areas, Department of Mechanical Engineering, NTU"
    },
+   "image": "https://ntu-iev-m-lab.github.io/UVRDC_web/assets/event-forum-2024-main.webp",
    "url": {
     "zh": "https://ntu-iev-m-lab.github.io/UVRDC_web/news/taiwan-us-unmanned-vehicle-forum-2024/",
     "en": "https://ntu-iev-m-lab.github.io/UVRDC_web/en/news/taiwan-us-unmanned-vehicle-forum-2024/"

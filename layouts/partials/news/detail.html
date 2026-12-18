@@ -1,29 +1,60 @@
-{{- /* 活動單頁：資訊列、照片、內文與側欄。參數為活動 Page。 */ -}}
+{{- /* 活動單頁內容。參數為活動 Page。 */ -}}
 {{- $p := . -}}
 {{- $upcoming := partial "news/is-upcoming.html" $p -}}
 {{- $en := eq $p.Lang "en" -}}
-<div class="event-detail">
-  <header class="event-detail-head">
-    <p class="event-detail-kicker">
+{{- $start := $p.Date.Format "2006-01-02" -}}
+{{- $dates := partial "news/dates.html" (dict "start" $start "end" (partial "news/end-date.html" $p) "lang" (cond $en "en" "zh")) -}}
+{{- $photos := $p.Params.photos | default slice -}}
+{{- $poster := and $p.Params.poster (not $photos) -}}
+{{- $register := slice -}}{{- $links := slice -}}
+{{- range $p.Params.links -}}
+  {{- if eq .kind "register" }}{{ if $upcoming }}{{ $register = $register | append . }}{{ end }}
+  {{- else }}{{ $links = $links | append . }}{{ end -}}
+{{- end -}}
+{{- /* 摘要與內文第一段相同時不重複顯示 */ -}}
+{{- $summary := $p.Params.summary -}}
+{{- with $summary -}}
+  {{- $first := trim (index (split $p.Content "</p>") 0 | plainify | htmlUnescape) " \n\t" -}}
+  {{- if or (eq $first .) (hasPrefix $first .) }}{{ $summary = "" }}{{ end -}}
+{{- end -}}
+<div class="event-article{{ if $poster }} event-article--poster{{ end }}">
+  <header class="event-head">
+    {{ with $p.Params.originalTitle }}<p class="event-original" lang="en">{{ . }}</p>{{ end }}
+    <p class="event-meta">
+      {{- if $upcoming }}<span class="event-row-flag">{{ i18n "eventUpcoming" }}</span>{{ end -}}
       {{- with $p.Params.eventType }}<span>{{ . }}</span>{{ end -}}
-      {{- if not $upcoming }}<span class="event-detail-status">{{ i18n "eventEnded" }}</span>{{ end -}}
+      <span><time datetime="{{ $start }}">{{ $dates.full }}</time></span>
+      {{- with $p.Params.location }}<span>{{ . }}</span>{{ end -}}
     </p>
-    {{ with $p.Params.originalTitle }}<p class="event-detail-original">{{ . }}</p>{{ end }}
-    <p class="event-detail-meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "news/date-range.html" $p }}</time>{{ with $p.Params.location }}<span>{{ . }}</span>{{ end }}</p>
+    {{- with $register }}
+    <div class="event-register">
+      {{- range . }}<a class="news-action news-action-primary" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+      {{- with $p.Params.registrationDeadline }}{{ $d := time.AsTime . }}<span class="event-deadline">{{ i18n "eventDeadline" }}：{{ if $en }}{{ $d.Format "January 2, 2006" }}{{ else }}{{ printf "%d 年 %d 月 %d 日" $d.Year (int $d.Month) $d.Day }}{{ end }}</span>{{ end }}
+    </div>
+    {{- end }}
   </header>
-  {{- with $p.Params.photos }}
-  <div class="event-gallery{{ if eq (len .) 1 }} event-gallery--single{{ end }}">
-    {{- range . }}
+
+  {{- with $summary }}
+  <p class="event-lede">{{ . }}</p>
+  {{- end }}
+
+  {{- with $photos }}
+  <div class="event-gallery event-gallery--{{ cond (eq (len .) 1) "1" (cond (eq (len .) 2) "2" "many") }}">
+    {{- range $i, $ph := . }}
+    {{- $src := partial "news/url.html" $ph.src -}}
+    {{- $cfg := dict -}}{{- $local := printf "static%s" $ph.src -}}
+    {{- if and (hasPrefix $ph.src "/") (fileExists $local) }}{{ $cfg = imageConfig $local }}{{ end }}
     <figure class="event-photo">
-      <img src="{{ partial "news/url.html" .src }}" alt="{{ .alt | default $p.Title }}" loading="lazy">
-      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+      <img src="{{ $src }}" alt="{{ $ph.alt | default $p.Title }}"{{ with $cfg.Width }} width="{{ . }}" height="{{ $cfg.Height }}"{{ end }}{{ if gt $i 0 }} loading="lazy"{{ end }} decoding="async">
+      {{ with $ph.caption }}<figcaption>{{ . }}</figcaption>{{ end }}
     </figure>
     {{- end }}
   </div>
   {{- end }}
-  <div class="event-detail-main">
-    <div class="event-detail-body">
-      <div class="event-detail-prose">{{ $p.Content }}</div>
+
+  <div class="event-body">
+    <div class="event-main">
+      <div class="event-prose">{{ $p.Content }}</div>
       {{- with $p.Params.keynote }}
       <div class="news-keynote">
         <div class="news-keynote-top">
@@ -32,33 +63,44 @@
         </div>
         <div class="news-keynote-main">
           <div>
-            <p class="news-keynote-name">{{ .speaker }}{{ with .speakerEn }} <span>/ {{ . }}</span>{{ end }}</p>
+            <p class="news-keynote-name">{{ .speaker }}{{ with .speakerEn }} <span>{{ . }}</span>{{ end }}</p>
             {{ with .affiliation }}<p class="news-keynote-lab">{{ . }}</p>{{ end }}
           </div>
           {{ with .talk }}<div class="news-keynote-title-wrap"><p class="news-keynote-title-label">{{ i18n "keynoteTitle" }}</p><p class="news-keynote-title">{{ . }}</p></div>{{ end }}
         </div>
       </div>
       {{- end }}
-    </div>
-    <aside class="event-detail-aside">
-      {{- with $p.Params.poster }}
-      <figure class="event-detail-poster">
-        <img src="{{ partial "news/url.html" . }}" alt="{{ $p.Params.posterAlt | default $p.Title }}" loading="lazy">
-        <figcaption>{{ i18n "eventPoster" }}</figcaption>
-      </figure>
+      {{- with $p.Params.topics }}
+      <ul class="event-topics" aria-label="{{ i18n "eventTopics" }}">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
       {{- end }}
-      <dl class="event-facts">
-        <div><dt>{{ i18n "eventDates" }}</dt><dd>{{ partial "news/date-range.html" $p }}</dd></div>
-        {{ with $p.Params.location }}<div><dt>{{ i18n "eventVenue" }}</dt><dd>{{ . }}</dd></div>{{ end }}
-        {{ if $upcoming }}{{ with $p.Params.registrationDeadline }}{{ $d := time.AsTime . }}<div><dt>{{ i18n "eventDeadline" }}</dt><dd>{{ if $en }}{{ $d.Format "January 2, 2006" }}{{ else }}{{ printf "%d 年 %d 月 %d 日" $d.Year (int $d.Month) $d.Day }}{{ end }}</dd></div>{{ end }}{{ end }}
-        {{ with $p.Params.topics }}<div><dt>{{ i18n "eventTopics" }}</dt><dd class="event-facts-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</dd></div>{{ end }}
-      </dl>
-      {{- $links := slice }}{{ range $p.Params.links }}{{ if or $upcoming (ne .kind "register") }}{{ $links = $links | append . }}{{ end }}{{ end }}
-      {{- with $links }}
-      <div class="event-facts-links">
-        {{- range . }}<a class="news-action{{ if and $upcoming (eq .kind "register") }} news-action-primary{{ end }}" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+      {{- $uvUrl := "" -}}
+      {{- with $p.Params.uvrdc }}{{ $ev := partialCached "news/events.html" $p $p.Lang }}{{ with index $ev.uvrdcURLs . }}{{ $uvUrl = . }}{{ end }}{{ end -}}
+      {{- if or $links $uvUrl }}
+      <div class="event-links">
+        {{- range $links }}<a class="news-action" href="{{ partial "news/url.html" .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} <span aria-hidden="true">↗</span></a>{{ end }}
+        {{- with $uvUrl }}<a class="news-action" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "uvrdcFullRecord" }} <span aria-hidden="true">↗</span></a>{{ end }}
       </div>
       {{- end }}
-    </aside>
+    </div>
+    {{- if $poster }}
+    {{- $cfg := dict -}}{{- $local := printf "static%s" $p.Params.poster -}}
+    {{- if and (hasPrefix $p.Params.poster "/") (fileExists $local) }}{{ $cfg = imageConfig $local }}{{ end }}
+    <figure class="event-poster">
+      <a href="{{ partial "news/url.html" $p.Params.poster }}"><img src="{{ partial "news/url.html" $p.Params.poster }}" alt="{{ $p.Params.posterAlt | default $p.Title }}"{{ with $cfg.Width }} width="{{ . }}" height="{{ $cfg.Height }}"{{ end }} decoding="async"></a>
+      <figcaption>{{ i18n "eventPoster" }}</figcaption>
+    </figure>
+    {{- end }}
   </div>
+
+  {{- $older := false }}{{ $newer := false }}{{ $found := false -}}
+  {{- range (where site.RegularPages "Section" "news").ByDate -}}
+    {{- if $found }}{{ if not $newer }}{{ $newer = . }}{{ end }}
+    {{- else if eq .RelPermalink $p.RelPermalink }}{{ $found = true }}
+    {{- else }}{{ $older = . }}{{ end -}}
+  {{- end }}
+  <nav class="event-pager" aria-label="{{ i18n "eventPagerLabel" }}">
+    {{- with $older }}<a class="event-pager-link event-pager-older" href="{{ .RelPermalink }}" rel="prev"><span class="event-pager-dir"><span aria-hidden="true">← </span>{{ i18n "olderEvent" }}</span><span class="event-pager-title">{{ .Title }}</span></a>{{ end }}
+    {{- with $newer }}<a class="event-pager-link event-pager-newer" href="{{ .RelPermalink }}" rel="next"><span class="event-pager-dir">{{ i18n "newerEvent" }}<span aria-hidden="true"> →</span></span><span class="event-pager-title">{{ .Title }}</span></a>{{ end }}
+  </nav>
+  {{ with $p.Parent }}<p class="news-back"><a href="{{ .RelPermalink }}"><span aria-hidden="true">← </span>{{ i18n "allEvents" }}</a></p>{{ end }}
 </div>

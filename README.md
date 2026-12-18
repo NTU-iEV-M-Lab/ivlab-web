@@ -51,7 +51,23 @@ hugo server -D
 | 發表文章 | `content/publication/_index.zh.md` | `content/publication/_index.en.md` |
 | 研究方向 | `content/research/_index.zh.md` | `content/research/_index.en.md` |
 | 執行中計畫與專案 | `content/projects/_index.zh.md` | `content/projects/_index.en.md` |
+| 消息與活動（列表頁說明） | `content/news/_index.zh.md` | `content/news/_index.en.md` |
 | 網站標題 / 導覽選單 | `hugo.toml` | `hugo.toml` |
+
+### 新增／管理活動（消息與活動）
+
+每則實驗室活動是 `content/news/` 下的一個資料夾，中英文各一個檔案：
+
+```bash
+hugo new news/2027-example-workshop/index.zh.md
+hugo new news/2027-example-workshop/index.en.md
+```
+
+- 檔案會依 `archetypes/news.md` 產生範本：必填只有 `title`、`date`、`summary`，其餘欄位（結束日、類型、地點、海報、照片、主題、受邀演講、連結）都是選填，範本內有中文註解。
+- 圖片放在 `static/events/`（照片較多時建一個與活動同名的子資料夾），front matter 以 `/events/檔名.jpg` 引用。列表縮圖依序使用 `cover` → `poster` → `photos` 的第一張；都沒有時該列只顯示文字。
+- **近期／過去活動自動判斷**：每次建置以臺灣日期比對結束日（`endDate`，未填則為 `date`）。尚未結束的活動列在「近期活動」並出現在首頁（最多三則），報名按鈕也只在此時顯示；結束後自動移到依年份排列的列表。網站每天自動重建一次。
+- **中心活動自動同步**：無人載具研發設計中心（UVRDC）的活動於建置時讀取中心網站的 `events.json`（`hugo.toml` 的 `uvrdcEventsURL`），讀不到時改用 `data/uvrdc_events.json` 備份。這些活動不需要在本網站維護，點擊後前往中心網站。
+- **避免重複**：若同一個活動實驗室也有自己的頁面，在 front matter 填 `uvrdc: <中心活動的 slug>`。列表只會顯示實驗室這一筆，活動頁會附上「在無人載具研發設計中心網站查看完整紀錄」連結。
 
 ### 新增圖片
 
