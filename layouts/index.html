@@ -19,6 +19,12 @@
         {{ end }}{{ end }}
       </div>
     </div>
+    {{- with .Params.heroImage }}
+    <figure class="hero-visual">
+      <img src="{{ partial "news/url.html" . }}" alt="{{ $.Params.heroImageAlt }}" width="1568" height="1046" fetchpriority="high">
+      {{ with $.Params.heroCaption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{- end }}
   </div>
   <div class="hero-bottom site-container" aria-hidden="true"><span></span><span>↓</span></div>
 </section>

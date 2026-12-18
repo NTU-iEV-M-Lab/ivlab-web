@@ -1,6 +1,9 @@
 ---
 title: "國立臺灣大學 智慧載具與機電整合實驗室"
 description: "國立臺灣大學智慧載具與機電整合實驗室，研究自動駕駛、多模態感知、定位導航、車輛控制與異質無人載具協作。瀏覽研究方向、團隊成員、學術論文與研究計畫。"
+heroImage: "/images/dubi_world_challenge2.jpg"
+heroImageAlt: "實驗室團隊與自駕車於杜拜世界自動駕駛運輸挑戰賽場地合影"
+heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 ---
 
 <section class="savlink-focus" aria-labelledby="savlink-focus-heading">

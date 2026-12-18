@@ -1,6 +1,9 @@
 ---
 title: "NTU Intelligent Vehicle and Mechatronics Laboratory"
 description: "Explore autonomous driving, perception, localization, vehicle control and multi-vehicle coordination at NTU's Intelligent Vehicle and Mechatronics Laboratory."
+heroImage: "/images/dubi_world_challenge2.jpg"
+heroImageAlt: "Lab team with the autonomous vehicle at the Dubai World Challenge for Self-Driving Transport"
+heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 ---
 
 <section class="savlink-focus" aria-labelledby="savlink-focus-heading">

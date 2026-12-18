@@ -119,3 +119,16 @@
 
 /* 卡片式連結不使用內文底線 */
 .page-content a.event-card-link, .page-content .news-copy-heading h3 a, .page-content .research-index a, .page-content .news-back a, .page-content .home-news-all, .page-content .news-action { text-decoration: none; }
+
+/* ---------- 首頁主視覺照片 ---------- */
+.hero-visual { margin: 0; min-width: 0; }
+.hero-visual img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; background: #e2e9e3; }
+.hero-visual figcaption { padding-top: 10px; color: var(--muted); font-size: var(--type-caption); line-height: var(--leading-ui); }
+@media (min-width: 901px) {
+  .hero-grid:has(.hero-visual) { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,.9fr); gap: clamp(32px,4vw,64px); align-items: center; max-width: none; }
+  .hero-grid:has(.hero-visual) .hero-links { grid-template-columns: minmax(0,1fr); gap: 0; }
+}
+@media (max-width: 900px) {
+  .hero-visual { margin-top: 28px; }
+  .hero-visual img { aspect-ratio: 16/9; }
+}
