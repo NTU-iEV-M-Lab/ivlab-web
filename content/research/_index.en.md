@@ -89,7 +89,6 @@ directions:
   projects:
   - title: 'SDN-driven UAV swarm control: SIL/HIL simulation platform (NSTC)'
     url: /projects/#sdn-uav-swarm-sil-hil
-  - title: UAV swarm control (with UC Berkeley)
 - id: uav-systems
   title: UAV Flight Control and System Integration
   scope: Flight control of UAVs under external disturbances and model uncertainty, together with test and validation methods at the propulsion and full-vehicle levels, to improve performance and flight safety.

@@ -47,7 +47,7 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <h3 id="dubai-title">智慧運輸技術研究：自駕載具開發與國際賽事參與</h3>
 </div>
 <div class="highlight-overview">
-<p>國立臺灣大學「智慧車輛與機電整合實驗室」致力於自動駕駛系統開發與實車整合應用。技術架構包含基於深度學習的感知、定位、導航、控制、車聯網（V2X）整合。本實驗室曾於 2019、2021 與 2023 年代表參與杜拜世界自動駕駛運輸挑戰賽（Dubai World Challenge）並獲得成果，其中 2019 年取得新創組亞軍，累積豐富實車場域測試經驗與技術優化數據。</p>
+<p>國立臺灣大學「智慧載具與機電整合實驗室」致力於自動駕駛系統開發與實車整合應用。技術架構包含基於深度學習的感知、定位、導航、控制、車聯網（V2X）整合。本實驗室曾於 2019、2021 與 2023 年代表參與杜拜世界自動駕駛運輸挑戰賽（Dubai World Challenge）並獲得成果，其中 2019 年取得新創組亞軍，累積豐富實車場域測試經驗與技術優化數據。</p>
 <ul class="highlight-links" aria-label="媒體報導">
 <li class="highlight-links-label" aria-hidden="true">媒體報導</li>
 <li><a href="https://www.me.ntu.edu.tw/epaper/20231231/News_Photo_Content_n_44379_s_221318.html" target="_blank" rel="noopener noreferrer">2023 李綱老師團隊獲得季軍<span class="highlight-link-src">臺大機械系</span></a></li>
@@ -86,7 +86,7 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <h3 id="ntu-eat-title">NTU EAT 校園送餐機器人</h3>
 </div>
 <div class="highlight-overview">
-<p>智慧車輛與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法，實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。</p>
+<p>智慧載具與機電整合實驗室開發之自主移動機器人（AMR）NTU EAT，整合多感測器融合定位與動態避障演算法，實現室內外環境的無縫導航，並透過物聯網技術與智慧電梯系統對接，完成自動進出電梯與跨樓層垂直配送任務。該系統已於台大社科院、台北花博公園等地進行多次實地運行測試，驗證從訂餐至取餐的全自動化流程。</p>
 <ul class="highlight-links" aria-label="媒體報導">
 <li class="highlight-links-label" aria-hidden="true">媒體報導</li>
 <li><a href="https://www.cna.com.tw/news/ahel/202105070113.aspx" target="_blank" rel="noopener noreferrer">無人送餐服務啟動，台大校園率先試辦<span class="highlight-link-src">中央社</span></a></li>

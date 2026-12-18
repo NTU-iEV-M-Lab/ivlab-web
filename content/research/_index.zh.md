@@ -89,7 +89,6 @@ directions:
   projects:
   - title: SDN 驅動之無人機群體控制：SIL／HIL 模擬平台（國科會）
     url: /projects/#sdn-uav-swarm-sil-hil
-  - title: 無人機群集控制（與 UC Berkeley 合作）
 - id: uav-systems
   title: 無人飛行載具飛控與系統整合
   scope: 研究無人飛行載具在外部擾動與模型不確定性下的飛行控制，並發展動力系統與整機層級的測試驗證方法，以提升性能與飛行安全。
