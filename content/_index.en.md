@@ -4,40 +4,10 @@ description: "Explore autonomous driving, perception, localization, vehicle cont
 heroImage: "/images/dubi_world_challenge2.jpg"
 heroImageAlt: "Lab team with the autonomous vehicle at the Dubai World Challenge for Self-Driving Transport"
 heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
-focus:
-  eyebrow: "Future research focus"
-  title: "SAVLink: AI-Driven Coordination of Heterogeneous Unmanned Vehicles"
-  text: "Aerial and ground robots that divide a shared mission among themselves under limited communication. The work combines large language models, semantic mission communication and hierarchical fleet control, moving from simulation and hardware-in-the-loop to physical tests for search and rescue, disaster assessment and inspection."
-  links:
-    - label: "Explore SAVLink"
-      url: "/projects/#savlink"
-    - label: "Watch the vision video"
-      url: "https://youtu.be/UeHP9SrSc1M"
 ---
 
 <section class="highlights" aria-labelledby="highlights-title">
 <h2 id="highlights-title">Highlight Achievements</h2>
-
-<article class="highlight" aria-labelledby="port-title">
-<div class="highlight-intro">
-<div class="highlight-heading">
-<p class="highlight-eyebrow">Port of Taichung</p>
-<h3 id="port-title">Autonomous Straddle Carriers at the Port of Taichung</h3>
-</div>
-<div class="highlight-overview">
-<p>An NSTC industry–academia collaboration with Chenxi Precision to automate container-terminal straddle carriers. Built on a digital twin, the work integrates drive-by-wire retrofitting, remote operation, RTK-GNSS/INS and LiDAR localization, multi-camera perception and an operations control center, with field validation at the Port of Taichung.</p>
-<ul class="highlight-links">
-<li><a href="{{< relref "/projects" >}}#container-terminal-digital-twin">About the container terminal digital twin project</a></li>
-<li><a href="https://www.eng.ntu.edu.tw/TC/news_in.aspx?chk=f301fdc3-12d7-4c5f-827d-8a2c80bbf612&cid=81&id=6517&mid=9" target="_blank" rel="noopener noreferrer">NTU College of Engineering news (Chinese)</a></li>
-</ul>
-</div>
-</div>
-<div class="highlight-media highlight-media--single">
-<div class="highlight-video">
-<iframe title="Autonomous straddle carrier at the Port of Taichung" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-</div>
-</article>
 
 <article class="highlight" aria-labelledby="dubai-title">
 <div class="highlight-intro">

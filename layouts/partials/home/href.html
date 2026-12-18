@@ -1,2 +1,0 @@
-{{- /* Internal "/path" -> language-aware relative URL; anything else is returned unchanged. */ -}}
-{{- if hasPrefix . "/" -}}{{- relLangURL (strings.TrimPrefix "/" .) -}}{{- else -}}{{- . -}}{{- end -}}
