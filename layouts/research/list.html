@@ -8,33 +8,40 @@
     </nav>
     {{- range $i, $d := .Params.directions }}
     <section class="research-direction" id="{{ $d.id }}" aria-labelledby="{{ $d.id }}-title">
-      <header class="research-direction-head">
+      <div class="research-direction-main">
         <p class="research-direction-number" aria-hidden="true">{{ printf "%02d" (add $i 1) }}</p>
-        <div>
-          <h2 id="{{ $d.id }}-title">{{ $d.title }}</h2>
-          {{ with $d.scope }}<p class="research-direction-scope">{{ . }}</p>{{ end }}
-          {{- with $d.topics }}
-          <p class="research-topics"><span class="research-label">{{ i18n "researchTopics" }}</span>{{ delimit . " · " }}</p>
-          {{- end }}
-        </div>
-      </header>
-      {{- with $d.items }}
-      <h3 class="research-label research-list-label">{{ i18n "representativeWork" }}</h3>
-      <ul class="research-list">
-      {{- range . }}
-        <li class="research-item">
-          <h4>{{ with .link }}<a href="{{ relLangURL (strings.TrimPrefix "/" .url) }}">{{ end }}{{ .title }}{{ with .link }}</a>{{ end }}</h4>
-          {{ with .desc }}<p class="research-item-desc">{{ . }}</p>{{ end }}
-          {{- $src := slice }}
-          {{- with .venue }}{{ $src = $src | append (printf "%s｜%s" (i18n "srcVenue") .) }}{{ end }}
-          {{- with .funding }}{{ $src = $src | append (printf "%s｜%s" (i18n "srcFunding") .) }}{{ end }}
-          {{- with .partner }}{{ $src = $src | append (printf "%s｜%s" (i18n "srcPartner") .) }}{{ end }}
-          {{- with .status }}{{ $src = $src | append . }}{{ end }}
-          {{- with $src }}<p class="research-item-src">{{ delimit . "　" }}</p>{{ end }}
-        </li>
-      {{- end }}
-      </ul>
-      {{- end }}
+        <h2 id="{{ $d.id }}-title">{{ $d.title }}</h2>
+        {{ with $d.scope }}<p class="research-direction-scope">{{ . }}</p>{{ end }}
+        {{- with $d.topics }}
+        <ul class="research-topics" aria-label="{{ i18n "researchTopics" }}">
+          {{- range . }}<li>{{ . }}</li>{{ end }}
+        </ul>
+        {{- end }}
+      </div>
+      <div class="research-direction-work">
+        {{- with $d.papers }}
+        <h3 class="research-label">{{ i18n "representativePapers" }}</h3>
+        <ol class="research-papers">
+        {{- range . }}
+          <li>
+            <span class="research-paper-year">{{ with .year }}{{ . }}{{ end }}</span>
+            <span class="research-paper-body">
+              <span class="research-paper-title">{{ .title }}</span>
+              <span class="research-paper-venue">{{ with .venue }}{{ . }}{{ end }}{{ with .status }}{{ . }}{{ end }}</span>
+            </span>
+          </li>
+        {{- end }}
+        </ol>
+        {{- end }}
+        {{- with $d.projects }}
+        <h3 class="research-label">{{ i18n "relatedProjects" }}</h3>
+        <ul class="research-projects">
+        {{- range . }}
+          <li>{{ with .url }}<a href="{{ relLangURL (strings.TrimPrefix "/" .) }}">{{ end }}{{ .title }}{{ with .url }}</a>{{ end }}</li>
+        {{- end }}
+        </ul>
+        {{- end }}
+      </div>
     </section>
     {{- end }}
   </div>

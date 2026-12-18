@@ -85,11 +85,7 @@
 
 - id: researchTopics
   translation: "Research topics"
-- id: representativeWork
-  translation: "Representative work"
-- id: srcVenue
-  translation: "Published in"
-- id: srcFunding
-  translation: "Funding"
-- id: srcPartner
-  translation: "With"
+- id: representativePapers
+  translation: "Representative papers"
+- id: relatedProjects
+  translation: "Related projects"
