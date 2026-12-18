@@ -1,0 +1,11 @@
+<section class="page-heading">
+  <div class="site-container">
+    <div class="breadcrumb">
+      {{- range first 1 .Site.Menus.main -}}<a href="{{ $.Site.Home.RelPermalink }}">{{ .Name }}</a>{{- end -}}
+      {{- if eq .Kind "page" -}}{{- with .Parent -}}<span aria-hidden="true">/</span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{- end -}}{{- end -}}
+      <span aria-hidden="true">/</span><span>{{ partial "page-title.html" . }}</span>
+    </div>
+    <h1>{{ partial "page-title.html" . }}</h1>
+    <div class="heading-rule" aria-hidden="true"></div>
+  </div>
+</section>

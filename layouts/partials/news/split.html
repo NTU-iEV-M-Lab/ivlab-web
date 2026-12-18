@@ -1,0 +1,7 @@
+{{- /* 回傳 dict：upcoming（開始日由近到遠）、past（由新到舊），皆為 Pages。參數為語言站台的 RegularPages。 */ -}}
+{{- $all := where . "Section" "news" -}}
+{{- $upPaths := slice "" -}}
+{{- range $all -}}{{- if partial "news/is-upcoming.html" . -}}{{- $upPaths = $upPaths | append .Path -}}{{- end -}}{{- end -}}
+{{- $up := where $all "Path" "in" $upPaths -}}
+{{- $past := where $all "Path" "not in" $upPaths -}}
+{{- return dict "upcoming" $up.ByDate "past" $past.ByDate.Reverse -}}

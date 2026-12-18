@@ -1,0 +1,14 @@
+{{- $split := partial "news/split.html" .Site.RegularPages -}}
+{{- $newsPage := .Site.GetPage "/news" -}}
+<section class="news-section home-news" aria-labelledby="news-section-title">
+  <header class="news-section-heading">
+    <h2 id="news-section-title">{{ i18n "newsHeading" }}</h2>
+    {{ with $newsPage }}<a class="home-news-all" href="{{ .RelPermalink }}">{{ i18n "allEvents" }} <span aria-hidden="true">→</span></a>{{ end }}
+  </header>
+  {{- with $split.upcoming -}}
+    {{ partial "news/feature.html" (dict "page" (index . 0) "link" true) }}
+  {{- else -}}
+    <p class="home-news-note">{{ i18n "recentEvents" }}</p>
+    <div class="event-list">{{ range first 3 $split.past }}{{ partial "news/card.html" . }}{{ end }}</div>
+  {{- end -}}
+</section>

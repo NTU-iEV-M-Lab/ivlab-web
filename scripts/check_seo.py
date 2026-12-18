@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 
 
 BASE_URL = "https://ntu-iev-m-lab.github.io/ivlab-web/"
-SECTIONS = ("", "professor/", "member/", "publication/", "research/", "projects/")
+SECTIONS = ("", "professor/", "member/", "publication/", "research/", "projects/", "news/")
 ROUTES = tuple(prefix + section for prefix in ("", "en/") for section in SECTIONS)
 EXCLUDED = ("categories/", "tags/", "en/categories/", "en/tags/")
 NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9",
@@ -177,7 +177,7 @@ def main():
     except (SEOError, ET.ParseError, OSError) as error:
         print(f"SEO CHECK FAILED: {error}", file=sys.stderr)
         return 1
-    print(f"SEO PASS ({args.mode}): 12 bilingual pages; canonical, metadata, robots, "
+    print(f"SEO PASS ({args.mode}): {len(ROUTES)} bilingual pages; canonical, metadata, robots, "
           f"{entries} Sitemap URLs and reciprocal hreflang; 4 empty taxonomies excluded.")
     return 0
 

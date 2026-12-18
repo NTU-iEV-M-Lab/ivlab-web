@@ -2,61 +2,6 @@
 title: "國立臺灣大學 智慧載具與機電整合實驗室"
 description: "國立臺灣大學智慧載具與機電整合實驗室，研究自動駕駛、多模態感知、定位導航、車輛控制與異質無人載具協作。瀏覽研究方向、團隊成員、學術論文與研究計畫。"
 ---
-<!-- 最新消息：可擴充的活動公告區塊 -->
-<section class="news-section" aria-labelledby="news-section-title">
-<header class="news-section-heading">
-<div>
-<p class="news-eyebrow">Featured announcement</p>
-<h2 id="news-section-title">最新消息 <span>News &amp; Events</span></h2>
-</div>
-</header>
-<div class="news-grid">
-<figure class="news-poster">
-<div class="news-poster-frame">
-<img src="/ivlab-web/events/physical-ai-robotics-symposium-2026-poster.jpg" width="1075" height="1521" alt="2026 國際物理人工智慧與機器人研討會官方海報" loading="lazy">
-</div>
-<figcaption>官方活動海報</figcaption>
-</figure>
-<article class="news-copy" aria-labelledby="news-event-title">
-<header class="news-copy-heading">
-<p class="news-event-label">International Academic Symposium</p>
-<h3 id="news-event-title">2026 國際物理人工智慧與機器人研討會</h3>
-<p class="news-event-original">International Physical AI &amp; Robotics Symposium 2026</p>
-</header>
-<div class="news-intro">
-<p>本研討會聚焦實體人工智慧（Physical AI）與智慧機器人技術，探討人工智慧如何從軟體運算延伸至真實世界的感知、決策與行動。</p>
-<p>活動邀集國內外學術界、產業界及醫療領域專家，交流自主系統、機器人控制、AI 基礎設施與智慧醫療等研究及應用成果，並探討 Physical AI 從技術研發走向實際部署所面臨的挑戰與發展方向。</p>
-</div>
-<dl class="news-details">
-<div><dt>活動日期</dt><dd>2026 年 12 月 3–4 日</dd></div>
-<div><dt>活動地點</dt><dd>亞洲大學現代美術館，臺中</dd></div>
-<div><dt>報名截止</dt><dd>2026 年 11 月 19 日</dd></div>
-</dl>
-<div class="news-keynote">
-<div class="news-keynote-top">
-<p class="news-label">本實驗室受邀講者 / INVITED KEYNOTE</p>
-<p class="news-keynote-meta">2026 年 12 月 4 日 · 10:00–11:00</p>
-</div>
-<div class="news-keynote-main">
-<div>
-<p class="news-keynote-name">李綱教授 <span>/ Prof. Kang Li</span></p>
-<p class="news-keynote-lab">國立臺灣大學無人載具研發設計中心主任</p>
-</div>
-<div class="news-keynote-title-wrap">
-<p class="news-keynote-title-label">專題演講</p>
-<p class="news-keynote-title">Secured Physical &amp; Edge-AI System on Chip (SOC) for All-Domain Autonomous Systems</p>
-</div>
-</div>
-</div>
-<div class="news-topics" aria-label="活動主題"><span>Physical AI</span><span>Robotics</span><span>Autonomous Systems</span><span>AI Infrastructure</span><span>智慧醫療</span></div>
-<div class="news-actions">
-<a class="news-action news-action-primary" href="https://forms.gle/FNF5WjAoZdbxA84e9" target="_blank" rel="noopener noreferrer">立即報名 <span aria-hidden="true">↗</span></a>
-<a class="news-action" href="/ivlab-web/events/international-physical-ai-robotics-symposium-2026-program.pdf" target="_blank" rel="noopener noreferrer">查看完整議程 PDF <span aria-hidden="true">↗</span></a>
-<a class="news-action" href="https://cmuh.org.tw/NewsInfo/NewsArticle?no=10204" target="_blank" rel="noopener noreferrer">主辦相關公告 <span aria-hidden="true">↗</span></a>
-</div>
-</article>
-</div>
-</section>
 
 <section class="savlink-focus" aria-labelledby="savlink-focus-heading">
 <h2 id="savlink-focus-heading">未來研究焦點</h2>
@@ -76,32 +21,26 @@ description: "國立臺灣大學智慧載具與機電整合實驗室，研究自
 </div>
 </section>
 
-<!-- 現代化卡片排版：實驗室亮點成果 -->
-<h2 class="f2 fw6 mb4 mt5 pb2 bb b--black-10 dark-gray">🌟 實驗室亮點成果 (Highlight Achievements)</h2>
+<section class="highlights" aria-labelledby="highlights-title">
+<h2 id="highlights-title">實驗室亮點成果</h2>
 
-<div class="flex flex-wrap justify-between">
-<!-- 左側卡片：杜拜挑戰賽 -->
-<article class="w-100 bg-white br3 pa4 mv3 ba b--black-10 shadow-4 flex flex-column justify-between">
-<div>
-<div class="tc">
-<h3 class="f3 mb3 dark-blue">智慧運輸技術研究：自駕載具開發與國際賽事參與</h3>
+<article class="highlight" aria-labelledby="dubai-title">
+<div class="highlight-intro">
+<div class="highlight-heading">
+<p class="highlight-eyebrow">Dubai World Challenge</p>
+<h3 id="dubai-title">智慧運輸技術研究：自駕載具開發與國際賽事參與</h3>
 </div>
-
-<p class="lh-copy f5 black-70 mb4">
-國立臺灣大學「智慧車輛與機電整合實驗室」致力於自動駕駛系統開發與實車整合應用。技術架構包含基於深度學習的感知、定位、導航、控制、車聯網（V2X）整合。本實驗室曾於 2019、2021 與 2023 年代表參與杜拜世界自動駕駛運輸挑戰賽（Dubai World Challenge）並獲得成果，其中 2019 年取得新創組亞軍，累積豐富實車場域測試經驗與技術優化數據。
-</p>
-
-<ul class="pl3 f5 lh-copy mb4">
-<li class="mb2"><a href="https://www.me.ntu.edu.tw/epaper/20231231/News_Photo_Content_n_44379_s_221318.html" target="_blank" class="link blue hover-dark-blue">2023 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
-<li class="mb2"><a href="https://www.iauto-tech.com/?p=1938" target="_blank" class="link blue hover-dark-blue">2021 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
-<li class="mb2"><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" class="link blue hover-dark-blue">2019 臺灣團隊榮獲新創組亞軍報導</a></li>
-<li class="mb2"><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" class="link blue hover-dark-blue">2019 杜拜挑戰賽台大校內報導</a></li>
+<div class="highlight-overview">
+<p>國立臺灣大學「智慧車輛與機電整合實驗室」致力於自動駕駛系統開發與實車整合應用。技術架構包含基於深度學習的感知、定位、導航、控制、車聯網（V2X）整合。本實驗室曾於 2019、2021 與 2023 年代表參與杜拜世界自動駕駛運輸挑戰賽（Dubai World Challenge）並獲得成果，其中 2019 年取得新創組亞軍，累積豐富實車場域測試經驗與技術優化數據。</p>
+<ul class="highlight-links">
+<li><a href="https://www.me.ntu.edu.tw/epaper/20231231/News_Photo_Content_n_44379_s_221318.html" target="_blank" rel="noopener noreferrer">2023 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
+<li><a href="https://www.iauto-tech.com/?p=1938" target="_blank" rel="noopener noreferrer">2021 杜拜自動駕駛挑戰賽賽程與成果報導</a></li>
+<li><a href="https://www.ettoday.net/news/20191019/1560487.htm" target="_blank" rel="noopener noreferrer">2019 臺灣團隊榮獲新創組亞軍報導</a></li>
+<li><a href="https://www.me.ntu.edu.tw/epaper/20200331/News_Photo_Content_n_44369_s_62088.html" target="_blank" rel="noopener noreferrer">2019 杜拜挑戰賽台大校內報導</a></li>
 </ul>
 </div>
-
-<!-- 下半部：照片與影片 -->
-<div class="flex flex-column flex-row-l items-center mt-auto">
-<div class="w-100 w-50-l pr2-l mb3 mb0-l">
+</div>
+<div class="highlight-media">
 <div class="card-carousel">
 <div class="card-track" id="dubaiSlider">
 
@@ -113,11 +52,8 @@ description: "國立臺灣大學智慧載具與機電整合實驗室，研究自
 <button class="card-btn c-next" id="dNext">&#10095;</button>
 <div class="card-dots" id="dDots"></div>
 </div>
-</div>
-<div class="w-100 w-50-l pl2-l">
-<div class="aspect-ratio aspect-ratio--16x9 br2 overflow-hidden shadow-3">
-<iframe src="https://www.youtube.com/embed/GQv2ITTWaR0?autoplay=1&mute=1&loop=1&playlist=GQv2ITTWaR0&controls=0&modestbranding=1&rel=0&playsinline=1" class="aspect-ratio--object" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-</div>
+<div class="highlight-video">
+<iframe title="杜拜自動駕駛挑戰賽影片" src="https://www.youtube.com/embed/GQv2ITTWaR0?autoplay=1&mute=1&loop=1&playlist=GQv2ITTWaR0&controls=0&modestbranding=1&rel=0&playsinline=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 </div>
 </div>
 </article>
@@ -175,22 +111,15 @@ description: "國立臺灣大學智慧載具與機電整合實驗室，研究自
 </div>
 <p class="ntu-eat-source">功能摘自專案介紹；影片提供場景參考。</p>
 </article>
-</div>
+</section>
 
-<!-- 現代化雙欄排版：聯絡資訊 -->
-<h2 class="f2 fw6 mb4 mt5 pb2 bb b--black-10 dark-gray">📞 聯絡資訊 (Contact Us)</h2>
-
-<div class="flex flex-column flex-row-l items-start bg-near-white br3 pa4 shadow-1 mt4 mb5 ba b--black-05">
-<!-- 左欄：教授與通訊 (放大至 f4) -->
-<div class="w-100 w-50-l lh-copy f4">
-<p class="mb3 mt0"><strong>指導教授：</strong> 李綱 教授 (Prof. Kang Li)</p>
-<p class="mb3"><strong>📧 電子信箱：</strong> <a href="mailto:kangli@ntu.edu.tw" class="link blue hover-dark-blue">kangli@ntu.edu.tw</a></p>
-<p class="mb0"><strong>📞 實驗室電話：</strong> <a href="tel:+886233664497">+886 2-3366-4497</a></p>
-</div>
-
-<!-- 右欄：實體位置 (放大至 f4) -->
-<div class="w-100 w-50-l lh-copy f4 mt4 mt0-l bl-l b--black-10 pl4-l">
-<p class="mb4 mt0"><strong>🏢 辦公室位置：</strong><br>國立臺灣大學機械館 506 室</p>
-<p class="mb0"><strong>📍 實驗室位置：</strong><br>國立臺灣大學機械館 417 室</p>
-</div>
-</div>
+<section class="contact" aria-labelledby="contact-title">
+<h2 id="contact-title">聯絡資訊</h2>
+<dl class="contact-grid">
+<div><dt>指導教授</dt><dd>李綱 教授（Prof. Kang Li）</dd></div>
+<div><dt>電子信箱</dt><dd><a href="mailto:kangli@ntu.edu.tw">kangli@ntu.edu.tw</a></dd></div>
+<div><dt>實驗室電話</dt><dd><a href="tel:+886233664497">+886 2-3366-4497</a></dd></div>
+<div><dt>辦公室位置</dt><dd>國立臺灣大學機械館 506 室</dd></div>
+<div><dt>實驗室位置</dt><dd>國立臺灣大學機械館 417 室</dd></div>
+</dl>
+</section>
