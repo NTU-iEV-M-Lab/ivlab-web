@@ -42,6 +42,7 @@
 .page-home .page-content .highlight { display: block; margin: 0 0 48px; padding: clamp(24px,4vw,48px); background: var(--paper); border: 1px solid var(--line); }
 .highlight-intro { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); grid-template-areas: "head links" "text links"; grid-template-rows: auto 1fr; align-items: start; gap: 14px 56px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
 .highlight-heading { grid-area: head; }
+.page-home .page-content .highlight-partners { margin: 10px 0 0; color: var(--warm); font-size: var(--type-caption); font-weight: var(--weight-heading); }
 .highlight-overview { display: contents; }
 .page-home .highlight .highlight-overview > p { grid-area: text; margin: 0; color: var(--muted); }
 .page-home .page-content .highlight-links { grid-area: links; align-self: start; margin: 0; padding: 14px 0 0 24px; border-left: 2px solid var(--line); }

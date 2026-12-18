@@ -12,8 +12,9 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <article class="highlight" aria-labelledby="port-title">
 <div class="highlight-intro">
 <div class="highlight-heading">
-<p class="highlight-eyebrow">Port of Taichung</p>
+<p class="highlight-eyebrow">Port of Taichung · NSTC × Chenxi Precision</p>
 <h3 id="port-title">Autonomous Straddle Carriers at the Port of Taichung</h3>
+<p class="highlight-partners">NSTC industry–academia collaboration project | Industry partner: Chenxi Precision</p>
 </div>
 <div class="highlight-overview">
 <p>An NSTC industry–academia collaboration with Chenxi Precision to automate container-terminal straddle carriers. Built on a digital twin, the work integrates drive-by-wire retrofitting, remote operation, RTK-GNSS/INS and LiDAR localization, multi-camera perception and an operations control center, with field validation at the Port of Taichung.</p>
@@ -26,9 +27,9 @@ heroCaption: "Dubai World Challenge for Self-Driving Transport, 2023"
 <div class="highlight-media">
 <figure class="highlight-figure">
 <div class="highlight-video">
-<iframe title="Autonomous straddle carrier at the Port of Taichung" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe title="Autonomous straddle carrier at the Port of Taichung" src="https://www.youtube.com/embed/LfY6EPtRupI?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<figcaption>Autonomous straddle carrier test at the Port of Taichung</figcaption>
+<figcaption>Autonomous straddle carrier test at the Port of Taichung (a project with NSTC and Chenxi Precision)</figcaption>
 </figure>
 <figure class="highlight-figure">
 <div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="Concept rendering of a straddle carrier in a container yard at the Port of Taichung"></div>

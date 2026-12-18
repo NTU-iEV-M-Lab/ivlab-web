@@ -12,8 +12,9 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <article class="highlight" aria-labelledby="port-title">
 <div class="highlight-intro">
 <div class="highlight-heading">
-<p class="highlight-eyebrow">Port of Taichung</p>
+<p class="highlight-eyebrow">Port of Taichung · 國科會 × 辰熙精密</p>
 <h3 id="port-title">臺中港自動駕駛跨運車</h3>
+<p class="highlight-partners">國科會前瞻技術產學合作計畫｜合作廠商：辰熙精密</p>
 </div>
 <div class="highlight-overview">
 <p>國科會前瞻技術產學合作計畫，與辰熙精密合作推動貨櫃場站跨運車的自動化與自主化。以數位雙生為核心，整合線控改裝、遠端操控、RTK-GNSS／INS 與 LiDAR 定位、多相機感知與營運管制中心，並在臺中港進行場域驗證。</p>
@@ -26,9 +27,9 @@ heroCaption: "2023 杜拜世界自動駕駛運輸挑戰賽"
 <div class="highlight-media">
 <figure class="highlight-figure">
 <div class="highlight-video">
-<iframe title="臺中港自動駕駛跨運車影片" src="https://www.youtube.com/embed/vw9U3gArGp8?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe title="臺中港自動駕駛跨運車影片" src="https://www.youtube.com/embed/LfY6EPtRupI?rel=0" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-<figcaption>臺中港自動駕駛跨運車實測</figcaption>
+<figcaption>臺中港自動駕駛跨運車實測（國科會與辰熙精密合作計畫）</figcaption>
 </figure>
 <figure class="highlight-figure">
 <div class="highlight-video"><img src="/ivlab-web/images/port-taichung.jpg" alt="臺中港貨櫃場站與跨運車概念圖"></div>
