@@ -3,11 +3,9 @@ public/
 .hugo_build.lock
 resources/
 
-# OpenSpec change management (local tooling only)
-openspec/
-
-# Claude Code & agent local config
-.claude/
+# Claude Code & agent local config（OpenSpec skills 需要納入版本控制）
+.claude/*
+!.claude/skills/
 .agent/
 
 # OS

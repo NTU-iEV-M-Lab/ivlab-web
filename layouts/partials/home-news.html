@@ -1,12 +1,12 @@
-{{- /* Shown on the homepage only while an upcoming event exists; past events live on the News & Events page. */ -}}
-{{- $split := partial "news/split.html" .Site.RegularPages -}}
-{{- with $split.upcoming -}}
+{{- /* 首頁「最新消息」：只在有近期活動時出現，最多三則；過去活動在消息與活動頁。 */ -}}
+{{- $ev := partialCached "news/events.html" . .Lang -}}
+{{- with $ev.upcoming -}}
 {{- $newsPage := site.GetPage "/news" -}}
-<section class="news-section home-news" aria-labelledby="news-section-title">
-  <header class="news-section-heading">
+<section class="home-news" aria-labelledby="news-section-title">
+  <header class="home-news-heading">
     <h2 id="news-section-title">{{ i18n "newsHeading" }}</h2>
     {{ with $newsPage }}<a class="home-news-all" href="{{ .RelPermalink }}">{{ i18n "allEvents" }} <span aria-hidden="true">→</span></a>{{ end }}
   </header>
-  {{ partial "news/feature.html" (dict "page" (index . 0) "link" true) }}
+  <div class="event-rows">{{ range first 3 . }}{{ partial "news/row.html" (dict "e" . "year" true) }}{{ end }}</div>
 </section>
 {{- end -}}

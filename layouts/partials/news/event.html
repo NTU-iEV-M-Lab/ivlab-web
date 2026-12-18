@@ -1,0 +1,29 @@
+{{- /* 一則活動頁（content/news/ 的實驗室活動，或 content/news/_content.gotmpl 由中心清單產生的活動）整理成列表與活動頁共用的欄位。
+     參數：活動 Page。回傳 dict：
+       title summary start end（YYYY-MM-DD，或只有月份 YYYY-MM）dates（news/dates.html 的 full/short）
+       venue type image（列表縮圖：cover → poster → photos 第一張）portrait url upcoming */ -}}
+{{- $p := . -}}
+{{- $lang := cond (eq $p.Lang "en") "en" "zh" -}}
+{{- $start := $p.Params.eventStart | default ($p.Date.Format "2006-01-02") -}}
+{{- $end := $start -}}
+{{- with $p.Params.eventEnd }}{{ $end = . }}{{ else }}{{ with $p.Params.endDate }}{{ $end = (time.AsTime .).Format "2006-01-02" }}{{ end }}{{ end -}}
+{{- /* 只有月份的日期，以該月最後可能的一天判斷是否結束 */ -}}
+{{- $endCmp := cond (eq (len $end) 7) (printf "%s-31" $end) $end -}}
+{{- $img := "" -}}{{- $portrait := false -}}
+{{- with $p.Params.cover }}{{ $img = . }}
+{{- else }}{{ with $p.Params.poster }}{{ $img = . }}{{ $portrait = true }}
+{{- else }}{{ with $p.Params.photos }}{{ $img = (index . 0).src }}{{ end }}{{ end }}{{ end -}}
+{{- range $p.Params.photos -}}
+  {{- if and (eq .src $img) .width .height }}{{ $portrait = gt (float .height) (float .width) }}{{ end -}}
+{{- end -}}
+{{- return dict
+    "title" $p.Title
+    "summary" ($p.Params.summary | default $p.Description)
+    "start" $start "end" $end
+    "dates" (partial "news/dates.html" (dict "start" $start "end" $end "lang" $lang))
+    "venue" ($p.Params.location | default "")
+    "type" ($p.Params.eventType | default "")
+    "image" (cond (ne $img "") (partial "news/url.html" $img) "")
+    "portrait" $portrait
+    "url" $p.RelPermalink
+    "upcoming" (ge $endCmp (partial "news/today.html" $p)) -}}
