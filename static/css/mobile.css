@@ -146,23 +146,12 @@
   .page-home .page-content .highlight-links { padding: 2px 0 0 14px; }
   .page-home .page-content .highlight-links a { padding: 7px 0; }
   .page-home .page-content .highlight-links .list-toggle { margin-top: 6px; }
-  .highlight-media {
-    display: flex; gap: 12px; margin: 24px calc(var(--gutter) * -1) 0; padding: 0 var(--gutter) 4px;
-    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none;
-  }
-  .highlight-media::-webkit-scrollbar { display: none; }
-  .highlight-media > .highlight-figure { flex: 0 0 86%; scroll-snap-align: start; }
-  .highlight-media > .highlight-figure:only-child { flex-basis: 100%; }
+  .highlight-media { gap: 24px; margin-top: 24px; }
   .highlight-figure figcaption { font-size: var(--type-small); }
 
   /* ---------- 活動單頁 ---------- */
   .news-single .event-lede { font-size: var(--type-body); line-height: 1.8; }
-  .event-gallery-grid.is-2col, .event-gallery-grid:has(> :nth-child(2)) {
-    display: flex; gap: 12px; margin-inline: calc(var(--gutter) * -1); padding: 0 var(--gutter) 4px;
-    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none;
-  }
-  .event-gallery-grid::-webkit-scrollbar { display: none; }
-  .event-gallery-grid.is-2col > *, .event-gallery-grid:has(> :nth-child(2)) > * { flex: 0 0 86%; min-width: 0; scroll-snap-align: start; }
+  .event-gallery-grid, .event-gallery-grid.is-2col { grid-template-columns: minmax(0,1fr); gap: 20px; }
 
   /* ---------- 聯絡資訊 ---------- */
   .contact-grid { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0 20px; }
