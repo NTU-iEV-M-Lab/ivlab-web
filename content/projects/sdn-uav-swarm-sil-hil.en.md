@@ -9,7 +9,7 @@ work:
 - Better bandwidth use and resilience in interference-prone environments
 - A software-in-the-loop (SIL) and hardware-in-the-loop (HIL) platform to build and validate swarm missions and networked control
 build:
-  render: never
+  render: always
   list: always
 ---
 This project develops a command-and-control framework with environmental understanding and decision-making, so that a single operator can intuitively direct complex UAV swarms and keep missions going under interference and limited bandwidth.

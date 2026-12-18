@@ -9,7 +9,7 @@ work:
 - 建置 HIL 測試平台與流程
 - 整合控制器介面，驗證能量管理與控制策略
 build:
-  render: never
+  render: always
   list: always
 ---
 提升無人機複合動力系統的設計與測試能力，以硬體在迴路（HIL）驗證能量管理與控制策略。
