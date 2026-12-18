@@ -339,13 +339,20 @@ html[lang="en"] .research-hero h1 { font-size: var(--type-hero-en); }
 .page-toc { position: sticky; top: calc(var(--header-height) + 30px); display: grid; gap: 0; border-top: 2px solid var(--teal); padding-top: 12px; }
 .page-toc a { display: block; padding: 13px 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: var(--type-nav); font-weight: var(--weight-medium); line-height: var(--leading-ui); text-decoration: none; transition: color .2s; }
 .page-toc a:hover { color: var(--teal); }
-.page-publication .page-content { max-width: 82ch; min-width: 0; }
+.page-publication .page-content { min-width: 0; }
 .page-publication .page-content h2 { margin-top: var(--space-heading-before); }
 .page-publication .page-content h2:first-child { margin-top: 0; }
 .page-publication .page-content ol { padding-left: 28px; margin: 0; }
-.page-publication .page-content ol li { padding: 20px 4px 22px 15px; margin: 0; border-bottom: 1px solid var(--line); font-size: var(--type-body); line-height: var(--leading-body); overflow-wrap: anywhere; }
+.page-publication .page-content ol li { padding: 12px 4px 13px 12px; margin: 0; border-bottom: 1px solid var(--line); font-size: .98rem; line-height: 1.7; overflow-wrap: anywhere; }
 .page-publication .page-content ol li::marker { font-size: var(--type-caption); font-weight: var(--weight-heading); font-variant-numeric: tabular-nums; }
 .page-publication .page-content hr { display: none; }
+/* 發表文章頁：桌機寬度讓頁首標題對齊左側目錄與右側清單。 */
+@media (min-width: 781px) {
+  .page-publication .page-heading > .site-container { grid-template-columns: 210px minmax(0,1fr); column-gap: 48px; }
+}
+@media (min-width: 781px) and (max-width: 1200px) {
+  .page-publication .page-heading > .site-container { grid-template-columns: 190px minmax(0,1fr); column-gap: 32px; }
+}
 
 /* Research: consistent media frames followed by the complete technical index. */
 .page-research .page-shell { padding-top: 40px; }
