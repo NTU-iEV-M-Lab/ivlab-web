@@ -4,7 +4,6 @@ subtitle: 臺中港自動駕駛跨運車
 status: completed
 category: nstc
 partner: 辰熙精密
-investigators: 主持人：詹魁元教授｜共同主持人：李綱教授
 weight: 5
 video: vw9U3gArGp8
 videoTitle: 臺中港自動駕駛跨運車

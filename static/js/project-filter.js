@@ -1,14 +1,15 @@
 (() => {
   'use strict';
-  const bar = document.querySelector('.project-filter');
-  if (!bar) return;
-  const groups = document.querySelectorAll('.project-group');
-  bar.hidden = false;
-  bar.addEventListener('click', event => {
-    const button = event.target.closest('button[data-filter]');
-    if (!button) return;
-    const filter = button.dataset.filter;
-    bar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
-    groups.forEach(g => { g.hidden = filter !== 'all' && g.dataset.group !== filter; });
-  });
+  // Open a collapsed (completed) project when the URL points to it.
+  const openTarget = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (!id) return;
+    const el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') {
+      el.open = true;
+      el.scrollIntoView({ block: 'start' });
+    }
+  };
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
 })();

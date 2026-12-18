@@ -4,7 +4,6 @@ subtitle: Autonomous straddle carriers at the Port of Taichung
 status: completed
 category: nstc
 partner: Chenxi Precision
-investigators: 'PI: Prof. Kuei-Yuan Chan | Co-PI: Prof. Kang Li'
 weight: 5
 video: vw9U3gArGp8
 videoTitle: Autonomous straddle carrier at the Port of Taichung
