@@ -86,14 +86,8 @@
 - id: labTimeline
   translation: "實驗室發展歷程"
 
-- id: labAtAGlance
-  translation: "實驗室概況"
 
 - id: viewAllResearch
   translation: "看完整研究方向"
 
-- id: highlightsTitle
-  translation: "亮點成果"
 
-- id: collaborationTitle
-  translation: "國際合作"
