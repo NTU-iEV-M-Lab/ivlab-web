@@ -12,46 +12,48 @@
       <button type="button" data-filter="all" aria-pressed="true">{{ i18n "filterAll" }}（{{ len $all }}）</button>
       {{- range $groups -}}<button type="button" data-filter="{{ .key }}" aria-pressed="false">{{ .label }}（{{ len .pages }}）</button>{{- end -}}
     </div>
+    {{- $dirs := dict }}
+    {{- with site.GetPage "/research" }}{{ range .Params.directions }}{{ $dirs = merge $dirs (dict .id .title) }}{{ end }}{{ end }}
     {{- range $groups }}
-    <section class="project-category project-group{{ if eq .key "completed" }} project-category--completed{{ end }}" id="{{ .key }}" data-group="{{ .key }}" aria-labelledby="{{ .key }}-title">
+    <section class="project-group" id="{{ .key }}" data-group="{{ .key }}" aria-labelledby="{{ .key }}-title">
       <h2 id="{{ .key }}-title">{{ .label }} <span class="project-count">{{ len .pages }}</span></h2>
-      {{- if eq .key "completed" }}
-      {{- with .pages }}
-      <ul class="project-title-list">
-        {{- range . }}<li id="{{ .File.ContentBaseName }}">{{ .Title }}</li>{{- end }}
-      </ul>
-      {{- else }}
-      <p class="project-empty">{{ i18n "noProjects" }}</p>
-      {{- end }}
-      {{- else }}
-      <div class="project-grid">
       {{- range .pages }}
-        <article class="project-card{{ if .Params.video }} project-card--wide{{ end }}" id="{{ .File.ContentBaseName }}">
-          {{ with .Params.subtitle }}<p class="project-subtitle">{{ . }}</p>{{ end }}
+      {{- $p := . }}
+      <article class="project-entry" id="{{ .File.ContentBaseName }}">
+        <div class="project-entry-meta">
+          {{ with .Params.subtitle }}<p class="project-entry-short">{{ . }}</p>{{ end }}
           <h3>{{ .Title }}</h3>
           <p class="project-tags">
             <span class="project-tag project-tag--{{ .Params.status }}">{{ if eq .Params.status "ongoing" }}{{ i18n "statusOngoing" }}{{ else }}{{ i18n "statusCompleted" }}{{ end }}</span>
             {{- with .Params.category }}<span class="project-tag">{{ i18n (printf "cat_%s" .) }}</span>{{ end -}}
-            {{- with .Params.partner }}<span class="project-tag">{{ i18n "partner" }}：{{ . }}</span>{{ end -}}
           </p>
-          {{- with .Params.investigators }}<p class="project-investigators">{{ . }}</p>{{ end }}
-          {{- if .Params.video }}
-          <div class="project-body">
-            <div class="project-overview">{{ .Content }}</div>
-            <figure class="project-video">
-              <div class="project-video-frame"><iframe src="https://www.youtube.com/embed/{{ .Params.video }}?rel=0" title="{{ .Params.videoTitle | default .Title }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-              <figcaption><a href="https://www.youtube.com/watch?v={{ .Params.video }}" target="_blank" rel="noopener noreferrer">{{ .Params.videoTitle | default .Title }} ↗</a></figcaption>
-            </figure>
-          </div>
-          {{- else }}
-          <div class="project-overview">{{ .Content }}</div>
+          <dl class="project-facts">
+            {{- with .Params.investigators }}<div><dt>{{ i18n "projectTeam" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+            {{- with .Params.partner }}<div><dt>{{ i18n "partner" }}</dt><dd>{{ . }}</dd></div>{{ end }}
+            {{- with .Params.direction }}{{ with index $dirs . }}<div><dt>{{ i18n "projectDirection" }}</dt><dd><a href="{{ relLangURL (printf "research/#%s" $p.Params.direction) }}">{{ . }}</a></dd></div>{{ end }}{{ end }}
+          </dl>
+        </div>
+        <div class="project-entry-body">
+          <h4 class="project-label">{{ i18n "projectGoal" }}</h4>
+          <div class="project-goal">{{ .Content }}</div>
+          {{- with .Params.work }}
+          <h4 class="project-label">{{ i18n "projectWork" }}</h4>
+          <ul class="project-points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
           {{- end }}
-          {{- with .Params.links }}<ul class="project-links">{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }} ↗</a></li>{{ end }}</ul>{{ end }}
-        </article>
+          {{- with .Params.outcomes }}
+          <h4 class="project-label">{{ i18n "projectOutcomes" }}</h4>
+          <ul class="project-points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+          {{- end }}
+          {{- if or .Params.video .Params.links }}
+          <ul class="project-links">
+            {{- with .Params.video }}<li><a href="https://www.youtube.com/watch?v={{ . }}" target="_blank" rel="noopener noreferrer">{{ $p.Params.videoTitle | default $p.Title }} · YouTube</a></li>{{ end }}
+            {{- range .Params.links }}<li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .label }}</a></li>{{ end }}
+          </ul>
+          {{- end }}
+        </div>
+      </article>
       {{- else }}
-        <p class="project-empty">{{ i18n "noProjects" }}</p>
-      {{- end }}
-      </div>
+      <p class="project-empty">{{ i18n "noProjects" }}</p>
       {{- end }}
     </section>
     {{- end }}
