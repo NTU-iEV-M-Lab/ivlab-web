@@ -15,7 +15,7 @@
 - **THEN** 修改寫在上述兩個樣式檔之一，而不是寫在內容檔中
 
 ### Requirement: 不使用外部執行期依賴
-網站 SHALL 不在瀏覽器端從 CDN 載入程式或字型；需要的第三方程式 MUST 以固定版本放在 `static/js/vendor/`，並保留授權與來源紀錄。唯一例外是首頁亮點以 iframe 嵌入的 YouTube 影片，MUST 使用延遲載入並提供標題。
+網站 SHALL 不在瀏覽器端從 CDN 載入程式或字型；需要的第三方程式 MUST 以固定版本放在 `static/js/vendor/`，並保留授權與來源紀錄。例外是首頁亮點以 iframe 嵌入的 YouTube 影片（MUST 延遲載入並提供標題），以及直接引用中心網站網址的中心活動圖片。
 
 #### Scenario: 離線載入第三方程式
 - **WHEN** 訪客開啟任一頁面

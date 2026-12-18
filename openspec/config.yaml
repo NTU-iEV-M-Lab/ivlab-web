@@ -19,6 +19,8 @@ context: |
     導覽選單設定在 hugo.toml。研究方向在 content/research/_index.*.md 的 front matter，
     研究計畫一個計畫一組檔案（content/projects/<計畫>.zh.md／.en.md），
     活動一場一個資料夾（content/news/<活動>/，可用 archetypes/news.md 建立）。
+  - 中心活動：建置時讀取中心網站的 events.json（hugo.toml 的 uvrdcEventsURL），
+    讀不到時用 data/uvrdc_events.json 備份，由 content/news/_content.gotmpl 產生活動頁。
   - 樣式與腳本：全站樣式在 static/css/custom.css 與 layout.css，腳本在 static/js/；
     動畫使用本機固定版本的 Motion mini。內容 Markdown 內不放 <style> 或 <script>。
   - 素材：圖片放 static/images/（單張 300 KB 以內），影片放 static/videos/，
@@ -30,6 +32,7 @@ context: |
 
   ## 工作流程（必須遵守）
   1. 先以 OpenSpec change 撰寫 proposal、spec delta 與 tasks，再實作；完成後 archive。
+     規格與 change 一律放在 repo 的 openspec/，並隨 PR 提交；不要另外維護其他副本。
   2. 不直接修改 main：每次更新都在新分支進行並開 PR。
   3. 將改過的頁面建置後，發布成只有維護者看得到的私人預覽給維護者確認。
   4. 維護者明確確認預覽沒問題後才合併 PR。
