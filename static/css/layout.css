@@ -41,10 +41,15 @@
 .page-home .highlights { margin-bottom: 86px; }
 .page-home .highlights > h2, .page-home .contact > h2 { margin: 0 0 36px; padding-bottom: 20px; border-bottom: 1px solid var(--line); font-size: var(--type-section); }
 .page-home .page-content .highlight { display: block; margin: 0 0 48px; padding: clamp(24px,4vw,48px); background: var(--paper); border: 1px solid var(--line); }
-.highlight-intro { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.35fr); gap: 48px; padding-bottom: 32px; border-bottom: 1px solid var(--line); }
+.highlight-intro { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,1fr); grid-template-areas: "head links" "text links"; grid-template-rows: auto 1fr; align-items: start; gap: 14px 56px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
+.highlight-heading { grid-area: head; }
+.highlight-overview { display: contents; }
+.page-home .highlight .highlight-overview > p { grid-area: text; margin: 0; color: var(--muted); }
+.page-home .page-content .highlight-links { grid-area: links; align-self: start; margin: 0; padding: 14px 0 0 24px; border-left: 2px solid var(--line); }
+.page-home .page-content .highlight-links li { margin: 0; }
+.page-home .page-content .highlight-links a { display: block; padding: 7px 0; font-size: var(--type-small); line-height: var(--leading-ui); }
 .highlight-eyebrow { margin: 0 0 16px !important; color: var(--teal); font: var(--type-caption)/var(--leading-ui) var(--font-mono); letter-spacing: .08em; }
-.page-home .highlight h3 { max-width: 460px; margin: 0; font-size: var(--type-section); }
-.page-home .highlight .highlight-overview > p { margin: 0 0 24px; }
+.page-home .highlight h3 { margin: 0; font-size: var(--type-section); line-height: var(--leading-heading); }
 .highlight-media { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; margin-top: 32px; align-items: start; }
 .page-home .highlight .card-carousel { aspect-ratio: 16/9; }
 .page-home .highlight .card-track { height: 100%; }
@@ -114,7 +119,8 @@
 
 /* ---------- 響應式 ---------- */
 @media (max-width: 1000px) {
-  .highlight-intro { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .highlight-intro { grid-template-columns: minmax(0,1fr); grid-template-areas: "head" "text" "links"; grid-template-rows: auto; gap: 16px; }
+  .page-home .page-content .highlight-links { padding: 4px 0 0 16px; }
   .research-cards { grid-template-columns: minmax(0,1fr); }
   .project-grid { grid-template-columns: minmax(0,1fr); }
 }
