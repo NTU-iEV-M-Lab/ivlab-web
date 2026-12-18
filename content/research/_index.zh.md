@@ -1,70 +1,112 @@
 ---
 title: 研究方向
-description: 實驗室進行中的研究：SAVLink 異質無人載具群控、無人機抗風與群集控制、光纖陀螺儀導航，以及 Physical AI 結構工程。
-intro: 這裡是實驗室目前進行中的研究：異質無人載具群控、無人機控制、無 GPS 導航，以及把 AI 用在結構工程。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
-themes:
-- id: heterogeneous-coordination
-  title: 異質無人載具群控（SAVLink）
-  summary: 讓無人機與自主移動機器人在通訊受限的環境下，依共同任務自主分工。結合大型語言模型、任務語意通訊與分層群控，從軟體模擬、硬體在環逐步走向實體驗證，應用於搜救、災害勘查與自主巡檢。
-  items:
-  - 大型語言模型解讀任務意圖，轉成各載具的指令
-  - SAVLink 任務語意通訊協定，節省頻寬並提升抗干擾能力
-  - 分層群控：機隊任務分配與各載具自主導航
-  - 雙鏈路通訊管理與移動中繼
-  - 軟體在環（SIL）與硬體在環（HIL）模擬驗證
-  - CARLA + SUMO 聯合模擬與多載具路徑規劃
-  link:
-    label: 看 SAVLink 計畫
-    url: /projects/#savlink
-  media:
-  - video: /videos/routing.mp4
-    caption: 多載具動態路徑規劃
-  - video: /videos/carla.mp4
-    caption: CARLA 與 SUMO 車流模擬
+description: 實驗室的五個研究方向：自駕感知與定位安全、車輛動態與線控、多載具與無人機群、無人機飛控與系統，以及 Physical AI。
+intro: 實驗室的研究分成五個方向，每個方向下列出目前的計畫與論文主線。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
+directions:
+- id: perception-localization
+  title: 自駕感知與定位安全
+  summary: 讓自駕車在惡劣天候與 GNSS 失效時，仍能看得清楚、定位可靠。
+  projects:
+  - title: 雨霧天候下的視覺感知
+    venue: Expert Systems with Applications 2026
+    summary: 以高效率的 Vision Transformer 改善單眼相機在雨天加霧氣時的可視度，提升自駕系統的感知能力。
+    media:
+    - video: /videos/carla.mp4
+      caption: CARLA 霧天模擬
+  - title: 定位完整性監測
+    venue: IET Intelligent Transport Systems 2026、CSME 2025
+    summary: 以自監督時空深度網路與 Gated Transformer 做故障偵測與排除（FDE），提升車道維持情境下定位系統的安全完整性。
+  - title: 高性能光纖陀螺儀慣性導航
+    venue: 國科會計畫
+    summary: GNSS 可能因遮蔽、干擾或欺騙而失效。實驗室自製三軸光纖陀螺儀，漂移低於一般 MEMS 陀螺儀，結合視覺裝在移動機器人上，日夜都能在沒有 GPS 的情況下精準定位。
+    link:
+      label: 看計畫
+      url: /projects/#fog-ins-multimodal-navigation
+    media:
+    - image: /images/research/fog-gyroscope.jpg
+      caption: 實驗室自製的三軸光纖陀螺儀
+    - image: /images/research/fog-mobile-robot.jpg
+      caption: 搭載 FOG 與視覺的移動機器人
+- id: vehicle-dynamics
+  title: 車輛動態與線控
+  summary: 從線控系統建模到高動態路徑跟蹤，讓車輛控制兼顧追蹤精度與穩定性。
+  projects:
+  - title: 四輪驅動自駕車高動態路徑跟蹤
+    venue: IEEE Transactions on Control Systems Technology 2026
+    summary: 以動態權重的模型預測控制（MPC）搭配滑移率限制的扭矩分配，在高動態路徑跟蹤中平衡追蹤精度與車輛穩定性。
+    media:
+    - video: /videos/carsim1.mp4
+      caption: 高速軌跡跟蹤模擬（一）
+    - video: /videos/carsim2.mp4
+      caption: 高速軌跡跟蹤模擬（二）
+  - title: 線控轉向系統建模
+    venue: Journal of the Chinese Institute of Engineers 2025
+    summary: 建立考慮轉向機構非線性的線控轉向模型，並以模型在環（MIL）模擬驗證。
+- id: multi-vehicle
+  title: 多載具與無人機群
+  summary: 讓多台、不同種類的無人載具分工合作，即使通訊受限也能完成任務。
+  projects:
+  - title: 異質多載具路徑規劃
+    venue: IEEE/ASME AIM 2026
+    summary: 以序列建構式強化學習，處理異質且動態變化的多載具路徑規劃問題。
+    media:
+    - video: /videos/routing.mp4
+      caption: 多載具動態路徑規劃
+  - title: 無人機群集控制
+    venue: 與 UC Berkeley 合作
+    summary: 一句話就能指揮整個無人機隊伍，即使無線電訊號微弱也能完成任務。AI 把語音轉成各隊伍的指令，LoRa 與 Wi-Fi 鏈路在地形遮蔽時以中繼無人機恢復連線。
+    media:
+    - video: /videos/uav-swarm-search.mp4
+      caption: 兩隊分區搜索並找到受困者（模擬）
+    - video: /videos/uav-swarm-ai-commands.mp4
+      caption: AI 把一句話轉成各隊伍的指令
+    - video: /videos/uav-swarm-relay.mp4
+      caption: 以中繼無人機恢復連線
+  - title: SAVLink 異質無人載具群控
+    venue: 研究願景
+    summary: 將 SDN 無人機群控研究擴展到空地異質載具，結合大型語言模型與任務語意通訊，探討任務如何在頻寬不足或連線間歇時接續執行。
+    link:
+      label: 看計畫
+      url: /projects/#savlink
+    media:
+    - youtube: UeHP9SrSc1M
+      caption: SAVLink 研究願景影片
 - id: uav-systems
-  title: 無人機控制與群集
-  summary: 讓四旋翼在強風與模型誤差下仍能精準追蹤軌跡，並以一句話指揮整個無人機隊伍，即使無線電訊號微弱也能完成任務。群集控制與美國加州大學柏克萊分校合作。
-  items:
-  - 風阻觀測器：估測風力並抵銷風阻
-  - 模型不確定性補償：處理質量與螺旋槳不匹配
-  - 神經網路觀測器修正姿態動態誤差，室內 9.4 m/s 風場測試誤差全面降低
-  - AI 任務指令：把一句語音轉成各隊伍的指令
-  - LoRa 與 Wi-Fi 通訊，地形遮蔽時以中繼無人機恢復連線
-  - 油電混合推進與硬體在環（HIL）測試
-  media:
-  - video: /videos/uav-wind-rejection.mp4
-    caption: 四旋翼室內強風抗擾測試
-  - video: /videos/uav-swarm-search.mp4
-    caption: 兩隊無人機分區搜救（模擬）
-- id: navigation
-  title: 定位與慣性導航
-  summary: GNSS 可能因遮蔽、干擾或欺騙而失效。我們自製三軸光纖陀螺儀（FOG），結合視覺在無 GPS 的環境下仍能精準定位。
-  items:
-  - 實驗室自製三軸光纖陀螺儀，漂移低於一般 MEMS 陀螺儀
-  - FOG 與視覺融合，日夜皆可在無 GPS 下定位
-  - GNSS/INS 整合定位與完整性監測（Fault Detection and Exclusion）
-  - 抗干擾與備援定位機制
-  link:
-    label: 看光纖陀螺儀計畫
-    url: /projects/#fog-ins-multimodal-navigation
-  media:
-  - image: /images/research/fog-gyroscope.jpg
-    caption: 實驗室自製的三軸光纖陀螺儀
-  - image: /images/research/fog-mobile-robot.jpg
-    caption: 搭載 FOG 與視覺的移動機器人
+  title: 無人機飛控與系統
+  summary: 從飛行控制到動力系統與整機測試，提升無人機的性能與安全。
+  projects:
+  - title: 四旋翼抗風阻與模型不確定性補償
+    summary: 以風阻觀測器抵銷風阻、補償質量與螺旋槳不匹配，並用神經網路觀測器修正姿態動態誤差。室內風速最高 9.4 m/s 的測試中，四種情境的追蹤誤差都降低。
+    media:
+    - video: /videos/uav-wind-rejection.mp4
+      caption: 強風測試
+    - video: /videos/uav-wind-mass.mp4
+      caption: 強風加質量不匹配
+    - video: /videos/uav-wind-propeller.mp4
+      caption: 強風加較小螺旋槳
+  - title: 無人機複合動力系統 HIL
+    summary: 建立複合動力系統的架構與數學模型，並建置硬體在迴路（HIL）測試流程，驗證能量管理與控制策略。
+    link:
+      label: 看計畫
+      url: /projects/#uav-hybrid-propulsion-hil
+  - title: 大型無人直升機測試與驗證
+    summary: 整合動力傳動量測、振動分析、飛行控制與 HIL，以地面運轉測試與模擬飛行驗證整機性能與安全，降低實際試飛風險。
+    link:
+      label: 看計畫
+      url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
-  title: Physical AI 與結構工程
-  summary: 把實驗室的物理資訊神經網路用在土木工程：只用一次標準拉伸試驗，就能預測結構鋼材在地震反覆載重下的行為。
-  items:
-  - ChaboGPT：由單調拉伸試驗預測鋼材循環硬化參數
-  - 評估鋼梁在地震型反覆載重下的耐震性能
-  - 與日本名古屋大學共同開發，合著論文審查中
-  link:
-    label: 看 ChaboGPT 計畫
-    url: /projects/#pinn-cyclic-hardening
-  media:
-  - image: /images/research/chabogpt-physical-ai.jpg
-    caption: ChaboGPT 由單調拉伸曲線預測七個循環硬化參數
-  - video: /videos/chabogpt-seismic.mp4
-    caption: 以預測參數模擬鋼構建築的地震反應
+  title: Physical AI
+  summary: 把結合物理的 AI 用在工程問題上。
+  projects:
+  - title: ChaboGPT：預測結構鋼材的耐震行為
+    venue: 與名古屋大學合作
+    summary: 只用一次標準拉伸試驗，就能預測結構鋼材在地震反覆載重下的循環硬化行為，並用於評估鋼梁的耐震性能。合著論文審查中。
+    link:
+      label: 看計畫
+      url: /projects/#pinn-cyclic-hardening
+    media:
+    - video: /videos/chabogpt-prediction.mp4
+      caption: 由拉伸曲線預測七個循環硬化參數
+    - video: /videos/chabogpt-seismic.mp4
+      caption: 以預測參數模擬鋼構建築的地震反應
 ---
