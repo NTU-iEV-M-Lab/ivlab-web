@@ -1,7 +1,9 @@
 {{- /* 精簡活動卡（過去活動、首頁列表）。 */ -}}
 <article class="event-card">
   <a class="event-card-link" href="{{ .RelPermalink }}">
-    <div class="event-card-media">{{ with .Params.poster }}<img src="{{ partial "news/url.html" . }}" alt="" loading="lazy">{{ end }}</div>
+    {{- $img := .Params.poster -}}{{- $photo := false -}}
+    {{- if and (not $img) .Params.photos }}{{ $img = (index .Params.photos 0).src }}{{ $photo = true }}{{ end -}}
+    <div class="event-card-media{{ if $photo }} event-card-media--photo{{ end }}">{{ with $img }}<img src="{{ partial "news/url.html" . }}" alt="" loading="lazy">{{ end }}</div>
     <div class="event-card-body">
       <p class="event-card-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "news/date-range.html" . }}</time>{{ with .Params.eventType }}<span>{{ . }}</span>{{ end }}</p>
       <h3>{{ .Title }}</h3>

@@ -219,3 +219,11 @@ html[lang="en"] .home-hero h1 { font-size: clamp(2rem,3.4vw,2.8rem); }
 .home-uvrdc-events { margin-top: 20px; }
 .page-content .uvrdc-events-intro { margin-bottom: 4px; }
 .uvrdc-events .event-list + .event-year { margin-top: 36px; }
+
+/* 活動合照（沒有海報、只有照片的活動） */
+.news-grid--photos { grid-template-columns: minmax(0,1fr); }
+.news-photos { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr)); gap: clamp(16px,2vw,24px); }
+.news-photo { margin: 0; min-width: 0; }
+.news-photo img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #d9e2df; }
+.news-photo figcaption { padding-top: 10px; color: var(--muted); font: var(--type-caption)/var(--leading-ui) var(--font-mono); letter-spacing: .04em; }
+.event-card-media--photo img { object-position: center 35%; }

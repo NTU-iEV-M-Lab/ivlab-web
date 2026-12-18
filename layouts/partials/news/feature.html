@@ -2,7 +2,7 @@
 {{- $p := .page -}}
 {{- $upcoming := partial "news/is-upcoming.html" $p -}}
 {{- $id := printf "event-%s" (anchorize $p.File.ContentBaseName) -}}
-<div class="news-grid">
+<div class="news-grid{{ if and $p.Params.photos (not $p.Params.poster) }} news-grid--photos{{ end }}">
   {{- with $p.Params.poster }}
   <figure class="news-poster">
     <div class="news-poster-frame">
@@ -10,6 +10,16 @@
     </div>
     <figcaption>{{ i18n "eventPoster" }}</figcaption>
   </figure>
+  {{- end }}
+  {{- if and $p.Params.photos (not $p.Params.poster) }}
+  <div class="news-photos">
+    {{- range $p.Params.photos }}
+    <figure class="news-photo">
+      <img src="{{ partial "news/url.html" .src }}" alt="{{ .alt | default $p.Title }}" loading="lazy">
+      {{ with .caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </figure>
+    {{- end }}
+  </div>
   {{- end }}
   <article class="news-copy" aria-labelledby="{{ $id }}">
     <header class="news-copy-heading">
