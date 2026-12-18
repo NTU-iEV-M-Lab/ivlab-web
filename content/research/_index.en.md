@@ -1,12 +1,12 @@
 ---
 title: Research
-description: 'Five research areas: perception and localization safety, vehicle dynamics and by-wire control, multi-vehicle and UAV swarms, UAV flight control and systems, and Physical AI.'
+description: "Five research directions: autonomous driving perception and localization, vehicle dynamics control and by-wire chassis, heterogeneous multi-vehicle coordination and UAV swarm control, UAV flight control and system integration, and Physical AI."
 showMedia: false
 intro: Our research is organized into five areas, each listing its current projects and lines of publications. Our results, including the autonomous straddle carriers at the Port of Taichung, the Dubai World Challenge and the campus delivery robot, are on the homepage.
 directions:
 - id: perception-localization
-  title: Perception and Localization Safety
-  summary: Seeing clearly in bad weather and localizing reliably when GNSS fails.
+  title: Autonomous Driving Perception and Localization
+  summary: All-weather perception and high-integrity localization that keep autonomous driving systems reliable in adverse weather and under GNSS outages.
   projects:
   - title: Perception in Rain and Fog
     venue: Expert Systems with Applications 2026
@@ -29,8 +29,8 @@ directions:
     - image: /images/research/fog-mobile-robot.jpg
       caption: Mobile robot with FOG and vision
 - id: vehicle-dynamics
-  title: Vehicle Dynamics and By-Wire Control
-  summary: From by-wire system modeling to high-dynamic path following, balancing tracking accuracy and stability.
+  title: Vehicle Dynamics Control and By-Wire Chassis
+  summary: By-wire chassis modeling, including steer-by-wire, and high-dynamic path tracking and torque allocation control that balance tracking accuracy with vehicle stability.
   projects:
   - title: High-Dynamic Path Following for 4WD Autonomous Vehicles
     venue: IEEE Transactions on Control Systems Technology 2026
@@ -44,8 +44,8 @@ directions:
     venue: Journal of the Chinese Institute of Engineers 2025
     summary: Steer-by-wire models that account for nonlinearities in the steering mechanism, validated in model-in-the-loop (MIL) simulation.
 - id: multi-vehicle
-  title: Multi-Vehicle Systems and UAV Swarms
-  summary: Many vehicles of different kinds sharing a mission, even with limited communication.
+  title: Heterogeneous Multi-Vehicle Coordination and UAV Swarm Control
+  summary: Task allocation, path planning and swarm control for heterogeneous unmanned vehicles, with cooperative operation and mission continuity under constrained communication.
   projects:
   - title: Heterogeneous Multi-Vehicle Routing
     venue: IEEE/ASME AIM 2026
@@ -70,8 +70,8 @@ directions:
     - youtube: UeHP9SrSc1M
       caption: SAVLink research vision video
 - id: uav-systems
-  title: UAV Flight Control and Systems
-  summary: From flight control to propulsion and full-vehicle testing, for better UAV performance and safety.
+  title: UAV Flight Control and System Integration
+  summary: Flight control, disturbance rejection and model uncertainty compensation, hybrid propulsion, and full-vehicle testing to improve UAV performance and flight safety.
   projects:
   - title: Wind Drag Rejection and Model Uncertainty Compensation for Quadrotors
     summary: A wind drag observer cancels drag, compensation handles mass and propeller mismatch, and a neural network observer corrects attitude dynamics. Indoor tests with wind up to 9.4 m/s showed lower tracking error in all four cases.
@@ -94,7 +94,7 @@ directions:
       url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
   title: Physical AI
-  summary: Physics-informed AI for engineering problems.
+  summary: Combining physical laws with machine learning, including physics-informed neural networks, to predict structural and material behavior in engineering applications.
   projects:
   - title: 'ChaboGPT: Seismic Behavior of Structural Steel'
     venue: With Nagoya University

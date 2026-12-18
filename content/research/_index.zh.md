@@ -1,12 +1,12 @@
 ---
 title: 研究方向
-description: 實驗室的五個研究方向：自駕感知與定位安全、車輛動態與線控、多載具與無人機群、無人機飛控與系統，以及 Physical AI。
+description: 實驗室的五個研究方向：自動駕駛感知與定位技術、車輛動態控制與線控底盤技術、異質多載具協同與無人機群控技術、無人飛行載具飛控與系統整合，以及 Physical AI 物理資訊人工智慧。
 showMedia: false
 intro: 實驗室的研究分成五個方向，每個方向下列出目前的計畫與論文主線。臺中港自動駕駛跨運車、杜拜挑戰賽與校園送餐機器人等成果，請見首頁。
 directions:
 - id: perception-localization
-  title: 自駕感知與定位安全
-  summary: 讓自駕車在惡劣天候與 GNSS 失效時，仍能看得清楚、定位可靠。
+  title: 自動駕駛感知與定位技術
+  summary: 研發全天候環境感知與高完整性定位技術，使自動駕駛系統在惡劣天候與 GNSS 訊號失效條件下，仍維持可靠的感知與定位能力。
   projects:
   - title: 雨霧天候下的視覺感知
     venue: Expert Systems with Applications 2026
@@ -29,8 +29,8 @@ directions:
     - image: /images/research/fog-mobile-robot.jpg
       caption: 搭載 FOG 與視覺的移動機器人
 - id: vehicle-dynamics
-  title: 車輛動態與線控
-  summary: 從線控系統建模到高動態路徑跟蹤，讓車輛控制兼顧追蹤精度與穩定性。
+  title: 車輛動態控制與線控底盤技術
+  summary: 建立線控轉向等線控底盤系統模型，發展高動態路徑追蹤與扭矩分配控制，兼顧追蹤精度與車輛穩定性。
   projects:
   - title: 四輪驅動自駕車高動態路徑跟蹤
     venue: IEEE Transactions on Control Systems Technology 2026
@@ -44,8 +44,8 @@ directions:
     venue: Journal of the Chinese Institute of Engineers 2025
     summary: 建立考慮轉向機構非線性的線控轉向模型，並以模型在環（MIL）模擬驗證。
 - id: multi-vehicle
-  title: 多載具與無人機群
-  summary: 讓多台、不同種類的無人載具分工合作，即使通訊受限也能完成任務。
+  title: 異質多載具協同與無人機群控技術
+  summary: 發展異質無人載具之任務分配、路徑規劃與群集控制技術，並研究通訊受限環境下的協同作業與任務接續。
   projects:
   - title: 異質多載具路徑規劃
     venue: IEEE/ASME AIM 2026
@@ -70,8 +70,8 @@ directions:
     - youtube: UeHP9SrSc1M
       caption: SAVLink 研究願景影片
 - id: uav-systems
-  title: 無人機飛控與系統
-  summary: 從飛行控制到動力系統與整機測試，提升無人機的性能與安全。
+  title: 無人飛行載具飛控與系統整合
+  summary: 涵蓋飛行控制、抗擾動與模型不確定性補償、複合動力系統及整機測試驗證，提升無人飛行載具之性能與飛行安全。
   projects:
   - title: 四旋翼抗風阻與模型不確定性補償
     summary: 以風阻觀測器抵銷風阻、補償質量與螺旋槳不匹配，並用神經網路觀測器修正姿態動態誤差。室內風速最高 9.4 m/s 的測試中，四種情境的追蹤誤差都降低。
@@ -93,8 +93,8 @@ directions:
       label: 看計畫
       url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
-  title: Physical AI
-  summary: 把結合物理的 AI 用在工程問題上。
+  title: Physical AI 物理資訊人工智慧
+  summary: 結合物理定律與機器學習，發展物理資訊神經網路等方法，應用於結構與材料行為預測等工程問題。
   projects:
   - title: ChaboGPT：預測結構鋼材的耐震行為
     venue: 與名古屋大學合作
