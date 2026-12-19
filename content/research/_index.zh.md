@@ -5,6 +5,7 @@ intro: 實驗室的研究分成五個方向，每個方向說明研究範疇，�
 directions:
 - id: perception-localization
   title: 先進自動駕駛技術
+  short: 自動駕駛
   scope: 研究先進自動駕駛系統的核心技術，涵蓋環境感知與場景理解、高精度定位與導航、決策與路徑規劃，以及安全完整性與功能安全，目標是讓自動駕駛車輛在複雜交通、惡劣天候與 GNSS 受限環境中都能安全可靠地運行。
   topics:
   - 環境感知與場景理解
@@ -45,6 +46,7 @@ directions:
     url: /projects/#fog-ins-multimodal-navigation
 - id: vehicle-dynamics
   title: 車輛動態控制與線控底盤技術
+  short: 線控底盤
   scope: 研究車輛在高動態與極限工況下的運動控制，以及線控底盤的建模與驗證，讓自動駕駛車輛同時具備追蹤精度與行駛穩定性。
   topics:
   - 車輛動力學建模
@@ -69,6 +71,7 @@ directions:
     year: 2008
 - id: multi-vehicle
   title: 異質多載具協同與無人機群控技術
+  short: 多載具協同
   scope: 研究多台異質無人載具如何分配任務、規劃路徑並協同行動，以及在頻寬不足或連線間歇的環境中，如何維持指揮與任務接續。
   topics:
   - 任務分配
@@ -91,6 +94,7 @@ directions:
     url: /projects/#sdn-uav-swarm-sil-hil
 - id: uav-systems
   title: 無人飛行載具飛控與系統整合
+  short: 無人飛行載具
   scope: 研究無人飛行載具在外部擾動與模型不確定性下的飛行控制，並發展動力系統與整機層級的測試驗證方法，以提升性能與飛行安全。
   topics:
   - 飛行控制
@@ -114,6 +118,7 @@ directions:
     url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
   title: Physical AI 物理資訊人工智慧
+  short: Physical AI
   scope: 研究如何把物理定律嵌入機器學習模型，使其在資料有限時仍能給出符合物理的預測，並應用於材料與結構行為等工程問題。
   topics:
   - 物理資訊神經網路（PINN）

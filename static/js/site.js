@@ -150,6 +150,17 @@
         show(current + (event.key === 'ArrowRight' ? 1 : -1));
       }
     });
+    // 觸控滑動切換照片
+    let touchX = null, touchY = null;
+    gallery.addEventListener('touchstart', event => {
+      touchX = event.touches[0].clientX; touchY = event.touches[0].clientY;
+    }, { passive: true });
+    gallery.addEventListener('touchend', event => {
+      if (touchX === null) return;
+      const dx = event.changedTouches[0].clientX - touchX, dy = event.changedTouches[0].clientY - touchY;
+      touchX = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.2) show(current + (dx < 0 ? 1 : -1));
+    }, { passive: true });
     if (slides.length === 1) previous.hidden = next.hidden = dotContainer.hidden = true;
     show(0);
   };

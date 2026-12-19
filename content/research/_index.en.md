@@ -5,6 +5,7 @@ intro: The lab’s research is organized into five directions. Each states its s
 directions:
 - id: perception-localization
   title: Advanced Autonomous Driving
+  short: Autonomous Driving
   scope: Core technologies for advanced autonomous driving systems, spanning perception and scene understanding, high-precision localization and navigation, decision-making and path planning, and safety integrity and functional safety, so that autonomous vehicles operate safely and reliably in complex traffic, adverse weather and GNSS-challenged environments.
   topics:
   - Perception and scene understanding
@@ -45,6 +46,7 @@ directions:
     url: /projects/#fog-ins-multimodal-navigation
 - id: vehicle-dynamics
   title: Vehicle Dynamics Control and By-Wire Chassis
+  short: By-Wire Chassis
   scope: Motion control of vehicles in high-dynamic and near-limit conditions, and the modeling and validation of by-wire chassis systems, so that autonomous vehicles track accurately while remaining stable.
   topics:
   - Vehicle dynamics modeling
@@ -69,6 +71,7 @@ directions:
     year: 2008
 - id: multi-vehicle
   title: Heterogeneous Multi-Vehicle Coordination and UAV Swarm Control
+  short: Multi-Vehicle
   scope: How fleets of heterogeneous unmanned vehicles allocate tasks, plan routes and act together, and how command and mission continuity are maintained when bandwidth is limited or links are intermittent.
   topics:
   - Task allocation
@@ -91,6 +94,7 @@ directions:
     url: /projects/#sdn-uav-swarm-sil-hil
 - id: uav-systems
   title: UAV Flight Control and System Integration
+  short: UAV Flight Control
   scope: Flight control of UAVs under external disturbances and model uncertainty, together with test and validation methods at the propulsion and full-vehicle levels, to improve performance and flight safety.
   topics:
   - Flight control
@@ -114,6 +118,7 @@ directions:
     url: /projects/#large-unmanned-helicopter-testing
 - id: physical-ai
   title: Physical AI
+  short: Physical AI
   scope: How to embed physical laws in machine learning models so that predictions remain physically consistent with limited data, applied to engineering problems such as material and structural behavior.
   topics:
   - Physics-informed neural networks (PINN)

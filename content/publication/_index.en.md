@@ -1,6 +1,7 @@
 ---
 title: "Publications"
 description: "Browse journal papers, international and domestic conference publications, and technical reports from NTU's Intelligent Vehicle and Mechatronics Laboratory."
+tocShort: ["Journals", "International", "Domestic", "Reports"]
 ---
 
 ## Journal Papers

@@ -7,3 +7,5 @@
   {{ if fileExists $file }}{{ $url = printf "%s?v=%s" $url (substr (sha256 (readFile $file)) 0 12) }}{{ end }}
   <link rel="stylesheet" href="{{ $url }}">
 {{ end }}
+<link rel="stylesheet" href="{{ "css/mobile.css" | relURL }}?v={{ substr (sha256 (readFile "static/css/mobile.css")) 0 12 }}">
+<script src="{{ "js/mobile.js" | relURL }}?v={{ substr (sha256 (readFile "static/js/mobile.js")) 0 12 }}" defer></script>
