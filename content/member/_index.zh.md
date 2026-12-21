@@ -4,6 +4,7 @@ description: "認識國立臺灣大學智慧載具與機電整合實驗室的博
 ---
 <div class="lab-carousel">
   <div class="carousel-track" id="labSlider">
+    <img src="/images/garmin_visit_2026.jpg" alt="2026 Garmin 參訪合照">
     <img src="/images/hackathon_group_photo.jpg" alt="黑客松活動合照">
     <img src="/images/csme_group_photo.jpg" alt="CSME 2025 合照">
     <img src="/images/graduation1.jpg" alt="臺大椰林大道合照">
