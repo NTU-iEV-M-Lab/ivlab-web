@@ -4,6 +4,7 @@ description: "Meet the Ph.D. students, master's students and research assistants
 ---
 <div class="lab-carousel">
   <div class="carousel-track" id="labSlider">
+    <img src="/images/garmin_visit_2026.jpg" alt="Garmin Visit 2026 Group Photo">
     <img src="/images/hackathon_group_photo.jpg" alt="Defense Tech Event Group Photo">
     <img src="/images/csme_group_photo.jpg" alt="CSME 2025 Group Photo">
     <img src="/images/graduation1.jpg" alt="NTU Palm Boulevard Group Photo">
