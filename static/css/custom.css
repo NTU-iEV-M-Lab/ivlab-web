@@ -299,7 +299,7 @@ html[lang="en"] .research-hero h1 { font-size: var(--type-hero-en); }
 .gallery-meta { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 16px; min-height: 48px; padding-block: 10px; border-bottom: 1px solid var(--line); }
 .gallery-caption { min-width: 0; color: var(--muted); font-size: var(--type-caption); line-height: var(--leading-ui); overflow-wrap: break-word; }
 .gallery-index { color: var(--teal); font: var(--type-small)/var(--leading-ui) var(--font-mono); font-variant-numeric: tabular-nums; letter-spacing: .08em; white-space: nowrap; }
-.member-visual .gallery-thumbnails { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 10px; margin-top: 12px; }
+.member-visual .gallery-thumbnails { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); gap: 10px; margin-top: 12px; }
 .gallery-thumbnail { display: block; min-width: 0; width: 100%; aspect-ratio: 4/3; padding: 3px; background: transparent; border: 1px solid transparent; border-bottom: 2px solid transparent; cursor: pointer; transition: border-color .25s ease,background .25s ease; }
 .gallery-thumbnail img { display: block; width: 100%; height: 100%; object-fit: contain; opacity: .58; transition: opacity .25s ease; }
 .gallery-thumbnail[aria-current="true"] { border-bottom-color: var(--teal); background: #e5e8dc; }
