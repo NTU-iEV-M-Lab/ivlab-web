@@ -1,5 +1,8 @@
 ---
 title: 基於物理資訊神經網路之材料循環硬化預測與評估計畫
+titleParts:
+- 基於物理資訊神經網路之
+- 材料循環硬化預測與評估計畫
 status: completed
 category: international
 subtitle: ChaboGPT：以 Physical AI 預測結構鋼材的耐震行為
@@ -26,7 +29,9 @@ work:
 outcomes:
 - ChaboGPT：只需一次標準拉伸試驗，就能預測鋼材在地震反覆載重下的行為
 - 用於評估鋼梁的耐震性能
-- '論文：ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data（審查中）'
+- 後續研究：[ChaboGPT 第二期計畫](../steel-member-seismic/)
+papers:
+- 'Suzuki, A., Huang, Y. J., Yang, C. H., Maruyama, M., Tsai, H. Y., Hsu, T. F., Hsieh, C. Y., Shibata, D., & Li, K. (in press). ChaboGPT: A physics-informed neural network model for predicting cyclic hardening of structural steel from monotonic test data. Journal of Structural Engineering.'
 build:
   render: always
   list: always

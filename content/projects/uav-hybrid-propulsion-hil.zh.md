@@ -1,5 +1,8 @@
 ---
 title: 無人機用複合動力系統 HIL 研究計畫
+titleParts:
+- '無人機用複合動力系統 '
+- 'HIL 研究計畫'
 status: ongoing
 category: other
 weight: 20

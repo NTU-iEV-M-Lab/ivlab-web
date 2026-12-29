@@ -1,5 +1,10 @@
 ---
 title: 結合光纖陀螺儀慣性導航及多模態AI視覺感知技術之高性能無人載具自主定位導航系統研發
+titleParts:
+- '結合光纖陀螺儀慣性導航及'
+- '多模態AI視覺感知技術之'
+- '高性能無人載具'
+- '自主定位導航系統研發'
 subtitle: 以視覺、方向感與記憶導航：GNSS 受限環境的自主定位
 status: completed
 category: nstc
@@ -24,12 +29,12 @@ thumb: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
 gallery:
 - src: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
   caption: 重訪時在稀疏路線記憶上推論載具所在位置，只對機率最高的少數節點做幾何驗證
+- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
+  contain: true
+  caption: 以深度相機點雲重建的室內走廊
 - src: images/projects/fog-ins-multimodal-navigation/campus-day-night.jpg
   caption: 同一條校園路線在白天（左）與夜間（右）的車載相機畫面
   wide: true
-- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
-  wide: true
-  caption: 以深度相機點雲重建的室內走廊
 work:
 - 未知環境探索：在 Isaac Sim 與 ROS 2 建立模擬平台，發展目標導向的 frontier 探索與導航切換，並在室內 AMR 上完成未知目標導航
 - 多模態定位與建圖：AMR 整合二維光達、深度相機與 IMU，改善長直走廊等退化環境的航向漂移與建圖品質
@@ -43,11 +48,11 @@ outcomes:
 - FOG 偏航輔助 VIO 在校園夜間路線將軌跡誤差由 5.43 m 降至 4.17 m、終點漂移由 3.64 m 降至 2.03 m
 - 成果於 XPONENTIAL 國際無人系統展及 2026 臺南市科技產業研討暨策展展示，並於國科會工程處自動化學門成果發表會發表海報
 papers:
-- 'K. W. Chou, Y. J. Huang, and K. Li, "Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network," *IET Intelligent Transport Systems*, vol. 20, no. 1, e70249, 2026.'
-- 'Y.-J. Huang and K. Li, "Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach," *Expert Systems with Applications*, vol. 313, 130661, 2026.'
-- 'M.-F. Li, Y.-J. Huang, K.-H. Chou, C.-C. Fang, and K. Li, "A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing," in *Proc. 2026 IEEE/ASME AIM*, Genova, Italy, 2026.'
-- 'C.-F. Huang and K. Li, "Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation," *IEEE Transactions on Control Systems Technology*, accepted, 2026.'
-- High-Performance Fiber Optic Gyroscope for Inertial Navigation Systems（CSME 2025）
+- 'Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network. IET Intelligent Transport Systems, 20(1), e70249.'
+- 'Huang, Y. J., & Li, K. (2026). Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach. Expert Systems with Applications, 313, 130661.'
+- 'Li, M. F., Huang, Y. J., Chou, K. H., Fang, C. C., & Li, K. (2026). A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing. In 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy (pp. 1-9).'
+- 'Huang, C. F., & Li, K. (2026). Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation. IEEE Transactions on Control Systems Technology.'
+- '吳星融、黃君偉、李綱（2025）。慣性導航系統之高性能的光纖陀螺儀。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。'
 build:
   render: always
   list: always

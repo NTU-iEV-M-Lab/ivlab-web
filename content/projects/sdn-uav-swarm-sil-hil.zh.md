@@ -1,5 +1,9 @@
 ---
 title: SDN 驅動之無人機群體控制 – SIL / HIL 模擬平台架構設計與網路控制效能驗證
+titleParts:
+- 'SDN 驅動之無人機群體控制 – '
+- 'SIL / HIL 模擬平台架構設計與'
+- '網路控制效能驗證'
 status: ongoing
 category: nstc
 weight: 10
