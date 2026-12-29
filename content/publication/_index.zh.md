@@ -6,7 +6,7 @@ tocShort: ["期刊論文", "國際會議", "國內會議", "技術報告"]
 
 ## Journal Papers 期刊論文
 
-1. Suzuki, A., Huang, Y. J., Yang, C. H., Maruyama, M., Tsai, H. Y., Hsu, T. F., Hsieh, C. Y., Shibata, D., & Li, K. (in press). ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data. Journal of Structural Engineering. https://doi.org/10.1061/JSENDH.STENG-17469
+1. Suzuki, A., Huang, Y. J., Yang, C. H., Maruyama, M., Tsai, H. Y., Hsu, T. F., Hsieh, C. Y., Shibata, D., & Li, K. (in press). ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data. Journal of Structural Engineering.
 2. Huang, C. F., & Li, K. (2026). Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation. IEEE Transactions on Control Systems Technology.
 3. Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network. IET Intelligent Transport Systems, 20(1), e70249.
 4. Huang, Y. J., & Li, K. (2026). Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach. Expert Systems with Applications, 130661.
@@ -25,7 +25,7 @@ tocShort: ["期刊論文", "國際會議", "國內會議", "技術報告"]
 
 ## International Conference Papers 國際會議論文
 
-1. Li, M. F., Huang, Y. J., Chou, K. H., Fang, C. C., & Li, K. (2026). A Sequential Constructive Reinforcement Learning Approach to Heterogeneous and Dynamic Multi-Vehicle Routing. In 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy (pp. 1-9). https://doi.org/10.1109/AIM65483.2026.11658327
+1. Li, M. F., Huang, Y. J., Chou, K. H., Fang, C. C., & Li, K. (2026). A Sequential Constructive Reinforcement Learning Approach to Heterogeneous and Dynamic Multi-Vehicle Routing. In 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy (pp. 1-9). doi: 10.1109/AIM65483.2026.11658327
 2. Cheng, Z. J., Jeng, L. W., & Li, K. (2018). Behavioral classification of drivers for driving efficiency related ADAS using artificial neural network. In 2018 IEEE International Conference on Advanced Manufacturing (ICAM) (pp. 173-176).
 3. Yang, S. C., Hsu, Y. L., Chou, P. H., Liu, C. X., Chen, G. R., & Li, K. (2017). Fault Detection and Tolerant Capability of Parallel Connected Permanent Magnet Machines under Stator Turn Fault. In 2017 IEEE Energy Conversion Congress and Exposition (ECCE), Cincinnati, OH, USA (pp. 379-384).
 4. Yang, T. Y., Li, K., Lin, J. Y., Li, Y., Tung, D. P., & Fawcett, J. (2017). Advanced Shake Table Controller Design Using Model Predictive Control Strategy. In 16th World Conference on Earthquake Engineering (16WCEE 2017), Santiago, Chile.
@@ -54,7 +54,7 @@ tocShort: ["期刊論文", "國際會議", "國內會議", "技術報告"]
 1. 徐宸顥、黃曜駿、李綱（2025）。Emulating Human Situation Awareness in Autonomous Driving: a Novel Risk-Guided Bi-Level Pruning Framework for Region-Adaptive Perception。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
 2. 王耀徵、黃曜駿、李綱（2025）。Enhancing Localization Integrity in Autonomous Driving via Gated Transformer–Based Fault Detection and Exclusion。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
 3. 蔡翔羽、黃君偉、李綱（2025）。無人機的共光路光電載具之開發和設計。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
-4. 吳星融、黃君偉、李綱（2025）。慣性導性系統之高性能的光纖陀螺儀。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
+4. 吳星融、黃君偉、李綱（2025）。慣性導航系統之高性能的光纖陀螺儀。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
 5. 姚智元、曾志榮、方健丞、李綱（2025）。基於深度強化學習之高效率異質車隊多智能體端到端路徑規劃架構。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
 6. 黃君偉、林郁倫、周冠翰、李綱（2025）。Crucial Technologies of Unmanned Aerial Vehicles for Surveillance and Intelligence Reconnaissance。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
 7. 蔡侑哲、張祐誠、蔡翔羽、曾紀維、李綱（2025）。強化複雜場景穩健性的車道線語意分割與加權損失。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。
@@ -70,5 +70,5 @@ tocShort: ["期刊論文", "國際會議", "國內會議", "技術報告"]
 
 1. Chan, C. Y., Li, K., & Lee, J. H. (2009). Assessing Automated Speed Enforcement in California. California PATH Research Final Report (Task Order 6212).
 2. Misener, J. A., & Li, K. (2009, January). Radio Frequency ID Tags to Enhance Safety. California PATH Research Report UCB-ITS-PRR-2009-3.
-3. Dong, X., Li, K., Misener, J. A., Varayia, P., & Zhang, W. (2006, October). Expediting Vehicle Infrastructure Integration (EVII). California PATH Research Report UCB-ITS-PRR-2006-20.
+3. Dong, X., Li, K., Misener, J. A., Varaiya, P., & Zhang, W. (2006, October). Expediting Vehicle Infrastructure Integration (EVII). California PATH Research Report UCB-ITS-PRR-2006-20.
 4. Li, K., et al. (1999, June). The Conceptual Design of a 3 Degree of Freedom Motion Rehabilitation Platform.
