@@ -103,6 +103,7 @@ hugo server -D
 | 成員頁輪播腳本 | `static/js/lab-carousel.js` | 實驗室生活照片輪播（成員頁） |
 | 基礎 HTML 版型 | `layouts/_default/baseof.html` | 覆蓋主題基礎版型，載入 JS 檔案 |
 | 導覽列 | `layouts/partials/site-navigation.html` | 頂部導覽列含 Logo 與選單連結 |
+| 網站圖示 | `layouts/partials/site-favicon.html` | 瀏覽器分頁與手機主畫面圖示，圖檔在 `static/images/favicon/` |
 | 佈景主題 | `themes/ananke/` | **請勿直接修改此資料夾內的檔案** |
 
 若需新增全站樣式，請編輯 `static/css/custom.css`。**請勿**在內容 `.md` 檔案中直接加入 `<style>` 或 `<script>` 標籤。
