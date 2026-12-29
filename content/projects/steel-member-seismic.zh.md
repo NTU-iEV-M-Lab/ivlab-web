@@ -1,5 +1,8 @@
 ---
 title: 物理整合神經網路之鋼構件耐震行為預測計畫
+titleParts:
+- 物理整合神經網路之
+- 鋼構件耐震行為預測計畫
 status: ongoing
 category: international
 subtitle: ChaboGPT 第二期：從鋼材推進到鋼構件

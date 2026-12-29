@@ -12,6 +12,7 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受並取得
 - 新增第二期計畫頁（執行中、國際合作），只說明大致方向，不放方法細節、數據或圖片；後續論文只列作者與題目，不標期刊與狀態。
 - ChaboGPT 計畫頁與第二期計畫頁互相連結，研究方向頁加入第二期計畫與一個主題關鍵字。
 - 計畫獨立頁內文連結改用網站的連結顏色（`static/css/projects.css`），原本會顯示瀏覽器預設藍色。
+- 計畫獨立頁標題改為使用整列寬度，桌機上不再無故分行；手機上只在詞組之間換行（`layouts/partials/page-heading.html`、`static/css/projects.css`）。
 - 研究方向頁規格補上「已接受、尚未刊出」論文的標示方式。
 
 ## Capabilities
@@ -23,9 +24,11 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受並取得
 ### Modified Capabilities
 
 - `research-page`: 代表性論文新增「已接受、尚未刊出」的標示規則。
+- `projects-page`: 新增計畫獨立頁標題排版規則。
 
 ## Impact
 
 - 受影響頁面：著作頁、研究方向頁、研究計畫列表、ChaboGPT 計畫頁、第二期計畫頁（中英文）。
 - 內容檔：`content/publication/_index.{zh,en}.md`、`content/research/_index.{zh,en}.md`、`content/projects/pinn-cyclic-hardening.{zh,en}.md`、`content/projects/steel-member-seismic.{zh,en}.md`（新增）。
-- 不在本次範圍內：第二期計畫的技術內容與分工、後續論文的投稿狀態、版面。
+- 標題排版套用到所有計畫獨立頁。
+- 不在本次範圍內：第二期計畫的技術內容與分工、後續論文的投稿狀態、其他頁面的版面。

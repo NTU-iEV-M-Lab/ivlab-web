@@ -111,3 +111,11 @@
 .project-gallery figure:not(.is-wide) img, .project-gallery figure:not(.is-wide) video { aspect-ratio: 3 / 2; object-fit: cover; background: #fff; }
 .project-gallery figure.is-contain:not(.is-wide) img, .project-gallery figure.is-contain:not(.is-wide) video { object-fit: contain; }
 .project-gallery a { display: block; }
+
+/* 計畫獨立頁頁首：麵包屑在上、標題用滿整列，放得下就不分行 */
+.page-heading--detail > .site-container { display: block; }
+.page-heading--detail .breadcrumb { padding-top: 0; margin-bottom: 14px; }
+.page-heading--detail .breadcrumb > span:last-child, .page-heading--detail .breadcrumb > span[aria-hidden]:nth-last-child(2) { display: none; }
+.page-heading--detail h1 { font-size: clamp(1.5rem,2.7vw,2.375rem); }
+/* 放不下時只在詞組之間換行 */
+.page-heading--detail .title-part { display: inline-block; }

@@ -1,5 +1,8 @@
 ---
 title: 基於物理資訊神經網路之材料循環硬化預測與評估計畫
+titleParts:
+- 基於物理資訊神經網路之
+- 材料循環硬化預測與評估計畫
 status: completed
 category: international
 subtitle: ChaboGPT：以 Physical AI 預測結構鋼材的耐震行為
