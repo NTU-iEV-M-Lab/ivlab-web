@@ -70,7 +70,7 @@ directions:
     venue: Vehicle System Dynamics
     year: 2008
 - id: multi-vehicle
-  title: Heterogeneous multi-vehicle coordination and UAV swarm control
+  title: Heterogeneous Multi-Vehicle Coordination and UAV Swarm Control
   short: Multi-Vehicle
   scope: How fleets of heterogeneous unmanned vehicles allocate tasks, plan routes and act together, and how command and mission continuity are maintained when bandwidth is limited or links are intermittent.
   topics:
