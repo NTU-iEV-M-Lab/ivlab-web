@@ -6,7 +6,7 @@ tocShort: ["期刊論文", "國際會議", "國內會議", "技術報告"]
 
 ## Journal Papers 期刊論文
 
-1. Suzuki, A., Y.-J. Huang, C.-H. Yang, M. Maruyama, H.-Y. Tsai, T.-F. Hsu, C.-Y. Hsieh, D. Shibata, and K. Li. "ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data." J. Struct. Eng., accepted for publication. https://doi.org/10.1061/JSENDH.STENG-17469
+1. Suzuki, A., Huang, Y. J., Yang, C. H., Maruyama, M., Tsai, H. Y., Hsu, T. F., Hsieh, C. Y., Shibata, D., & Li, K. (in press). ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data. Journal of Structural Engineering. https://doi.org/10.1061/JSENDH.STENG-17469
 2. Huang, C. F., & Li, K. (2026). Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation. IEEE Transactions on Control Systems Technology.
 3. Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network. IET Intelligent Transport Systems, 20(1), e70249.
 4. Huang, Y. J., & Li, K. (2026). Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach. Expert Systems with Applications, 130661.
