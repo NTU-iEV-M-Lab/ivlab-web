@@ -1,5 +1,10 @@
 ---
 title: 貨櫃場站載具智動化與自主化之數位雙生跨平台協同研發計畫
+titleParts:
+- '貨櫃場站載具'
+- '智動化與自主化之'
+- '數位雙生跨平台'
+- '協同研發計畫'
 subtitle: 臺中港自動駕駛跨運車
 status: completed
 category: nstc
