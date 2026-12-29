@@ -7,6 +7,7 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受並取得
 ## What Changes
 
 - 著作頁：期刊論文第一筆新增 ChaboGPT 論文，作者與年份格式與清單其他期刊論文一致，標示 in press 並附 DOI。
+- 著作頁：國際會議、國內會議與技術報告的引用格式統一為與期刊論文相同（作者、年份、題目、發表處），不增刪論文。
 - ChaboGPT 計畫頁：移除成果中「審查中」的論文項目，改在「相關論文」區塊列出完整引用與 DOI，格式與其他計畫頁的論文一致。
 - 研究方向頁：Physical AI 的代表性論文改為顯示期刊名稱並標示「已接受」。
 - 新增第二期計畫頁（執行中、國際合作），只說明大致方向，不放方法細節、數據或圖片；後續論文只列作者與題目，不標期刊與狀態。
@@ -25,6 +26,7 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受並取得
 ### Modified Capabilities
 
 - `research-page`: 代表性論文新增「已接受、尚未刊出」的標示規則。
+- `page-content`: 新增著作清單引用格式規則。
 - `projects-page`: 更新計畫獨立頁版面，新增標題排版與研究內容卡片規則。
 
 ## Impact
