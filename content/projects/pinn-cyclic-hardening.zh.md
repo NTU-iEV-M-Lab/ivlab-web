@@ -26,7 +26,9 @@ work:
 outcomes:
 - ChaboGPT：只需一次標準拉伸試驗，就能預測鋼材在地震反覆載重下的行為
 - 用於評估鋼梁的耐震性能
-- '論文：ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data（審查中）'
+- 後續研究：[ChaboGPT 第二期計畫](../steel-member-seismic/)
+papers:
+- 'Suzuki, A., Y.-J. Huang, C.-H. Yang, M. Maruyama, H.-Y. Tsai, T.-F. Hsu, C.-Y. Hsieh, D. Shibata, and K. Li. "ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data." *J. Struct. Eng.*, accepted for publication. https://doi.org/10.1061/JSENDH.STENG-17469'
 build:
   render: always
   list: always

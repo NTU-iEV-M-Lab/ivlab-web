@@ -6,19 +6,20 @@ tocShort: ["Journals", "International", "Domestic", "Reports"]
 
 ## Journal Papers
 
-1. Huang, C. F., & Li, K. (2026). Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation. IEEE Transactions on Control Systems Technology.
-2. Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network. IET Intelligent Transport Systems, 20(1), e70249.
-3. Huang, Y. J., & Li, K. (2026). Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach. Expert Systems with Applications, 130661.
-4. Chen, Y., Huang, Y. J., & Li, K. (2025). Modeling of steer-by-wire control systems taking into account of nonlinearities in steering mechanism and model-in-the-loop simulation studies. Journal of the Chinese Institute of Engineers, 1-17.
-5. Yang, S. C., Hsu, Y. L., Chou, P. H., Hsu, C. C., Chen, G. R., & Li, K. (2018). Fault detection and tolerant capability of parallel-connected permanent magnet machines under stator turn fault. IEEE Transactions on Industry Applications, 54(5), 4447-4456.
-6. Yang, T. Y., Tung, D. P., Li, Y., Lin, J. Y., Li, K., & Guo, W. (2017). Theory and implementation of switch‐based hybrid simulation technology for earthquake engineering applications. Earthquake Engineering & Structural Dynamics, 46(14), 2603-2617.
-7. Chen, G. R., Yang, S. C., Hsu, Y. L., & Li, K. (2017). Position and speed estimation of permanent magnet machine sensorless drive at high speed using an improved phase-locked loop. Energies, 10(10), 1571.
-8. Li, K., Chou, F. C., & Yen, J. Y. (2017). Real-time, energy-efficient traction allocation strategy for the compound electric propulsion system. IEEE/ASME Transactions on Mechatronics, 22(3), 1371-1380.
-9. Wang, E., Jeng, L. W., Li, K., & Fan, C. (2016). Target & control based lane keeping assistance system with center error correction algorithm. In Advanced Vehicle Control (pp. 67-72). Crc Press.
-10. Yang, T. Y., Li, K., Lin, J. Y., Li, Y., & Tung, D. P. (2015). Development of high‐performance shake tables using the hierarchical control strategy and nonlinear control techniques. Earthquake Engineering & Structural Dynamics, 44(11), 1717-1728.
-11. Huang, B. J., Huang, Y. C., Chen, G. Y., Hsu, P. C., & Li, K. (2013). Improving solar PV system efficiency using one-axis 3-position sun tracking. Energy Procedia, 33, 280-287.
-12. Li, K., Tan, H. S., Misener, J. A., & Hedrick, J. K. (2008). Digital map as a virtual sensor–dynamic road curve reconstruction for a curve speed assistant. Vehicle System Dynamics, 46(12), 1141-1158.
-13. Li, K., Misener, J. A., & Hedrick, K. (2007). On-board road condition monitoring system using slip-based tyre-road friction estimation and wheel speed signal analysis. Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics, 221(1), 129-146.
+1. Suzuki, A., Y.-J. Huang, C.-H. Yang, M. Maruyama, H.-Y. Tsai, T.-F. Hsu, C.-Y. Hsieh, D. Shibata, and K. Li. "ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data." J. Struct. Eng., accepted for publication. https://doi.org/10.1061/JSENDH.STENG-17469
+2. Huang, C. F., & Li, K. (2026). Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation. IEEE Transactions on Control Systems Technology.
+3. Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network. IET Intelligent Transport Systems, 20(1), e70249.
+4. Huang, Y. J., & Li, K. (2026). Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach. Expert Systems with Applications, 130661.
+5. Chen, Y., Huang, Y. J., & Li, K. (2025). Modeling of steer-by-wire control systems taking into account of nonlinearities in steering mechanism and model-in-the-loop simulation studies. Journal of the Chinese Institute of Engineers, 1-17.
+6. Yang, S. C., Hsu, Y. L., Chou, P. H., Hsu, C. C., Chen, G. R., & Li, K. (2018). Fault detection and tolerant capability of parallel-connected permanent magnet machines under stator turn fault. IEEE Transactions on Industry Applications, 54(5), 4447-4456.
+7. Yang, T. Y., Tung, D. P., Li, Y., Lin, J. Y., Li, K., & Guo, W. (2017). Theory and implementation of switch‐based hybrid simulation technology for earthquake engineering applications. Earthquake Engineering & Structural Dynamics, 46(14), 2603-2617.
+8. Chen, G. R., Yang, S. C., Hsu, Y. L., & Li, K. (2017). Position and speed estimation of permanent magnet machine sensorless drive at high speed using an improved phase-locked loop. Energies, 10(10), 1571.
+9. Li, K., Chou, F. C., & Yen, J. Y. (2017). Real-time, energy-efficient traction allocation strategy for the compound electric propulsion system. IEEE/ASME Transactions on Mechatronics, 22(3), 1371-1380.
+10. Wang, E., Jeng, L. W., Li, K., & Fan, C. (2016). Target & control based lane keeping assistance system with center error correction algorithm. In Advanced Vehicle Control (pp. 67-72). Crc Press.
+11. Yang, T. Y., Li, K., Lin, J. Y., Li, Y., & Tung, D. P. (2015). Development of high‐performance shake tables using the hierarchical control strategy and nonlinear control techniques. Earthquake Engineering & Structural Dynamics, 44(11), 1717-1728.
+12. Huang, B. J., Huang, Y. C., Chen, G. Y., Hsu, P. C., & Li, K. (2013). Improving solar PV system efficiency using one-axis 3-position sun tracking. Energy Procedia, 33, 280-287.
+13. Li, K., Tan, H. S., Misener, J. A., & Hedrick, J. K. (2008). Digital map as a virtual sensor–dynamic road curve reconstruction for a curve speed assistant. Vehicle System Dynamics, 46(12), 1141-1158.
+14. Li, K., Misener, J. A., & Hedrick, K. (2007). On-board road condition monitoring system using slip-based tyre-road friction estimation and wheel speed signal analysis. Proceedings of the Institution of Mechanical Engineers, Part K: Journal of Multi-body Dynamics, 221(1), 129-146.
 
 ---
 

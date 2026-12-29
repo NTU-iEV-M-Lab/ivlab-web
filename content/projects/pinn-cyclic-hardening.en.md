@@ -26,7 +26,9 @@ work:
 outcomes:
 - ChaboGPT predicts how structural steel behaves under earthquake loading from a single standard tensile test
 - Used to evaluate the seismic performance of steel beams
-- 'Paper: ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data (under review)'
+- 'Follow-on research: [ChaboGPT phase 2](../steel-member-seismic/)'
+papers:
+- 'Suzuki, A., Y.-J. Huang, C.-H. Yang, M. Maruyama, H.-Y. Tsai, T.-F. Hsu, C.-Y. Hsieh, D. Shibata, and K. Li. "ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data." *J. Struct. Eng.*, accepted for publication. https://doi.org/10.1061/JSENDH.STENG-17469'
 build:
   render: always
   list: always

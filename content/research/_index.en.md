@@ -127,10 +127,13 @@ directions:
   - Uncertainty quantification
   - Constitutive modeling
   - Seismic assessment of structures
+  - Steel member behavior
   papers:
   - title: 'ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data'
-    status: Under review
+    venue: Journal of Structural Engineering (accepted)
   projects:
   - title: Physics-informed prediction of cyclic hardening in structural steel (with Nagoya University)
     url: /projects/#pinn-cyclic-hardening
+  - title: Physics-integrated prediction of steel member seismic behavior (with Nagoya University)
+    url: /projects/#steel-member-seismic
 ---

@@ -127,10 +127,13 @@ directions:
   - 不確定性量化
   - 材料組成模型
   - 結構耐震評估
+  - 鋼構件行為預測
   papers:
   - title: 'ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data'
-    status: 審查中
+    venue: Journal of Structural Engineering（已接受）
   projects:
   - title: 基於物理資訊神經網路之材料循環硬化預測與評估（與名古屋大學合作）
     url: /projects/#pinn-cyclic-hardening
+  - title: 物理整合神經網路之鋼構件耐震行為預測（與名古屋大學合作）
+    url: /projects/#steel-member-seismic
 ---

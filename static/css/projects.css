@@ -85,6 +85,7 @@
 .project-papers { margin: 0; padding-left: 1.4em; }
 .project-papers li { margin: 0; padding: 7px 0; font-size: var(--type-caption); line-height: 1.7; }
 .project-papers em { font-style: italic; }
+.project-detail .project-card-points a, .project-papers a { color: var(--teal); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
 .project-detail .project-links { margin: 0; padding: 0; list-style: none; }
 .project-detail .project-links li { padding: 8px 0; border-top: 1px solid var(--line); }
 .project-detail .project-links li:first-child { border-top: 0; }
