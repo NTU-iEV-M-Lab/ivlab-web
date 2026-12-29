@@ -13,7 +13,7 @@
 ## 2. 驗證與預覽
 
 - [x] 2.1 Hugo 建置與 check_seo.py 驗證（production 與 development）皆通過
-- [ ] 2.2 發布私人預覽給維護者確認，並確認中英文頁面都能開啟
+- [x] 2.2 發布私人預覽給維護者確認，並確認中英文頁面都能開啟
 
 ## Workflow follow-up
 
