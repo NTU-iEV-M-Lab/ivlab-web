@@ -1,3 +1,13 @@
-<link rel="icon" href="{{ "images/favicon/favicon.ico" | relURL }}" sizes="16x16 32x32 48x48">
-<link rel="icon" href="{{ "images/favicon/icon-192.png" | relURL }}" type="image/png" sizes="192x192">
+<link rel="icon" id="site-icon" href="{{ "images/favicon/favicon.ico" | relURL }}">
 <link rel="apple-touch-icon" href="{{ "images/favicon/apple-touch-icon.png" | relURL }}">
+<script>
+  (function () {
+    var icon = document.getElementById('site-icon');
+    var dark = window.matchMedia('(prefers-color-scheme: dark)');
+    function update() {
+      icon.href = dark.matches ? {{ "images/favicon/favicon-dark-theme.ico" | relURL }} : {{ "images/favicon/favicon-light-theme.ico" | relURL }};
+    }
+    update();
+    if (dark.addEventListener) dark.addEventListener('change', update);
+  })();
+</script>

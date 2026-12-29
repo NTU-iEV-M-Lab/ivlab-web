@@ -2,10 +2,11 @@
 
 ## 1. 實作
 
-- [x] 1.1 由新版 logo 製作 `static/images/favicon/` 圖示（ico 含 16、32、48 px；PNG 192 px；apple-touch-icon 180 px），在淺色與深色底上目視確認
+- [x] 1.1 由新版 logo 製作 `static/images/favicon/` 圖示（深色版、白色版與備用 ico，各含 16、32、48 px；apple-touch-icon 180 px），在淺色與深色底上目視確認
 - [x] 1.2 `layouts/partials/site-favicon.html` 改用新圖示，建置後每頁 `<head>` 都引用新檔
 - [x] 1.3 刪除 `static/images/logo-lab.png` 與 `hugo.toml` 失效的 `favicon` 設定，全 repo 搜尋不到引用
 - [x] 1.4 README 補上網站圖示的修改位置
+- [x] 1.5 依瀏覽器深淺色主題切換圖示，以瀏覽器模擬深色、淺色、即時切換與停用 JavaScript 確認
 
 ## 2. 驗證
 
