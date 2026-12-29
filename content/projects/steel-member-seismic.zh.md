@@ -14,7 +14,7 @@ work:
 - 把鋼材層級的預測結果用於鋼構建築的地震風險評估
 - 延續 [ChaboGPT 第一期計畫](../pinn-cyclic-hardening/)的成果
 papers:
-- 'A. Suzuki, M. Maruyama, Y.-J. Huang, C.-H. Yang, and K. Li, "From monotonic tensile tests to seismic risk assessment of steel moment-resisting frames using ChaboGPT."'
+- 'Suzuki, A., Maruyama, M., Huang, Y. J., Yang, C. H., & Li, K. From monotonic tensile tests to seismic risk assessment of steel moment-resisting frames using ChaboGPT.'
 build:
   render: always
   list: always

@@ -11,7 +11,7 @@ work:
 - Material-level predictions applied to seismic risk assessment of steel buildings
 - Builds on the [first ChaboGPT project](../pinn-cyclic-hardening/)
 papers:
-- 'A. Suzuki, M. Maruyama, Y.-J. Huang, C.-H. Yang, and K. Li, "From monotonic tensile tests to seismic risk assessment of steel moment-resisting frames using ChaboGPT."'
+- 'Suzuki, A., Maruyama, M., Huang, Y. J., Yang, C. H., & Li, K. From monotonic tensile tests to seismic risk assessment of steel moment-resisting frames using ChaboGPT.'
 build:
   render: always
   list: always

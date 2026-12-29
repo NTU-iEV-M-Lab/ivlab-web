@@ -17,28 +17,28 @@ directions:
   - Functional safety and risk assessment
   - Simulation and on-road validation
   papers:
-  - title: 'Improved Visibility for Monocular Camera-based Perception in Autonomous Driving Systems under Rain with Fog: An Efficient Vision Transformer Approach'
+  - title: 'Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach'
     venue: Expert Systems with Applications
     year: 2026
-  - title: Enhancing Safety-Integrity of Localization Systems in Lane-Keeping Scenarios Using a Self-Supervised Spatial Temporal Deep Network
+  - title: Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network
     venue: IET Intelligent Transport Systems
     year: 2026
-  - title: 'Emulating Human Situation Awareness in Autonomous Driving: a Novel Risk-Guided Bi-Level Pruning Framework for Region-Adaptive Perception'
+  - title: 'Emulating human situation awareness in autonomous driving: A novel risk-guided bi-level pruning framework for region-adaptive perception'
     venue: CSME
     year: 2025
-  - title: Enhancing Localization Integrity in Autonomous Driving via Gated Transformer–Based Fault Detection and Exclusion
+  - title: Enhancing localization integrity in autonomous driving via gated transformer-based fault detection and exclusion
     venue: CSME
     year: 2025
-  - title: Lane Semantic Segmentation with Weighted Loss for Robustness in Complex Scenes
+  - title: Lane semantic segmentation with weighted loss for robustness in complex scenes
     venue: CSME
     year: 2025
-  - title: High-Performance Fiber Optic Gyroscope for Inertial Navigation Systems
+  - title: High-performance fiber optic gyroscope for inertial navigation systems
     venue: CSME
     year: 2025
-  - title: Fusion of Laser/Map Data with GNSS/DR for Precision Ground Vehicle Navigation in GNSS-denied Environments
+  - title: Fusion of laser/map data with GNSS/DR for precision ground vehicle navigation in GNSS-denied environments
     venue: International Conference on Positioning Technology
     year: 2012
-  - title: Map-Aided GPS/INS Localization Using a Low-Order Constrained Unscented Kalman Filter
+  - title: Map-aided GPS/INS localization using a low-order constrained unscented Kalman filter
     venue: IEEE Conference on Decision and Control
     year: 2009
   projects:
@@ -57,7 +57,7 @@ directions:
   - Steer-by-wire
   - Model-in-the-loop validation
   papers:
-  - title: Balancing Tracking and Stability in High-Dynamic Path-Following of 4WD Autonomous Vehicles via MPC With Dynamic Weighting and Slip-Ratio-Constrained Torque Allocation
+  - title: Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation
     venue: IEEE Transactions on Control Systems Technology
     year: 2026
   - title: Modeling of steer-by-wire control systems taking into account of nonlinearities in steering mechanism and model-in-the-loop simulation studies
@@ -66,11 +66,11 @@ directions:
   - title: Real-time, energy-efficient traction allocation strategy for the compound electric propulsion system
     venue: IEEE/ASME Transactions on Mechatronics
     year: 2017
-  - title: Digital map as a virtual sensor – dynamic road curve reconstruction for a curve speed assistant
+  - title: Digital map as a virtual sensor–dynamic road curve reconstruction for a curve speed assistant
     venue: Vehicle System Dynamics
     year: 2008
 - id: multi-vehicle
-  title: Heterogeneous Multi-Vehicle Coordination and UAV Swarm Control
+  title: Heterogeneous multi-vehicle coordination and UAV swarm control
   short: Multi-Vehicle
   scope: How fleets of heterogeneous unmanned vehicles allocate tasks, plan routes and act together, and how command and mission continuity are maintained when bandwidth is limited or links are intermittent.
   topics:
@@ -83,10 +83,10 @@ directions:
   - Language-model tasking
   - SIL/HIL simulation
   papers:
-  - title: A Sequential Constructive Reinforcement Learning Approach to Heterogeneous and Dynamic Multi-Vehicle Routing
+  - title: A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing
     venue: IEEE/ASME AIM
     year: 2026
-  - title: Deep Reinforcement Learning-Based Efficient Multi-Agent End-to-End Path Planning for Heterogeneous Platoons
+  - title: Deep reinforcement learning-based efficient multi-agent end-to-end path planning for heterogeneous platoons
     venue: CSME
     year: 2025
   projects:
@@ -105,10 +105,10 @@ directions:
   - Full-vehicle ground testing
   - Vibration analysis
   papers:
-  - title: Development and Design of a Co-path Electro-optical Carrier for UAVs
+  - title: Development and design of a co-path electro-optical carrier for UAVs
     venue: CSME
     year: 2025
-  - title: Crucial Technologies of Unmanned Aerial Vehicles for Surveillance and Intelligence Reconnaissance
+  - title: Crucial technologies of unmanned aerial vehicles for surveillance and intelligence reconnaissance
     venue: CSME
     year: 2025
   projects:
@@ -129,7 +129,7 @@ directions:
   - Seismic assessment of structures
   - Steel member behavior
   papers:
-  - title: 'ChaboGPT: A Physics-Informed Neural Network Model for Predicting Cyclic Hardening of Structural Steel from Monotonic Test Data'
+  - title: 'ChaboGPT: A physics-informed neural network model for predicting cyclic hardening of structural steel from monotonic test data'
     venue: Journal of Structural Engineering (accepted)
   projects:
   - title: Physics-informed prediction of cyclic hardening in structural steel (with Nagoya University)

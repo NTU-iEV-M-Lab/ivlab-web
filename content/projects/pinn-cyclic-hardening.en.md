@@ -28,7 +28,7 @@ outcomes:
 - Used to evaluate the seismic performance of steel beams
 - 'Follow-on research: [ChaboGPT phase 2](../steel-member-seismic/)'
 papers:
-- 'A. Suzuki, Y.-J. Huang, C.-H. Yang, M. Maruyama, H.-Y. Tsai, T.-F. Hsu, C.-Y. Hsieh, D. Shibata, and K. Li, "ChaboGPT: A physics-informed neural network model for predicting cyclic hardening of structural steel from monotonic test data," *Journal of Structural Engineering*, accepted.'
+- 'Suzuki, A., Huang, Y. J., Yang, C. H., Maruyama, M., Tsai, H. Y., Hsu, T. F., Hsieh, C. Y., Shibata, D., & Li, K. (in press). ChaboGPT: A physics-informed neural network model for predicting cyclic hardening of structural steel from monotonic test data. Journal of Structural Engineering.'
 build:
   render: always
   list: always

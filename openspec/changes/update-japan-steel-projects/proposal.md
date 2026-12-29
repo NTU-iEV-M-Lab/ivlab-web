@@ -8,6 +8,7 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受，但網
 
 - 著作頁：期刊論文第一筆新增 ChaboGPT 論文，作者與年份格式與清單其他期刊論文一致，標示 in press；DOI 尚未上線，先不放連結。
 - 著作頁：國際會議、國內會議與技術報告的引用格式統一為與期刊論文相同（作者、年份、題目、發表處），不增刪論文；並修正兩處錯字（慣性導航系統、Varaiya）。
+- 全站英文論文題目統一為句首大寫（專有名詞與縮寫除外），計畫頁的相關論文改用與著作頁相同的引用，引用中不放 DOI；中文著作頁的類別標題統一為英文在前、中文在後。
 - ChaboGPT 計畫頁：移除成果中「審查中」的論文項目，改在「相關論文」區塊列出完整引用，格式與其他計畫頁的論文一致。
 - 研究方向頁：Physical AI 的代表性論文改為顯示期刊名稱並標示「已接受」。
 - 新增第二期計畫頁（執行中、國際合作），只說明大致方向，不放方法細節、數據或圖片；後續論文只列作者與題目，不標期刊與狀態。
@@ -32,7 +33,7 @@ ChaboGPT 論文已被 ASCE 的 Journal of Structural Engineering 接受，但網
 ## Impact
 
 - 受影響頁面：著作頁、研究方向頁、研究計畫列表、ChaboGPT 計畫頁、第二期計畫頁（中英文）。
-- 內容檔：`content/publication/_index.{zh,en}.md`、`content/research/_index.{zh,en}.md`、`content/projects/pinn-cyclic-hardening.{zh,en}.md`、`content/projects/steel-member-seismic.{zh,en}.md`（新增）。
+- 內容檔：`content/publication/_index.{zh,en}.md`、`content/research/_index.{zh,en}.md`、`content/projects/pinn-cyclic-hardening.{zh,en}.md`、`content/projects/fog-ins-multimodal-navigation.{zh,en}.md`、`content/projects/steel-member-seismic.{zh,en}.md`（新增）。
 - 新版面套用到所有計畫獨立頁（中英文），其他計畫的文字內容不變，中文檔新增 `titleParts`。
 - 版面與樣式：`layouts/projects/single.html`、`static/css/projects.css`、`static/css/mobile.css`。
 - 不在本次範圍內：第二期計畫的技術內容與分工、後續論文的投稿狀態、其他頁面的版面。

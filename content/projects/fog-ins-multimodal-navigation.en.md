@@ -43,11 +43,11 @@ outcomes:
 - 'FOG-aided VIO cut trajectory error on a night campus route from 5.43 m to 4.17 m and endpoint drift from 3.64 m to 2.03 m'
 - 'Shown at XPONENTIAL and the 2026 Tainan Technology Industry Exhibition, and presented as a poster at the NSTC Automation Program results meeting'
 papers:
-- 'K. W. Chou, Y. J. Huang, and K. Li, "Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network," *IET Intelligent Transport Systems*, vol. 20, no. 1, e70249, 2026.'
-- 'Y.-J. Huang and K. Li, "Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach," *Expert Systems with Applications*, vol. 313, 130661, 2026.'
-- 'M.-F. Li, Y.-J. Huang, K.-H. Chou, C.-C. Fang, and K. Li, "A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing," in *Proc. 2026 IEEE/ASME AIM*, Genova, Italy, 2026.'
-- 'C.-F. Huang and K. Li, "Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation," *IEEE Transactions on Control Systems Technology*, accepted, 2026.'
-- High-Performance Fiber Optic Gyroscope for Inertial Navigation Systems (CSME 2025)
+- 'Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network. IET Intelligent Transport Systems, 20(1), e70249.'
+- 'Huang, Y. J., & Li, K. (2026). Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach. Expert Systems with Applications, 313, 130661.'
+- 'Li, M. F., Huang, Y. J., Chou, K. H., Fang, C. C., & Li, K. (2026). A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing. In 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy (pp. 1-9).'
+- 'Huang, C. F., & Li, K. (2026). Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation. IEEE Transactions on Control Systems Technology.'
+- 'Wu, X. R., Huang, J. W., & Li, K. (2025). High-performance fiber optic gyroscope for inertial navigation systems. In CSME 2025, National Yang Ming Chiao Tung University, Hsinchu.'
 build:
   render: always
   list: always

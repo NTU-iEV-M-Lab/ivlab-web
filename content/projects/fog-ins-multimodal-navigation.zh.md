@@ -48,11 +48,11 @@ outcomes:
 - FOG 偏航輔助 VIO 在校園夜間路線將軌跡誤差由 5.43 m 降至 4.17 m、終點漂移由 3.64 m 降至 2.03 m
 - 成果於 XPONENTIAL 國際無人系統展及 2026 臺南市科技產業研討暨策展展示，並於國科會工程處自動化學門成果發表會發表海報
 papers:
-- 'K. W. Chou, Y. J. Huang, and K. Li, "Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network," *IET Intelligent Transport Systems*, vol. 20, no. 1, e70249, 2026.'
-- 'Y.-J. Huang and K. Li, "Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach," *Expert Systems with Applications*, vol. 313, 130661, 2026.'
-- 'M.-F. Li, Y.-J. Huang, K.-H. Chou, C.-C. Fang, and K. Li, "A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing," in *Proc. 2026 IEEE/ASME AIM*, Genova, Italy, 2026.'
-- 'C.-F. Huang and K. Li, "Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation," *IEEE Transactions on Control Systems Technology*, accepted, 2026.'
-- High-Performance Fiber Optic Gyroscope for Inertial Navigation Systems（CSME 2025）
+- 'Chou, K. W., Huang, Y. J., & Li, K. (2026). Enhancing safety-integrity of localization systems in lane-keeping scenarios using a self-supervised spatial temporal deep network. IET Intelligent Transport Systems, 20(1), e70249.'
+- 'Huang, Y. J., & Li, K. (2026). Improved visibility for monocular camera-based perception in autonomous driving systems under rain with fog: An efficient vision transformer approach. Expert Systems with Applications, 313, 130661.'
+- 'Li, M. F., Huang, Y. J., Chou, K. H., Fang, C. C., & Li, K. (2026). A sequential constructive reinforcement learning approach to heterogeneous and dynamic multi-vehicle routing. In 2026 IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Genova, Italy (pp. 1-9).'
+- 'Huang, C. F., & Li, K. (2026). Balancing tracking and stability in high-dynamic path-following of 4WD autonomous vehicles via MPC with dynamic weighting and slip-ratio-constrained torque allocation. IEEE Transactions on Control Systems Technology.'
+- '吳星融、黃君偉、李綱（2025）。慣性導航系統之高性能的光纖陀螺儀。CSME 2025，中國機械工程學會年會暨第42屆全國學術研討會，國立陽明交通大學，新竹。'
 build:
   render: always
   list: always
