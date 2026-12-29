@@ -1,5 +1,9 @@
 ---
 title: 大型無人直升機地面動態測試與模擬飛行驗證技術開發
+titleParts:
+- '大型無人直升機'
+- '地面動態測試與'
+- '模擬飛行驗證技術開發'
 status: ongoing
 category: other
 weight: 30

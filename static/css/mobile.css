@@ -292,7 +292,6 @@
   .page-member .gallery-meta { gap: 10px; }
 
   /* B8 最小字級 13px */
-  .project-detail .project-facts dt { font-size: .8125rem; }
   .page-projects .page-content .project-row-cat, .project-card-cat { font-size: .8125rem; }
   .page-home .page-content .highlight-link-src, .page-home .page-content .highlight-links .highlight-links-label { font-size: .8125rem; }
 
@@ -316,9 +315,4 @@
 
   /* C3 亮點小標改用一般字型 */
   .highlight-eyebrow { font-family: var(--font) !important; letter-spacing: 0 !important; }
-
-  /* C5 計畫頁：基本資料在前，返回連結移到內容最後 */
-  .project-detail .project-detail-side { display: contents; }
-  .project-detail .project-facts { order: -1; }
-  .project-detail .project-back { order: 1; justify-self: start; margin-top: 0; }
 }

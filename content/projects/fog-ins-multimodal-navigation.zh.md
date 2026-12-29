@@ -1,5 +1,10 @@
 ---
 title: 結合光纖陀螺儀慣性導航及多模態AI視覺感知技術之高性能無人載具自主定位導航系統研發
+titleParts:
+- '結合光纖陀螺儀慣性導航及'
+- '多模態AI視覺感知技術之'
+- '高性能無人載具'
+- '自主定位導航系統研發'
 subtitle: 以視覺、方向感與記憶導航：GNSS 受限環境的自主定位
 status: completed
 category: nstc
@@ -24,12 +29,12 @@ thumb: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
 gallery:
 - src: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
   caption: 重訪時在稀疏路線記憶上推論載具所在位置，只對機率最高的少數節點做幾何驗證
+- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
+  contain: true
+  caption: 以深度相機點雲重建的室內走廊
 - src: images/projects/fog-ins-multimodal-navigation/campus-day-night.jpg
   caption: 同一條校園路線在白天（左）與夜間（右）的車載相機畫面
   wide: true
-- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
-  wide: true
-  caption: 以深度相機點雲重建的室內走廊
 work:
 - 未知環境探索：在 Isaac Sim 與 ROS 2 建立模擬平台，發展目標導向的 frontier 探索與導航切換，並在室內 AMR 上完成未知目標導航
 - 多模態定位與建圖：AMR 整合二維光達、深度相機與 IMU，改善長直走廊等退化環境的航向漂移與建圖品質

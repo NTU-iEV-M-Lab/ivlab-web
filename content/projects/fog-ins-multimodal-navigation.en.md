@@ -24,12 +24,12 @@ thumb: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
 gallery:
 - src: images/projects/fog-ins-multimodal-navigation/route-memory-posterior.jpg
   caption: On a revisit, the system infers where the vehicle is along the sparse route memory and verifies only the few most likely nodes
+- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
+  contain: true
+  caption: Indoor corridor reconstructed from depth-camera point clouds
 - src: images/projects/fog-ins-multimodal-navigation/campus-day-night.jpg
   caption: Onboard camera views of the same campus route by day (left) and at night (right)
   wide: true
-- src: images/projects/fog-ins-multimodal-navigation/corridor-reconstruction.jpg
-  wide: true
-  caption: Indoor corridor reconstructed from depth-camera point clouds
 work:
 - 'Exploring unknown environments: an Isaac Sim and ROS 2 simulation platform, goal-directed frontier exploration with navigation switching, and unknown-goal navigation on an indoor AMR'
 - 'Multimodal localization and mapping: 2D LiDAR, depth cameras and an IMU fused on the AMR to reduce heading drift and improve mapping in long corridors'
